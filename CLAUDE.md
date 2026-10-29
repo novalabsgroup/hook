@@ -36,6 +36,20 @@ python tools/eleven.py tts drMurExmkWVIH5nW8snR --file scripts/reel-XX.txt --mod
 python tools/master_audio.py audio/reel-XX/_raw/raw.mp3 "audio/reel-XX/final.mp3" --tempo 1.2
 ```
 
+## Video editing (approved 29/10 — Claude does the whole edit, not Salah)
+Salah wants Claude to own everything: script, voice, scenes **and the final edit** with motion graphics (not only real/AI footage). Pipeline:
+1. Voice → `final.mp3` (above), then word timings: `python tools/eleven.py align audio/reel-XX/final.mp3 scripts/reel-XX.txt --out audio/reel-XX/words.json`
+2. AI footage on Higgsfield (`seedance_2_5`, 9:16, 720p, `generate_audio:false`) → `video/reel-XX/scene-NN.mp4`
+3. SFX/music: `python tools/eleven.py sfx "..." --out audio/sfx/NAME.mp3` (library already in `audio/sfx/`)
+4. Edit in **Remotion** project `reel-studio/` (React; one composition per reel, e.g. `src/Reel01.tsx`; shared look in `brand.ts`, `components.tsx`, `Captions.tsx`). Copy clips/voice into `reel-studio/public/reel-XX/`, words.json into `src/`.
+   Style: Cairo 900, navy/black + Nova red + gold, punch-in cuts with whoosh, numbered reason cards, word-by-word gold captions, progress bar, end card with "تابعني" + @salahhammal1.
+5. Render + finalize (yuv420p, -14 LUFS):
+```
+cd reel-studio && npm i && npx remotion render Reel01 out/reel-01-raw.mp4 --codec=h264 --crf=18
+ffmpeg -i out/reel-01-raw.mp4 -c:v libx264 -crf 18 -preset slow -pix_fmt yuv420p -movflags +faststart -af loudnorm=I=-14:TP=-1.5:LRA=9 -c:a aac -b:a 192k ../video/reel-XX/reel-XX-final.mp4
+```
+   (ffmpeg = `python -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())"`). Preview: `npx remotion studio`. Needs Node 20+.
+
 ## Connected services
 - **Higgsfield** (MCP, Plus plan) — AI video/images. Always preflight cost (`get_cost`) and get Salah's OK before spending credits.
 - **Metricool** (MCP) — brand id `7735679`, Instagram `salahhammal1`, timezone `Asia/Riyadh`. Confirm every post with Salah before scheduling.
@@ -47,7 +61,7 @@ python tools/master_audio.py audio/reel-XX/_raw/raw.mp3 "audio/reel-XX/final.mp3
 - The "مشروعك هو الجاي" series needs a real episode every Wednesday.
 
 ## Status (update as you go)
-- Reel 1 (Sat 31/10): **voice final** = `audio/reel-01/final.mp3` (D2, 24.6s, script `scripts/reel-01-v5.txt`, B4 settings). **Scenes generated** on Higgsfield (seedance_2_5, 9:16, 720p, no audio, 28 cr each ≈ 175 cr total; balance now ~877) and saved to `video/reel-01/scene-01..06.mp4` (git-ignored — copy via USB/Drive to the other PC). Scene 7 = Nova logo card, done in CapCut. Scene 2 came out as the man looking at camera (prompt asked for looking around) — acceptable, regenerate only if Salah dislikes it. Next: Salah edits in CapCut (captions + on-screen text from `03-week1-scripts.md`), then schedule on Metricool after his OK.
+- Reel 1 (Sat 31/10): **voice final** = `audio/reel-01/final.mp3` (D2, 24.6s, script `scripts/reel-01-v5.txt`, B4 settings). **Scenes generated** on Higgsfield (seedance_2_5, 9:16, 720p, no audio, 28 cr each ≈ 175 cr total; balance now ~877) and saved to `video/reel-01/scene-01..06.mp4` (git-ignored — copy via USB/Drive to the other PC). Scene 7 = Nova logo card, done in CapCut. Scene 2 came out as the man looking at camera (prompt asked for looking around) — acceptable, regenerate only if Salah dislikes it. **Final video edited by Claude in Remotion** → `video/reel-01/reel-01-final.mp4` (25.5s, 1080×1920, -14 LUFS; mp4 git-ignored — re-render from `reel-studio/` on the other PC). Next: Salah reviews the video, then schedule on Metricool for Sat 31/10 ~20:30 after his OK.
 - Higgsfield batch tip: submitting 6 jobs at once returns a false "Out of credits" on some items — just resubmit the failed ones one batch later.
 - Social Media Skills plugin is not enabled on the office PC session — install it from the plugin card / claude.ai, then use `hook-writer` / `reels-script` for future scripts.
 - Inner-pause tightening (used for D2): ffmpeg `silenceremove=stop_periods=-1:stop_duration=0.3:stop_threshold=-40dB:stop_silence=0.18` after mastering.

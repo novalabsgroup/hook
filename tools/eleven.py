@@ -10,6 +10,8 @@ Usage:
   python tools/eleven.py tts VOICE_ID (--text "..." | --file script.txt) --out audio/x.mp3
                          [--model eleven_multilingual_v2] [--stability 0.45] [--similarity 0.8]
                          [--style 0.3] [--speed 1.0]
+  python tools/eleven.py align AUDIO.mp3 script.txt --out words.json   (word timings for captions)
+  python tools/eleven.py sfx "whoosh transition" --out sfx/whoosh.mp3 [--seconds 1.0]
 """
 import argparse
 import json
@@ -120,6 +122,45 @@ def cmd_tts(a):
     print(f"saved {out} ({len(audio) // 1024} KB, {len(text)} chars)")
 
 
+def cmd_align(a):
+    """Word timings for an existing audio file (ElevenLabs forced alignment)."""
+    text = Path(a.text_file).read_text(encoding="utf-8")
+    text = " ".join(w for w in text.split() if not (w.startswith("[") and w.endswith("]")))
+    boundary = "----nova" + os.urandom(8).hex()
+    audio = Path(a.audio).read_bytes()
+    body = (
+        f"--{boundary}\r\nContent-Disposition: form-data; name=\"text\"\r\n\r\n{text}\r\n"
+        f"--{boundary}\r\nContent-Disposition: form-data; name=\"file\"; filename=\"audio.mp3\"\r\n"
+        f"Content-Type: audio/mpeg\r\n\r\n"
+    ).encode("utf-8") + audio + f"\r\n--{boundary}--\r\n".encode("utf-8")
+    req = urllib.request.Request(API + "/v1/forced-alignment", data=body, method="POST")
+    req.add_header("xi-api-key", load_key())
+    req.add_header("Content-Type", f"multipart/form-data; boundary={boundary}")
+    try:
+        with urllib.request.urlopen(req, timeout=120) as resp:
+            res = json.loads(resp.read())
+    except urllib.error.HTTPError as e:
+        sys.exit(f"HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:500]}")
+    words = [{"text": w["text"], "start": round(w["start"], 3), "end": round(w["end"], 3)}
+             for w in res.get("words", []) if w["text"].strip()]
+    out = Path(a.out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(words, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"saved {out} ({len(words)} words)")
+
+
+def cmd_sfx(a):
+    """Sound effect / short music bed from a text prompt."""
+    body = {"text": a.prompt, "prompt_influence": a.influence}
+    if a.seconds:
+        body["duration_seconds"] = a.seconds
+    audio = request("POST", "/v1/sound-generation", {"output_format": "mp3_44100_128"}, body, raw=True)
+    out = Path(a.out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_bytes(audio)
+    print(f"saved {out} ({len(audio) // 1024} KB)")
+
+
 def main():
     p = argparse.ArgumentParser()
     sp = p.add_subparsers(dest="cmd", required=True)
@@ -154,6 +195,19 @@ def main():
     tts.add_argument("--style", type=float, default=0.3)
     tts.add_argument("--speed", type=float, default=1.0)
     tts.set_defaults(fn=cmd_tts)
+
+    al = sp.add_parser("align")
+    al.add_argument("audio")
+    al.add_argument("text_file")
+    al.add_argument("--out", required=True)
+    al.set_defaults(fn=cmd_align)
+
+    sfx = sp.add_parser("sfx")
+    sfx.add_argument("prompt")
+    sfx.add_argument("--out", required=True)
+    sfx.add_argument("--seconds", type=float)
+    sfx.add_argument("--influence", type=float, default=0.5)
+    sfx.set_defaults(fn=cmd_sfx)
 
     a = p.parse_args()
     a.fn(a)
