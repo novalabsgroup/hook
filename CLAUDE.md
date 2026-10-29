@@ -47,4 +47,7 @@ python tools/master_audio.py audio/reel-XX/_raw/raw.mp3 "audio/reel-XX/final.mp3
 - The "مشروعك هو الجاي" series needs a real episode every Wednesday.
 
 ## Status (update as you go)
-- Reel 1 (Sat 31/10): script rewritten in real-reel style — choosing between `C1` (8 ثواني لتبيع, 21.5s) and `C2` (وقّف!, 23.4s). Next: Higgsfield scenes.
+- Reel 1 (Sat 31/10): **voice final** = `audio/reel-01/final.mp3` (D2, 24.6s, script `scripts/reel-01-v5.txt`, B4 settings). **Scenes generated** on Higgsfield (seedance_2_5, 9:16, 720p, no audio, 28 cr each ≈ 175 cr total; balance now ~877) and saved to `video/reel-01/scene-01..06.mp4` (git-ignored — copy via USB/Drive to the other PC). Scene 7 = Nova logo card, done in CapCut. Scene 2 came out as the man looking at camera (prompt asked for looking around) — acceptable, regenerate only if Salah dislikes it. Next: Salah edits in CapCut (captions + on-screen text from `03-week1-scripts.md`), then schedule on Metricool after his OK.
+- Higgsfield batch tip: submitting 6 jobs at once returns a false "Out of credits" on some items — just resubmit the failed ones one batch later.
+- Social Media Skills plugin is not enabled on the office PC session — install it from the plugin card / claude.ai, then use `hook-writer` / `reels-script` for future scripts.
+- Inner-pause tightening (used for D2): ffmpeg `silenceremove=stop_periods=-1:stop_duration=0.3:stop_threshold=-40dB:stop_silence=0.18` after mastering.
