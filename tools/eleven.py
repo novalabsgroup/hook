@@ -1,0 +1,164 @@
+"""ElevenLabs helper for the reels voice-over.
+
+Reads ELEVENLABS_API_KEY from hook/.env (or the environment).
+
+Usage:
+  python tools/eleven.py usage
+  python tools/eleven.py library [--gender male] [--search WORD] [--accent WORD] [--n 30] [--previews]
+  python tools/eleven.py my-voices
+  python tools/eleven.py add PUBLIC_OWNER_ID VOICE_ID "New Name"
+  python tools/eleven.py tts VOICE_ID (--text "..." | --file script.txt) --out audio/x.mp3
+                         [--model eleven_multilingual_v2] [--stability 0.45] [--similarity 0.8]
+                         [--style 0.3] [--speed 1.0]
+"""
+import argparse
+import json
+import os
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+API = "https://api.elevenlabs.io"
+
+
+def load_key():
+    env_file = ROOT / ".env"
+    if env_file.exists():
+        for line in env_file.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if line.startswith("ELEVENLABS_API_KEY="):
+                return line.split("=", 1)[1].strip().strip('"').strip("'")
+    key = os.environ.get("ELEVENLABS_API_KEY")
+    if not key:
+        sys.exit("ELEVENLABS_API_KEY not found. Put it in hook/.env (see .env.example).")
+    return key
+
+
+def request(method, path, params=None, body=None, raw=False):
+    url = API + path
+    if params:
+        url += "?" + urllib.parse.urlencode({k: v for k, v in params.items() if v is not None})
+    data = json.dumps(body).encode("utf-8") if body is not None else None
+    req = urllib.request.Request(url, data=data, method=method)
+    req.add_header("xi-api-key", load_key())
+    if data is not None:
+        req.add_header("Content-Type", "application/json")
+    try:
+        with urllib.request.urlopen(req, timeout=120) as resp:
+            payload = resp.read()
+    except urllib.error.HTTPError as e:
+        sys.exit(f"HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:500]}")
+    return payload if raw else json.loads(payload)
+
+
+def cmd_usage(_):
+    sub = request("GET", "/v1/user/subscription")
+    used, limit = sub.get("character_count"), sub.get("character_limit")
+    print(f"plan: {sub.get('tier')}  characters: {used}/{limit}  remaining: {limit - used}")
+
+
+def cmd_library(a):
+    res = request("GET", "/v1/shared-voices", {
+        "language": "ar",
+        "gender": a.gender,
+        "search": a.search,
+        "accent": a.accent,
+        "page_size": a.n,
+        "sort": "cloned_by_count",
+    })
+    voices = res.get("voices", [])
+    prev_dir = ROOT / "audio" / "previews"
+    if a.previews:
+        prev_dir.mkdir(parents=True, exist_ok=True)
+    for i, v in enumerate(voices, 1):
+        print(f"{i:>2}. {v.get('name')} | {v.get('gender')} {v.get('age')} | accent: {v.get('accent')} "
+              f"| use: {v.get('use_case')} | used by {v.get('cloned_by_count')}")
+        print(f"    voice_id={v.get('voice_id')}  owner={v.get('public_owner_id')}")
+        if a.previews and v.get("preview_url"):
+            name = "".join(c for c in v["name"] if c.isalnum() or c in " -_").strip() or v["voice_id"]
+            target = prev_dir / f"{i:02d} - {name}.mp3"
+            urllib.request.urlretrieve(v["preview_url"], target)
+    if a.previews:
+        print(f"\npreviews saved to {prev_dir}")
+
+
+def cmd_my_voices(_):
+    for v in request("GET", "/v2/voices", {"page_size": 100}).get("voices", []):
+        labels = v.get("labels") or {}
+        print(f"{v.get('name')} | {v.get('category')} | {labels.get('gender')} {labels.get('accent')} "
+              f"| voice_id={v.get('voice_id')}")
+
+
+def cmd_add(a):
+    res = request("POST", f"/v1/voices/add/{a.owner}/{a.voice_id}", body={"new_name": a.name})
+    print(f"added: {a.name} -> voice_id={res.get('voice_id')}")
+
+
+def cmd_tts(a):
+    text = a.text if a.text else Path(a.file).read_text(encoding="utf-8")
+    body = {
+        "text": text.strip(),
+        "model_id": a.model,
+        "voice_settings": {
+            "stability": a.stability,
+            "similarity_boost": a.similarity,
+            "style": a.style,
+            "use_speaker_boost": True,
+            "speed": a.speed,
+        },
+    }
+    audio = request("POST", f"/v1/text-to-speech/{a.voice_id}",
+                    {"output_format": "mp3_44100_128"}, body, raw=True)
+    out = Path(a.out)
+    if not out.is_absolute():
+        out = ROOT / out
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_bytes(audio)
+    print(f"saved {out} ({len(audio) // 1024} KB, {len(text)} chars)")
+
+
+def main():
+    p = argparse.ArgumentParser()
+    sp = p.add_subparsers(dest="cmd", required=True)
+
+    sp.add_parser("usage").set_defaults(fn=cmd_usage)
+
+    lib = sp.add_parser("library")
+    lib.add_argument("--gender", choices=["male", "female"])
+    lib.add_argument("--search")
+    lib.add_argument("--accent")
+    lib.add_argument("--n", type=int, default=30)
+    lib.add_argument("--previews", action="store_true")
+    lib.set_defaults(fn=cmd_library)
+
+    sp.add_parser("my-voices").set_defaults(fn=cmd_my_voices)
+
+    add = sp.add_parser("add")
+    add.add_argument("owner")
+    add.add_argument("voice_id")
+    add.add_argument("name")
+    add.set_defaults(fn=cmd_add)
+
+    tts = sp.add_parser("tts")
+    tts.add_argument("voice_id")
+    src = tts.add_mutually_exclusive_group(required=True)
+    src.add_argument("--text")
+    src.add_argument("--file")
+    tts.add_argument("--out", required=True)
+    tts.add_argument("--model", default="eleven_multilingual_v2")
+    tts.add_argument("--stability", type=float, default=0.45)
+    tts.add_argument("--similarity", type=float, default=0.8)
+    tts.add_argument("--style", type=float, default=0.3)
+    tts.add_argument("--speed", type=float, default=1.0)
+    tts.set_defaults(fn=cmd_tts)
+
+    a = p.parse_args()
+    a.fn(a)
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    main()

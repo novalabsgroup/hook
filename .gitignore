@@ -1,0 +1,15 @@
+# secrets — each PC keeps its own copy
+.env
+
+# re-generatable / large media
+audio/**/_raw/
+audio/voice-previews/
+*.mp4
+*.mov
+*.wav
+
+# system
+__pycache__/
+*.pyc
+desktop.ini
+Thumbs.db
