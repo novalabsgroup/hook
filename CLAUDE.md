@@ -43,18 +43,18 @@ python tools/eleven.py align audio/reel-XX/final.mp3 scripts/reel-XX-captions.tx
 ```
 
 ## Video editing (approved 29/10 — Claude does the whole edit, not Salah)
-Salah wants Claude to own everything: script, voice, scenes **and the final edit** with motion graphics (not only real/AI footage). Pipeline:
-1. Voice → `final.mp3` (above), then word timings: `python tools/eleven.py align audio/reel-XX/final.mp3 scripts/reel-XX.txt --out audio/reel-XX/words.json`
-2. AI footage on Higgsfield (`seedance_2_5`, 9:16, 720p, `generate_audio:false`) → `video/reel-XX/scene-NN.mp4`
-3. SFX/music: `python tools/eleven.py sfx "..." --out audio/sfx/NAME.mp3` (library already in `audio/sfx/`)
-4. Edit in **Remotion** project `reel-studio/` (React; one composition per reel, e.g. `src/Reel01.tsx`; shared look in `brand.ts`, `components.tsx`, `Captions.tsx`). Copy clips/voice into `reel-studio/public/reel-XX/`, words.json into `src/`.
-   Style: Cairo 900, navy/black + Nova red + gold, punch-in cuts with whoosh, numbered reason cards, word-by-word gold captions, progress bar, end card with "تابعني" + @salahhammal1.
+Salah wants Claude to own everything: script, voice, visuals **and the final edit**. Default style = **brand motion graphics, no AI video footage**:
+1. Voice (section above) → `audio/reel-XX/final.mp3` + `words.json` (align).
+2. **Element images**: Higgsfield `gpt_image_2_5`, `quality: high`, `background: transparent` (**1.5 credits each**, vs 28 per video clip). Keep one style prompt: "Premium 3D render, soft clay style with subtle realistic materials, warm soft studio lighting… isolated, transparent background, no text, no logos". Save to `reel-studio/public/elements/` and a copy in `brand/elements/`. Batch max ~8 at once (429 rate limit → resubmit).
+3. SFX/music: `python tools/eleven.py sfx "..." --out audio/sfx/NAME.mp3` (library in `audio/sfx/`).
+4. Remotion project `reel-studio/`: brand kit `src/kit.tsx` (StoneBackground, OliveLines, Tag/TopTag with number badge, El = animated element image, StrikeX, Stamp, EmptyBubble, MissingLogo, Burst, TagWipe cut, BrandCaptions, ProgressBar, Floor), tokens + Amin font in `src/brand.ts`. One file per reel (`src/Reel01v2.tsx` is the reference); scene cuts sit in the pauses between voice lines, each cut = TagWipe + whoosh. Captions: ink words, active word white on maroon pill. End card: maroon bg, "كل سبت" olive chip, "تابعني" olive button, @salahhammal1, NOVA LABS GROUP (logo pending).
 5. Render + finalize (yuv420p, -14 LUFS):
 ```
-cd reel-studio && npm i && npx remotion render Reel01 out/reel-01-raw.mp4 --codec=h264 --crf=18
-ffmpeg -i out/reel-01-raw.mp4 -c:v libx264 -crf 18 -preset slow -pix_fmt yuv420p -movflags +faststart -af loudnorm=I=-14:TP=-1.5:LRA=9 -c:a aac -b:a 192k ../video/reel-XX/reel-XX-final.mp4
+cd reel-studio && npm i && npx remotion render Reel01v2 out/reel-01-v2-raw.mp4 --codec=h264 --crf=18
+ffmpeg -i out/reel-01-v2-raw.mp4 -c:v libx264 -crf 18 -preset slow -pix_fmt yuv420p -movflags +faststart -af loudnorm=I=-14:TP=-1.5:LRA=9 -c:a aac -b:a 192k ../video/reel-XX/reel-XX-v2.mp4
 ```
-   (ffmpeg = `python -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())"`). Preview: `npx remotion studio`. Needs Node 20+.
+   (ffmpeg = `python -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())"`). Preview stills: `npx remotion still Reel01v2 out.png --frame=N --scale=0.3`. Needs Node 20+.
+   Old v1 (`src/Reel01.tsx`, Cairo/red + Higgsfield footage) is kept only for reference.
 
 ## Connected services
 - **Higgsfield** (MCP, Plus plan) — AI video/images. Always preflight cost (`get_cost`) and get Salah's OK before spending credits.
@@ -67,7 +67,7 @@ ffmpeg -i out/reel-01-raw.mp4 -c:v libx264 -crf 18 -preset slow -pix_fmt yuv420p
 - The "مشروعك هو الجاي" series needs a real episode every Wednesday.
 
 ## Status (update as you go)
-- Reel 1 (Sat 31/10): **voice final = G4** → `audio/reel-01/final.mp3` (29.7s, script `scripts/reel-01-final.txt`, word timings `audio/reel-01/words.json`, already copied into `reel-studio/`). First edit (`video/reel-01/reel-01-final.mp4`, old D2 voice + Higgsfield footage + Cairo/red style) is **rejected as not good enough** — `reel-studio/src/Reel01.tsx` timings are still the OLD voice. Next: rebuild Reel 1 in the new brand style (no AI footage, element images + motion graphics, Amin font). Amin font received and working (`BrandTest` still). **Still waiting on Salah: Nova logo (PNG/SVG).** Then schedule on Metricool after his OK.
+- Reel 1 (Sat 31/10): **v2 done** → `video/reel-01/reel-01-v2.mp4` (31.1s, 1080×1920, -14 LUFS, mp4 git-ignored — re-render with `Reel01v2`). Brand style, Amin, G4 voice, 9 element images (13.5 credits; Higgsfield balance ~864). Waiting for Salah's review. Still missing: Nova logo (end card shows text "NOVA LABS GROUP"). After OK → schedule on Metricool Sat 31/10 ~20:30.
 - Higgsfield batch tip: submitting 6 jobs at once returns a false "Out of credits" on some items — just resubmit the failed ones one batch later.
 - Social Media Skills plugin is not enabled on the office PC session — install it from the plugin card / claude.ai, then use `hook-writer` / `reels-script` for future scripts.
 - Inner-pause tightening (used for D2): ffmpeg `silenceremove=stop_periods=-1:stop_duration=0.3:stop_threshold=-40dB:stop_silence=0.18` after mastering.
