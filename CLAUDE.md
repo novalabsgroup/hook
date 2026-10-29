@@ -27,26 +27,19 @@ Salah Hammal runs **Nova Labs Group** (media, ads, marketing, web/app developmen
 See `brand/BRAND.md`: maroon `#5B1817` / `#660B15`, black-navy `#10141C`, olive `#B8B441`, gold `#D8A528`, gray `#5B5E5C`, mauve `#B7AAB1`, white; light stone/plaster background with leaf shadow, olive line + olive-sprig ornaments, slanted tag shapes; font **Amin** (file needed in `brand/fonts/`).
 **No AI video footage by default** (too many Higgsfield credits) — reels are motion graphics + designed element images (Higgsfield `generate_image` + `remove_background`, cheap) animated in Remotion.
 
-## Voice-over (approved)
-> ⚠️ 29/10: Salah says B4 sounds ~90% AI, and E1–E6 (v3/v2 natural) still sound fake. Root causes: double speed-up (1.2×1.2) and stability 0.0.
-> Tested **`eleven_v4`** (newest, "most emotive"; no style/speaker-boost settings): **Salah picked F7** = Khaled + v4 + v3-style tags in the text, stability 0.5, speed 1.0, light master only (trim + loudnorm, no compressor, no tempo) — but "some words still sound AI".
-> Pronunciation fixes in `scripts/reel-01-v6.txt`: tashkeel/phonetic dialect spelling (عَ محلّك، تْمَن، رَح، تْنين، بْراند). Scribe STT showed v4 drifting to MSA (على، راح، اثنين).
-> Tools: `python tools/eleven.py stt FILE` (transcript + weak words), `python tools/line_takes.py SCRIPT VOICE OUT_DIR --takes 3` (per-line takes with previous/next text, auto-pick, stitch — use it to re-do only the lines Salah flags).
-> Salah prefers **G1** (per-line takes, `audio/voice-tests/G-lines/`). Words he flagged as fake in G1: زبون (→"زابون"), تمن ثواني (run together), تبين, بشرّح (→"بشراح").
-> Sent 29/10: `G3` = same words, phonetic spelling (زْبون، تْمِنْ تْوانِي، تْبَيِّن، بْشَرِّح), 27.9s; `G4` = easier words instead (زبونك… لفّ لفّة… تمن ثواني بس / تطلع رخيصة / بفرجيك مشروع), 29.7s. Fix files: `audio/voice-tests/G3-fix-lines.json`, `G4-fix-lines.json`. Waiting for his pick.
-> Lesson: when a dialect word keeps sounding fake, swapping it for a simpler synonym works better than spelling tricks. Both G3/G4 are >25s — trim the edit or speed 1.05 if needed.
-> Starter plan = max 128 kbps (192 needs Creator). If TTS still sounds fake, best option is speech-to-speech (`eleven_multilingual_sts_v2`) from a human recording.
-> Voices added to the account: Nova - Khaled / Yazan / Mr FF / Adb Shami / Fadi / Rami / Odai.
-- Voice: **Khaled Alnajjar** (Palestinian/Levantine), `voice_id=drMurExmkWVIH5nW8snR`, added to Salah's account as "Nova - Khaled"
-- Salah does **not** want to record or clone his own voice.
-- Style that won (B4): model `eleven_v3`, stability `0.0`, style `0.6`, speed `1.2`, with v3 audio tags (`[excited]`, `[curious]`, `[serious]`, `[energetic]`, `[confident]`) and short punchy lines. Salah wants it **fast and energetic**, not calm.
-- Then master: `python tools/master_audio.py IN.mp3 OUT.mp3 --tempo 1.2`
-- Target length: **under 25s** per reel.
-- ElevenLabs plan: Starter (40k chars/month, commercial use OK).
+## Voice-over (approved 29/10 — G4 method)
+- Voice: **Khaled Alnajjar**, `voice_id=drMurExmkWVIH5nW8snR` ("Nova - Khaled"). Salah does **not** want to record or clone his own voice.
+- Model **`eleven_v4`** (newest; no style/speaker-boost), stability `0.5`, similarity `0.8`, speed `1.0`, light v3-style tags (`[excited]`, `[curious]`, `[serious]`, `[energetic]`, `[confident]`).
+- **Line by line**: 3 takes per line (with previous/next text for continuity), auto-picked by Scribe STT, stitched with 0.22s gaps, loudnorm only. **Never** speed up (no tempo, no 1.2 speed) and no compressor — that is what made B4 sound ~90% AI.
+- Write dialect words the model can say: when a word keeps sounding fake, **swap it for a simpler synonym** (worked better than tashkeel tricks). Words that failed: زبون (→"زابون"), تمن ثواني (run together), تبين, بشرّح (→"بشراح"). Ask Salah which words sound fake, then redo only those lines with `--fix`.
+- Natural pace makes reels ~28–30s (rule "under 25s" relaxed for natural sound).
+- ElevenLabs Starter: 40k chars/month, 128 kbps max, commercial use OK. Extra voices on the account: Yazan, Mr FF, Adb Shami, Fadi, Rami, Odai. Fallback if TTS ever isn't enough: speech-to-speech (`eleven_multilingual_sts_v2`) from a human recording.
 
 ```
-python tools/eleven.py tts drMurExmkWVIH5nW8snR --file scripts/reel-XX.txt --model eleven_v3 --stability 0.0 --style 0.6 --speed 1.2 --out audio/reel-XX/_raw/raw.mp3
-python tools/master_audio.py audio/reel-XX/_raw/raw.mp3 "audio/reel-XX/final.mp3" --tempo 1.2
+python tools/line_takes.py scripts/reel-XX.txt drMurExmkWVIH5nW8snR audio/reel-XX/lines --takes 3
+python tools/line_takes.py scripts/reel-XX.txt drMurExmkWVIH5nW8snR audio/reel-XX/lines --fix fixes.json --name voice-fix.mp3
+python tools/eleven.py stt audio/reel-XX/lines/voice.mp3        # check what the model actually said
+python tools/eleven.py align audio/reel-XX/final.mp3 scripts/reel-XX-captions.txt --out audio/reel-XX/words.json   # text without tashkeel/tags
 ```
 
 ## Video editing (approved 29/10 — Claude does the whole edit, not Salah)
@@ -66,7 +59,7 @@ ffmpeg -i out/reel-01-raw.mp4 -c:v libx264 -crf 18 -preset slow -pix_fmt yuv420p
 ## Connected services
 - **Higgsfield** (MCP, Plus plan) — AI video/images. Always preflight cost (`get_cost`) and get Salah's OK before spending credits.
 - **Metricool** (MCP) — brand id `7735679`, Instagram `salahhammal1`, timezone `Asia/Riyadh`. Confirm every post with Salah before scheduling.
-- **Social Media Skills** plugin installed.
+- **Social Media Skills** plugin — installed on the other PC only; not enabled on this one yet.
 
 ## Rules
 - Only real Nova Labs results/numbers in content — never invent case studies.
@@ -74,7 +67,7 @@ ffmpeg -i out/reel-01-raw.mp4 -c:v libx264 -crf 18 -preset slow -pix_fmt yuv420p
 - The "مشروعك هو الجاي" series needs a real episode every Wednesday.
 
 ## Status (update as you go)
-- Reel 1 (Sat 31/10): **voice final** = `audio/reel-01/final.mp3` (D2, 24.6s, script `scripts/reel-01-v5.txt`, B4 settings). **Scenes generated** on Higgsfield (seedance_2_5, 9:16, 720p, no audio, 28 cr each ≈ 175 cr total; balance now ~877) and saved to `video/reel-01/scene-01..06.mp4` (git-ignored — copy via USB/Drive to the other PC). Scene 7 = Nova logo card, done in CapCut. Scene 2 came out as the man looking at camera (prompt asked for looking around) — acceptable, regenerate only if Salah dislikes it. **Final video edited by Claude in Remotion** → `video/reel-01/reel-01-final.mp4` (25.5s, 1080×1920, -14 LUFS; mp4 git-ignored — re-render from `reel-studio/` on the other PC). Next: Salah reviews the video, then schedule on Metricool for Sat 31/10 ~20:30 after his OK.
+- Reel 1 (Sat 31/10): **voice final = G4** → `audio/reel-01/final.mp3` (29.7s, script `scripts/reel-01-final.txt`, word timings `audio/reel-01/words.json`, already copied into `reel-studio/`). First edit (`video/reel-01/reel-01-final.mp4`, old D2 voice + Higgsfield footage + Cairo/red style) is **rejected as not good enough** — `reel-studio/src/Reel01.tsx` timings are still the OLD voice. Next: rebuild Reel 1 in the new brand style (no AI footage, element images + motion graphics, Amin font). **Waiting on Salah: Amin font file → `brand/fonts/`, Nova logo (PNG/SVG).** Then schedule on Metricool after his OK.
 - Higgsfield batch tip: submitting 6 jobs at once returns a false "Out of credits" on some items — just resubmit the failed ones one batch later.
 - Social Media Skills plugin is not enabled on the office PC session — install it from the plugin card / claude.ai, then use `hook-writer` / `reels-script` for future scripts.
 - Inner-pause tightening (used for D2): ffmpeg `silenceremove=stop_periods=-1:stop_duration=0.3:stop_threshold=-40dB:stop_silence=0.18` after mastering.
