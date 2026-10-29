@@ -1,5 +1,6 @@
-import { Composition } from "remotion";
+import { Composition, Still } from "remotion";
 import { REEL01_SECONDS, Reel01 } from "./Reel01";
+import { BrandTest } from "./BrandTest";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -12,6 +13,7 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
       />
+      <Still id="BrandTest" component={BrandTest} width={1080} height={1920} />
     </>
   );
 };

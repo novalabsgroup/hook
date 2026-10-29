@@ -24,7 +24,7 @@ Salah Hammal runs **Nova Labs Group** (media, ads, marketing, web/app developmen
 | `.env` | `ELEVENLABS_API_KEY` — never print, read or share it |
 
 ## Brand identity (approved 29/10 — use for EVERY video)
-See `brand/BRAND.md`: maroon `#5B1817` / `#660B15`, black-navy `#10141C`, olive `#B8B441`, gold `#D8A528`, gray `#5B5E5C`, mauve `#B7AAB1`, white; light stone/plaster background with leaf shadow, olive line + olive-sprig ornaments, slanted tag shapes; font **Amin** (file needed in `brand/fonts/`).
+See `brand/BRAND.md`: maroon `#5B1817` / `#660B15`, black-navy `#10141C`, olive `#B8B441`, gold `#D8A528`, gray `#5B5E5C`, mauve `#B7AAB1`, white; light stone/plaster background with leaf shadow, olive line + olive-sprig ornaments, slanted tag shapes; font **Amin** (`brand/fonts/Amin-.otf`, loaded in `reel-studio/src/brand.ts` as `amin`; no …/✓/✗/· glyphs).
 **No AI video footage by default** (too many Higgsfield credits) — reels are motion graphics + designed element images (Higgsfield `generate_image` + `remove_background`, cheap) animated in Remotion.
 
 ## Voice-over (approved 29/10 — G4 method)
@@ -67,7 +67,7 @@ ffmpeg -i out/reel-01-raw.mp4 -c:v libx264 -crf 18 -preset slow -pix_fmt yuv420p
 - The "مشروعك هو الجاي" series needs a real episode every Wednesday.
 
 ## Status (update as you go)
-- Reel 1 (Sat 31/10): **voice final = G4** → `audio/reel-01/final.mp3` (29.7s, script `scripts/reel-01-final.txt`, word timings `audio/reel-01/words.json`, already copied into `reel-studio/`). First edit (`video/reel-01/reel-01-final.mp4`, old D2 voice + Higgsfield footage + Cairo/red style) is **rejected as not good enough** — `reel-studio/src/Reel01.tsx` timings are still the OLD voice. Next: rebuild Reel 1 in the new brand style (no AI footage, element images + motion graphics, Amin font). **Waiting on Salah: Amin font file → `brand/fonts/`, Nova logo (PNG/SVG).** Then schedule on Metricool after his OK.
+- Reel 1 (Sat 31/10): **voice final = G4** → `audio/reel-01/final.mp3` (29.7s, script `scripts/reel-01-final.txt`, word timings `audio/reel-01/words.json`, already copied into `reel-studio/`). First edit (`video/reel-01/reel-01-final.mp4`, old D2 voice + Higgsfield footage + Cairo/red style) is **rejected as not good enough** — `reel-studio/src/Reel01.tsx` timings are still the OLD voice. Next: rebuild Reel 1 in the new brand style (no AI footage, element images + motion graphics, Amin font). Amin font received and working (`BrandTest` still). **Still waiting on Salah: Nova logo (PNG/SVG).** Then schedule on Metricool after his OK.
 - Higgsfield batch tip: submitting 6 jobs at once returns a false "Out of credits" on some items — just resubmit the failed ones one batch later.
 - Social Media Skills plugin is not enabled on the office PC session — install it from the plugin card / claude.ai, then use `hook-writer` / `reels-script` for future scripts.
 - Inner-pause tightening (used for D2): ffmpeg `silenceremove=stop_periods=-1:stop_duration=0.3:stop_threshold=-40dB:stop_silence=0.18` after mastering.
