@@ -29,7 +29,10 @@ See `brand/BRAND.md`: maroon `#5B1817` / `#660B15`, black-navy `#10141C`, olive 
 
 ## Voice-over (approved)
 > ⚠️ 29/10: Salah says B4 sounds ~90% AI, and E1–E6 (v3/v2 natural) still sound fake. Root causes: double speed-up (1.2×1.2) and stability 0.0.
-> Now testing **`eleven_v4`** (newest, "most emotive"; no style/speaker-boost settings) — `audio/voice-tests/F1–F7` (Khaled, Fadi, Rami, Odai, Mr FF, Yazan, Khaled+tags), stability 0.5, speed 1.0, light master only (trim + loudnorm, no compressor, no tempo). Waiting for Salah's pick.
+> Tested **`eleven_v4`** (newest, "most emotive"; no style/speaker-boost settings): **Salah picked F7** = Khaled + v4 + v3-style tags in the text, stability 0.5, speed 1.0, light master only (trim + loudnorm, no compressor, no tempo) — but "some words still sound AI".
+> Pronunciation fixes in `scripts/reel-01-v6.txt`: tashkeel/phonetic dialect spelling (عَ محلّك، تْمَن، رَح، تْنين، بْراند). Scribe STT showed v4 drifting to MSA (على، راح، اثنين).
+> Tools: `python tools/eleven.py stt FILE` (transcript + weak words), `python tools/line_takes.py SCRIPT VOICE OUT_DIR --takes 3` (per-line takes with previous/next text, auto-pick, stitch — use it to re-do only the lines Salah flags).
+> Candidates sent 29/10: `G2` (full text, 23.2s) and `G1` (best take per line, 28s). Waiting for Salah to name the words that still sound AI.
 > Starter plan = max 128 kbps (192 needs Creator). If TTS still sounds fake, best option is speech-to-speech (`eleven_multilingual_sts_v2`) from a human recording.
 > Voices added to the account: Nova - Khaled / Yazan / Mr FF / Adb Shami / Fadi / Rami / Odai.
 - Voice: **Khaled Alnajjar** (Palestinian/Levantine), `voice_id=drMurExmkWVIH5nW8snR`, added to Salah's account as "Nova - Khaled"

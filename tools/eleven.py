@@ -144,6 +144,39 @@ def cmd_align(a):
     print(f"saved {out} ({len(words)} words)")
 
 
+def cmd_stt(a):
+    """Transcribe audio (Scribe) — used to spot words the TTS pronounced badly (low logprob)."""
+    res = transcribe(a.audio, a.model)
+    words = [w for w in res.get("words", []) if w.get("type") == "word"]
+    print(res.get("text", ""))
+    for w in words:
+        lp = w.get("logprob")
+        flag = "  <-- weak" if lp is not None and lp < a.threshold else ""
+        print(f"{w['start']:6.2f} {w['text']:<14} {lp if lp is not None else '':>8}{flag}")
+
+
+def transcribe(path, model="scribe_v1"):
+    boundary = "----nova" + os.urandom(8).hex()
+    audio = Path(path).read_bytes()
+    fields = {"model_id": model, "language_code": "ara", "timestamps_granularity": "word"}
+    body = b"".join(
+        f"--{boundary}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n".encode("utf-8")
+        for k, v in fields.items()
+    ) + (
+        f"--{boundary}\r\nContent-Disposition: form-data; name=\"file\"; filename=\"audio.mp3\"\r\n"
+        f"Content-Type: audio/mpeg\r\n\r\n"
+    ).encode("utf-8") + audio + f"\r\n--{boundary}--\r\n".encode("utf-8")
+    req = urllib.request.Request(API + "/v1/speech-to-text", data=body, method="POST")
+    req.add_header("xi-api-key", load_key())
+    req.add_header("Content-Type", f"multipart/form-data; boundary={boundary}")
+    try:
+        with urllib.request.urlopen(req, timeout=180) as resp:
+            res = json.loads(resp.read())
+    except urllib.error.HTTPError as e:
+        sys.exit(f"HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:500]}")
+    return res
+
+
 def cmd_sfx(a):
     """Sound effect / short music bed from a text prompt."""
     body = {"text": a.prompt, "prompt_influence": a.influence}
@@ -198,6 +231,12 @@ def main():
     al.add_argument("text_file")
     al.add_argument("--out", required=True)
     al.set_defaults(fn=cmd_align)
+
+    stt = sp.add_parser("stt")
+    stt.add_argument("audio")
+    stt.add_argument("--model", default="scribe_v1")
+    stt.add_argument("--threshold", type=float, default=-0.5)
+    stt.set_defaults(fn=cmd_stt)
 
     sfx = sp.add_parser("sfx")
     sfx.add_argument("prompt")
