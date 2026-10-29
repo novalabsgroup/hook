@@ -10,7 +10,7 @@
 1. نزّل **Git for Windows** من git-scm.com و**Python 3.12** من python.org (علّم ✅ على Add to PATH)
 2. افتح Terminal بالمكان اللي بدك فيه المشروع (مثلاً سطح المكتب) واكتب:
    ```
-   git clone https://github.com/USERNAME/REPO.git hook
+   git clone https://github.com/novalabsgroup/hook.git hook
    cd hook
    python -m pip install -r requirements.txt
    ```
