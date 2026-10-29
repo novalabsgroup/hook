@@ -101,19 +101,14 @@ def cmd_add(a):
 
 def cmd_tts(a):
     text = a.text if a.text else Path(a.file).read_text(encoding="utf-8")
-    body = {
-        "text": text.strip(),
-        "model_id": a.model,
-        "voice_settings": {
-            "stability": a.stability,
-            "similarity_boost": a.similarity,
-            "style": a.style,
-            "use_speaker_boost": True,
-            "speed": a.speed,
-        },
-    }
+    settings = {"stability": a.stability, "similarity_boost": a.similarity, "speed": a.speed}
+    if not a.model.startswith("eleven_v4"):  # v4 has no style / speaker boost
+        settings.update(style=a.style, use_speaker_boost=True)
+    body = {"text": text.strip(), "model_id": a.model, "voice_settings": settings}
+    if a.lang:
+        body["language_code"] = a.lang
     audio = request("POST", f"/v1/text-to-speech/{a.voice_id}",
-                    {"output_format": "mp3_44100_128"}, body, raw=True)
+                    {"output_format": a.format}, body, raw=True)
     out = Path(a.out)
     if not out.is_absolute():
         out = ROOT / out
@@ -194,6 +189,8 @@ def main():
     tts.add_argument("--similarity", type=float, default=0.8)
     tts.add_argument("--style", type=float, default=0.3)
     tts.add_argument("--speed", type=float, default=1.0)
+    tts.add_argument("--lang", help="language_code, e.g. ar")
+    tts.add_argument("--format", default="mp3_44100_128", help="e.g. mp3_44100_192 (Creator+), pcm_44100 (Pro)")
     tts.set_defaults(fn=cmd_tts)
 
     al = sp.add_parser("align")

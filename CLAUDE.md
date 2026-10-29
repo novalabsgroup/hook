@@ -28,7 +28,10 @@ See `brand/BRAND.md`: maroon `#5B1817` / `#660B15`, black-navy `#10141C`, olive 
 **No AI video footage by default** (too many Higgsfield credits) — reels are motion graphics + designed element images (Higgsfield `generate_image` + `remove_background`, cheap) animated in Remotion.
 
 ## Voice-over (approved)
-> ⚠️ 29/10: Salah says B4 sounds ~90% AI. Testing natural settings (no extra tempo) in `audio/voice-tests/` (E1–E6: Khaled v3/v2, Yazan v3/v2, Mr FF v2, Adb Shami v2). Waiting for his pick — update this section after.
+> ⚠️ 29/10: Salah says B4 sounds ~90% AI, and E1–E6 (v3/v2 natural) still sound fake. Root causes: double speed-up (1.2×1.2) and stability 0.0.
+> Now testing **`eleven_v4`** (newest, "most emotive"; no style/speaker-boost settings) — `audio/voice-tests/F1–F7` (Khaled, Fadi, Rami, Odai, Mr FF, Yazan, Khaled+tags), stability 0.5, speed 1.0, light master only (trim + loudnorm, no compressor, no tempo). Waiting for Salah's pick.
+> Starter plan = max 128 kbps (192 needs Creator). If TTS still sounds fake, best option is speech-to-speech (`eleven_multilingual_sts_v2`) from a human recording.
+> Voices added to the account: Nova - Khaled / Yazan / Mr FF / Adb Shami / Fadi / Rami / Odai.
 - Voice: **Khaled Alnajjar** (Palestinian/Levantine), `voice_id=drMurExmkWVIH5nW8snR`, added to Salah's account as "Nova - Khaled"
 - Salah does **not** want to record or clone his own voice.
 - Style that won (B4): model `eleven_v3`, stability `0.0`, style `0.6`, speed `1.2`, with v3 audio tags (`[excited]`, `[curious]`, `[serious]`, `[energetic]`, `[confident]`) and short punchy lines. Salah wants it **fast and energetic**, not calm.
