@@ -8,6 +8,10 @@ Usage:
   python tools/line_takes.py scripts/reel-01-v6.txt drMurExmkWVIH5nW8snR audio/reel-01/v6 \
       [--takes 3] [--model eleven_v4] [--stability 0.5] [--speed 1.0] [--gap 0.22]
 Writes OUT/_raw/lineNN_tK.mp3, OUT/voice.mp3 and OUT/takes.json (scores + picks).
+
+Fix only some lines (keeps the other picks from OUT/takes.json):
+  python tools/line_takes.py SCRIPT VOICE OUT_DIR --fix fixes.json --name voice-fix.mp3
+  fixes.json = {"1": ["spelling variant A", "variant B"], "4": [...]}
 """
 import argparse
 import difflib
@@ -90,28 +94,37 @@ def main():
     p.add_argument("--stability", type=float, default=0.5)
     p.add_argument("--speed", type=float, default=1.0)
     p.add_argument("--gap", type=float, default=0.22)
+    p.add_argument("--fix", help='JSON {"line_no": ["spelling variant", ...]} — redo only these lines, keep the rest')
+    p.add_argument("--name", default="voice.mp3", help="output file name inside OUT_DIR")
     a = p.parse_args()
 
     lines = [l.strip() for l in Path(a.script).read_text(encoding="utf-8").splitlines() if l.strip()]
     out = Path(a.out_dir)
     (out / "_raw").mkdir(parents=True, exist_ok=True)
-    report, picks = [], []
+    fixes = json.loads(Path(a.fix).read_text(encoding="utf-8")) if a.fix else None
+    report = json.loads((out / "takes.json").read_text(encoding="utf-8")) if fixes else [None] * len(lines)
     for i, line in enumerate(lines):
+        if fixes is not None and str(i + 1) not in fixes:
+            continue
         prev = " ".join(plain(l) for l in lines[:i])[-300:]
         nxt = plain(lines[i + 1]) if i + 1 < len(lines) else ""
-        takes = []
-        for k in range(1, a.takes + 1):
-            f = out / "_raw" / f"line{i + 1:02d}_t{k}.mp3"
-            tts(a.voice_id, line, prev, nxt, a, f)
-            s, m, c, heard = score(plain(line), eleven.transcribe(f))
-            takes.append({"file": f.name, "score": s, "match": m, "conf": c, "heard": heard})
-            print(f"line {i + 1} take {k}: score {s}  match {m}  conf {c}  | {heard}")
-        best = max(takes, key=lambda t: t["score"])
-        picks.append(out / "_raw" / best["file"])
-        report.append({"line": plain(line), "pick": best["file"], "takes": takes})
-    stitch(picks, a.gap, out / "voice.mp3")
+        variants = fixes[str(i + 1)] if fixes else [line]
+        takes = list(report[i]["takes"]) if fixes else []
+        for v, text in enumerate(variants, 1):
+            for k in range(1, a.takes + 1):
+                tag = f"_{Path(a.name).stem}_v{v}" if fixes else ""  # unique per fix run
+                f = out / "_raw" / f"line{i + 1:02d}{tag}_t{k}.mp3"
+                tts(a.voice_id, text, prev, nxt, a, f)
+                s, m, c, heard = score(plain(text), eleven.transcribe(f))
+                takes.append({"file": f.name, "text": plain(text), "score": s, "match": m, "conf": c, "heard": heard})
+                print(f"line {i + 1}{tag} take {k}: score {s}  match {m}  conf {c}  | {heard}")
+        new = [t for t in takes if t.get("text")] if fixes else takes
+        best = max(new, key=lambda t: t["score"])
+        report[i] = {"line": best.get("text", plain(line)), "pick": best["file"], "takes": takes}
+    picks = [out / "_raw" / r["pick"] for r in report]
+    stitch(picks, a.gap, out / a.name)
     (out / "takes.json").write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"\nsaved {out / 'voice.mp3'}  picks: {[p.name for p in picks]}")
+    print(f"\nsaved {out / a.name}  picks: {[p.name for p in picks]}")
 
 
 if __name__ == "__main__":

@@ -32,7 +32,9 @@ See `brand/BRAND.md`: maroon `#5B1817` / `#660B15`, black-navy `#10141C`, olive 
 > Tested **`eleven_v4`** (newest, "most emotive"; no style/speaker-boost settings): **Salah picked F7** = Khaled + v4 + v3-style tags in the text, stability 0.5, speed 1.0, light master only (trim + loudnorm, no compressor, no tempo) — but "some words still sound AI".
 > Pronunciation fixes in `scripts/reel-01-v6.txt`: tashkeel/phonetic dialect spelling (عَ محلّك، تْمَن، رَح، تْنين، بْراند). Scribe STT showed v4 drifting to MSA (على، راح، اثنين).
 > Tools: `python tools/eleven.py stt FILE` (transcript + weak words), `python tools/line_takes.py SCRIPT VOICE OUT_DIR --takes 3` (per-line takes with previous/next text, auto-pick, stitch — use it to re-do only the lines Salah flags).
-> Candidates sent 29/10: `G2` (full text, 23.2s) and `G1` (best take per line, 28s). Waiting for Salah to name the words that still sound AI.
+> Salah prefers **G1** (per-line takes, `audio/voice-tests/G-lines/`). Words he flagged as fake in G1: زبون (→"زابون"), تمن ثواني (run together), تبين, بشرّح (→"بشراح").
+> Sent 29/10: `G3` = same words, phonetic spelling (زْبون، تْمِنْ تْوانِي، تْبَيِّن، بْشَرِّح), 27.9s; `G4` = easier words instead (زبونك… لفّ لفّة… تمن ثواني بس / تطلع رخيصة / بفرجيك مشروع), 29.7s. Fix files: `audio/voice-tests/G3-fix-lines.json`, `G4-fix-lines.json`. Waiting for his pick.
+> Lesson: when a dialect word keeps sounding fake, swapping it for a simpler synonym works better than spelling tricks. Both G3/G4 are >25s — trim the edit or speed 1.05 if needed.
 > Starter plan = max 128 kbps (192 needs Creator). If TTS still sounds fake, best option is speech-to-speech (`eleven_multilingual_sts_v2`) from a human recording.
 > Voices added to the account: Nova - Khaled / Yazan / Mr FF / Adb Shami / Fadi / Rami / Odai.
 - Voice: **Khaled Alnajjar** (Palestinian/Levantine), `voice_id=drMurExmkWVIH5nW8snR`, added to Salah's account as "Nova - Khaled"
