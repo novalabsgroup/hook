@@ -23,7 +23,12 @@ Salah Hammal runs **Nova Labs Group** (media, ads, marketing, web/app developmen
 | `tools/master_audio.py` | Trim silence, compress, -14 LUFS, optional tempo |
 | `.env` | `ELEVENLABS_API_KEY` — never print, read or share it |
 
+## Brand identity (approved 29/10 — use for EVERY video)
+See `brand/BRAND.md`: maroon `#5B1817` / `#660B15`, black-navy `#10141C`, olive `#B8B441`, gold `#D8A528`, gray `#5B5E5C`, mauve `#B7AAB1`, white; light stone/plaster background with leaf shadow, olive line + olive-sprig ornaments, slanted tag shapes; font **Amin** (file needed in `brand/fonts/`).
+**No AI video footage by default** (too many Higgsfield credits) — reels are motion graphics + designed element images (Higgsfield `generate_image` + `remove_background`, cheap) animated in Remotion.
+
 ## Voice-over (approved)
+> ⚠️ 29/10: Salah says B4 sounds ~90% AI. Testing natural settings (no extra tempo) in `audio/voice-tests/` (E1–E6: Khaled v3/v2, Yazan v3/v2, Mr FF v2, Adb Shami v2). Waiting for his pick — update this section after.
 - Voice: **Khaled Alnajjar** (Palestinian/Levantine), `voice_id=drMurExmkWVIH5nW8snR`, added to Salah's account as "Nova - Khaled"
 - Salah does **not** want to record or clone his own voice.
 - Style that won (B4): model `eleven_v3`, stability `0.0`, style `0.6`, speed `1.2`, with v3 audio tags (`[excited]`, `[curious]`, `[serious]`, `[energetic]`, `[confident]`) and short punchy lines. Salah wants it **fast and energetic**, not calm.
