@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة محتوى نوفا</title>
+<style>
+  /* Local stand-ins for the Claude dashboard's theme tokens (light + dark). */
+  :root {
+    color-scheme: light;
+    --color-fg: #1d1b1a;
+    --color-fg-muted: #6f6a66;
+    --color-bg: #f6f3ef;
+    --color-panel: #ffffff;
+    --color-border-line: #e3ddd6;
+    --color-ok: #2f7d4f;
+    --color-warn: #b06a12;
+    --color-bad: #b3261e;
+    --cds-chart-muted: #c9c2ba;
+    --font-anthropic-sans: "Segoe UI", Tahoma, "Noto Sans Arabic", sans-serif;
+    --font-anthropic-serif: "Segoe UI", Tahoma, serif;
+    --cds-font-size-caption: .8rem;
+    --cds-font-size-body: .95rem;
+    --cds-font-size-heading: 1.15rem;
+    --cds-font-size-title: 1.9rem;
+    --cds-font-weight-medium: 600;
+    --cds-gap-xs: .35rem;
+    --cds-gap-sm: .6rem;
+    --cds-gap-md: 1rem;
+    --cds-gap-lg: 1.5rem;
+    --cds-gap-xl: 2.2rem;
+    --cds-pad-xs: .3rem;
+    --cds-pad-sm: .55rem;
+    --cds-pad-md: .9rem;
+    --cds-pad-lg: 1.25rem;
+    --cds-pad-xl: 1.8rem;
+    --cds-radius: 12px;
+    --cds-dur-slow: .3s;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --color-fg: #f1ece6;
+      --color-fg-muted: #a8a19a;
+      --color-bg: #171514;
+      --color-panel: #221f1d;
+      --color-border-line: #3a3532;
+      --color-ok: #6cc28d;
+      --color-warn: #e3a44a;
+      --color-bad: #f08a80;
+      --cds-chart-muted: #4b4541;
+    }
+  }
+  html, body { margin: 0; background: var(--color-bg); color: var(--color-fg); }
+  body { font-family: var(--font-anthropic-sans); }
+  #dash-root { max-width: 1280px; margin-inline: auto; padding: 2rem max(16px, 3vw) 3rem; }
+</style>
+</head>
+<body>
+<div id="dash-root"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="dash-shim.js"></script>
+<script>
+  // Load the exact same board page the Claude dashboard uses, then run its scripts.
+  fetch(`index.html?t=${Date.now()}`)
+    .then((r) => r.text())
+    .then((html) => {
+      const root = document.getElementById("dash-root");
+      root.innerHTML = html;
+      root.querySelectorAll("script").forEach((old) => {
+        const s = document.createElement("script");
+        s.textContent = old.textContent;
+        old.replaceWith(s);
+      });
+      window.dashShimLoad();
+    });
+</script>
+</body>
+</html>

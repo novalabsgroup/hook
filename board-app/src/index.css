@@ -1,0 +1,60 @@
+@import "@fontsource/ibm-plex-sans-arabic/400.css";
+@import "@fontsource/ibm-plex-sans-arabic/500.css";
+@import "@fontsource/ibm-plex-sans-arabic/600.css";
+@import "@fontsource/ibm-plex-sans-arabic/700.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Amin";
+  src: url("/fonts/Amin.otf") format("opentype");
+  font-display: swap;
+}
+
+/* Surfaces as RGB triplets so Tailwind's /opacity works. Light = stone & plaster, dark = Nova ink. */
+:root {
+  --bg: 239 233 225;
+  --panel: 250 247 243;
+  --raised: 255 255 255;
+  --line: 218 208 196;
+  --fg: 28 24 22;
+  --muted: 115 106 98;
+  --accent: 91 24 23;
+  color-scheme: light;
+}
+.dark {
+  --bg: 11 14 20;
+  --panel: 18 22 30;
+  --raised: 25 30 40;
+  --line: 40 46 58;
+  --fg: 238 232 224;
+  --muted: 148 142 134;
+  --accent: 216 165 40;
+  color-scheme: dark;
+}
+
+html, body, #root { height: 100%; }
+body {
+  @apply bg-bg text-fg font-sans antialiased;
+  font-feature-settings: "tnum" 0;
+}
+.num { font-variant-numeric: tabular-nums; }
+
+/* Soft plaster grain behind everything, very faint. */
+.grain::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: .035;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  z-index: 0;
+}
+
+.scrollbar-thin { scrollbar-width: thin; scrollbar-color: rgb(var(--line)) transparent; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}

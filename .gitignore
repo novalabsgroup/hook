@@ -16,3 +16,6 @@ Thumbs.db
 
 # node dependencies
 node_modules/
+
+# generated board wrapper
+content/board/index.doc.json

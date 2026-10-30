@@ -62,6 +62,18 @@ ffmpeg -i out/reel-XX-raw.mp4 -vf "scale=in_range=pc:out_range=tv,format=yuv420p
 - **Higgsfield** (MCP, Plus plan) — AI video/images. Always preflight cost (`get_cost`) and get Salah's OK before spending credits.
 - **Metricool** (MCP) — brand id `7735679`, Instagram `salahhammal1`, timezone `Asia/Riyadh`. Confirm every post with Salah before scheduling.
 
+## Nova Studio board (local web app — main board)
+`board-app/` — React 18 + Vite 5 + TypeScript + Tailwind 3 + framer-motion + lucide, RTL, Nova brand (Amin display font, IBM Plex Sans Arabic body, maroon/olive/gold, dark by default with light toggle). Run: `npm --prefix board-app install` once per PC, then `npm --prefix board-app run dev` (or `.claude/launch.json` → `nova-board`) → http://localhost:5180.
+- Views: نظرة عامة (next post hero + countdown, KPIs, upcoming list with thumbnails, «مطلوب منك», week progress), التقويم (Sat-first month grid, pillar colours), مراحل الإنتاج (kanban by status), المكتبة (finished reels/carousels). Click any post → side panel with the real video/carousel preview and tabs: النص / الكابشن / الرد الآلي / النشر, copy buttons.
+- Data: imports `content/posts.json` directly (hot-reloads when rebuilt). Media: Vite serves `video/` read-only at `/media/video/…` (mp4s exist only on the PC that rendered them). A scheduled post whose time has passed shows as «منشور».
+- Screenshot check: `node tools/recorder/snap.mjs http://localhost:5180/ out.png 1440 900 "<js to click>"`.
+
+## Content board (Claude dashboard)
+https://claude.ai/artifact/PBKk1aBzL4u9AQQXkLEnGu — "لوحة محتوى نوفا": status tiles, «مطلوب منك» to-do (ManyChat setups), the 30-day plan by week, and per-post detail (hook, idea, script, caption + hashtags, first comment, ManyChat keyword/public reply/DM, Metricool id, cover, AI label, credits) with copy buttons.
+- **Local version:** `python -m http.server 8787 --bind 127.0.0.1 --directory content` (or the `content-board` entry in `.claude/launch.json`) → http://localhost:8787/board/local.html. `local.html` loads the same `index.html` through `dash-shim.js` (a small stand-in for the `dash` API) and reads `content/posts.json` directly, so it shows changes as soon as the JSON is rebuilt — no upload needed.
+- Data = `content/posts.json`, built by `python tools/build_board_data.py` from the calendar + the `DETAILS` dict (add each produced post there).
+- **Keep it current** whenever a post changes status or gets its script/caption: rebuild → upload `content/posts.json` as an asset to the board (`Artifact` publish `asset: true`) → `ArtifactData` update `datasets/posts` with the new `source.url` and `updated.at`. Page source: `content/board/index.html` (store doc `files/index.html` = `{text}`; `index.doc.json` is the generated wrapper).
+
 ## Project skills (`.claude/skills/`, synced with the repo — work on both PCs)
 | Skill | Use for |
 |-------|---------|

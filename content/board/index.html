@@ -1,0 +1,422 @@
+<meta name="dash-one-writer">
+<style>
+  .nb {
+    --nb-gap: var(--cds-gap-md);
+    --nb-brand: #7a1f1d;
+    font-family: var(--font-anthropic-sans), "Segoe UI", Tahoma, "Noto Sans Arabic", sans-serif;
+    display: grid;
+    gap: var(--cds-gap-lg);
+  }
+  .nb-head { display: grid; gap: var(--cds-gap-xs); }
+  .nb-title {
+    margin: 0;
+    font-family: var(--font-anthropic-serif), "Segoe UI", Tahoma, serif;
+    font-weight: 400;
+    font-size: var(--cds-font-size-title);
+    text-wrap: balance;
+  }
+  .nb-title::after { content: ""; display: block; width: 3.5rem; height: 3px; margin-top: var(--cds-gap-xs); border-radius: 2px; background: var(--nb-brand); }
+  .nb-lede { margin: 0; color: var(--color-fg-muted); font-size: var(--cds-font-size-body); }
+  .nb-lede b { color: var(--color-fg); font-weight: 600; }
+
+  .nb-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr)); gap: var(--nb-gap); }
+  .nb-tile { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md) var(--cds-pad-lg); display: grid; gap: var(--cds-gap-xs); }
+  .nb-tile-label { display: flex; align-items: center; gap: var(--cds-gap-xs); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .nb-tile-num { font-family: var(--font-anthropic-serif), serif; font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; line-height: 1.1; }
+  .nb-dot { width: .55rem; height: .55rem; border-radius: 50%; background: var(--color-fg-muted); flex: none; }
+  .nb-dot.ok, .nb-pill.ok { --c: var(--color-ok); }
+  .nb-dot.warn, .nb-pill.warn { --c: var(--color-warn); }
+  .nb-dot.info, .nb-pill.info { --c: var(--nb-info, #3d6fb6); }
+  .nb-dot.muted, .nb-pill.muted { --c: var(--color-fg-muted); }
+  .nb-dot { background: var(--c, var(--color-fg-muted)); }
+
+  .nb-pipe { display: flex; height: .6rem; border-radius: 999px; overflow: hidden; background: var(--color-border-line); }
+  .nb-pipe > span { display: block; height: 100%; }
+
+  .nb-todo { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md) var(--cds-pad-lg); display: grid; gap: var(--cds-gap-sm); }
+  .nb-todo h2, .nb-section-title { margin: 0; font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); }
+  .nb-todo-list { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--cds-gap-xs); }
+  .nb-todo-list li { display: flex; gap: var(--cds-gap-sm); align-items: baseline; font-size: var(--cds-font-size-body); }
+  .nb-todo-list li::before { content: ""; width: .5rem; height: .5rem; border-radius: 50%; background: var(--color-warn); flex: none; transform: translateY(-1px); }
+  .nb-todo-list small { color: var(--color-fg-muted); }
+
+  .nb-main { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: var(--cds-gap-lg); align-items: start; }
+  @media (max-width: 860px) { .nb-main { grid-template-columns: minmax(0, 1fr); } }
+
+  .nb-filters { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs); margin-block: var(--cds-gap-sm); }
+  .nb-chipbtn { font: inherit; font-size: var(--cds-font-size-caption); padding: .3rem .8rem; border-radius: 999px; border: 1px solid var(--color-border-line); background: var(--color-panel); color: var(--color-fg); cursor: pointer; }
+  .nb-chipbtn[aria-pressed="true"] { background: var(--color-fg); color: var(--color-bg); border-color: var(--color-fg); }
+  .nb-chipbtn:focus-visible, .nb-card:focus-visible, .nb-copy:focus-visible { outline: 2px solid var(--nb-brand); outline-offset: 2px; }
+
+  .nb-board { display: grid; gap: var(--cds-gap-lg); min-height: 12rem; }
+  .nb-week { display: grid; gap: var(--cds-gap-sm); }
+  .nb-week-head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--cds-gap-sm); border-bottom: 1px solid var(--color-border-line); padding-bottom: var(--cds-gap-xs); }
+  .nb-week-head h3 { margin: 0; font-size: var(--cds-font-size-body); font-weight: 600; }
+  .nb-week-head span { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .nb-cards { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--cds-gap-xs); }
+  .nb-card { width: 100%; text-align: start; font: inherit; color: inherit; display: grid; grid-template-columns: 3.4rem minmax(0, 1fr); gap: var(--cds-gap-md); align-items: start; padding: var(--cds-pad-sm) var(--cds-pad-md); background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); cursor: pointer; transition: border-color .15s; }
+  .nb-card:hover { border-color: var(--color-fg-muted); }
+  .nb-card[aria-current="true"] { border-color: var(--nb-brand); box-shadow: inset -3px 0 0 var(--nb-brand); }
+  .nb-date { display: grid; justify-items: center; line-height: 1.15; padding-top: .1rem; }
+  .nb-date b { font-family: var(--font-anthropic-serif), serif; font-weight: 400; font-size: 1.45rem; font-variant-numeric: tabular-nums; }
+  .nb-date span { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .nb-card-body { display: grid; gap: .35rem; min-width: 0; }
+  .nb-meta { display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; }
+  .nb-tag { font-size: .72rem; padding: .05rem .5rem; border-radius: 999px; border: 1px solid var(--color-border-line); color: var(--color-fg-muted); }
+  .nb-pill { font-size: .72rem; padding: .05rem .55rem; border-radius: 999px; color: var(--c); border: 1px solid currentColor; display: inline-flex; align-items: center; gap: .3rem; }
+  .nb-pill::before { content: ""; width: .4rem; height: .4rem; border-radius: 50%; background: currentColor; }
+  .nb-hook { font-size: var(--cds-font-size-body); font-weight: 500; overflow-wrap: anywhere; }
+  .nb-time { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+
+  .nb-detail { position: sticky; top: var(--cds-gap-md); background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: grid; gap: var(--cds-gap-md); max-height: calc(100vh - 2rem); overflow: auto; }
+  .nb-detail-eyebrow { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); letter-spacing: .02em; }
+  .nb-detail-hook { margin: 0; font-family: var(--font-anthropic-serif), "Segoe UI", serif; font-weight: 400; font-size: var(--cds-font-size-heading); line-height: 1.35; text-wrap: balance; }
+  .nb-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr)); gap: var(--cds-gap-sm); margin: 0; }
+  .nb-facts div { display: grid; gap: .1rem; }
+  .nb-facts dt { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .nb-facts dd { margin: 0; font-size: var(--cds-font-size-body); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+  .nb-block { display: grid; gap: var(--cds-gap-xs); border-top: 1px solid var(--color-border-line); padding-top: var(--cds-gap-md); }
+  .nb-block-head { display: flex; justify-content: space-between; align-items: center; gap: var(--cds-gap-sm); }
+  .nb-block-head h4 { margin: 0; font-size: var(--cds-font-size-body); font-weight: 600; }
+  .nb-text { margin: 0; white-space: pre-line; font-size: var(--cds-font-size-body); line-height: 1.75; overflow-wrap: anywhere; }
+  .nb-text.soft { color: var(--color-fg-muted); }
+  .nb-quote { margin: 0; padding: var(--cds-pad-sm) var(--cds-pad-md); border-radius: var(--cds-radius); background: var(--color-bg); border: 1px solid var(--color-border-line); white-space: pre-line; line-height: 1.75; overflow-wrap: anywhere; }
+  .nb-copy { font: inherit; font-size: var(--cds-font-size-caption); padding: .2rem .65rem; border-radius: 999px; border: 1px solid var(--color-border-line); background: transparent; color: var(--color-fg); cursor: pointer; display: inline-flex; gap: .3rem; align-items: center; }
+  .nb-copy::after { content: "نسخ"; }
+  .nb-copy.done::after { content: "انتسخ"; color: var(--color-ok); }
+  .nb-ar { display: grid; gap: var(--cds-gap-sm); }
+  .nb-ar-status { font-size: var(--cds-font-size-caption); color: var(--color-warn); }
+  .nb-kw { display: inline-block; font-size: var(--cds-font-size-body); font-weight: 600; padding: .1rem .6rem; border-radius: 6px; background: var(--color-bg); border: 1px dashed var(--color-border-line); }
+  .nb-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+
+  [data-dash-source-state=refreshing] { opacity: .5; transition: opacity var(--cds-dur-slow); }
+  [data-dash-source-state=empty] { color: transparent; }
+</style>
+
+<div class="nb" dir="rtl">
+  <header class="nb-head">
+    <h1 class="nb-title" id="board-title">لوحة محتوى نوفا</h1>
+    <p class="nb-lede"><b data-draw="sched" data-source="status_counts" data-field="n" data-where="status=scheduled">—</b> منشورات مجدولة من أصل <b data-draw="total" data-source="summary" data-field="total">—</b> بالخطة، وأقرب منشور جاي: <b data-draw="next" data-source="summary" data-field="next_hook">—</b></p>
+  </header>
+
+  <section class="nb-tiles" aria-label="حالة المنشورات" id="status">
+    <div class="nb-tile">
+      <span class="nb-tile-label"><i class="nb-dot ok"></i>مجدول على Metricool</span>
+      <span class="nb-tile-num" data-draw="tile" data-status="scheduled" data-source="status_counts" data-field="n" data-where="status=scheduled">—</span>
+    </div>
+    <div class="nb-tile">
+      <span class="nb-tile-label"><i class="nb-dot warn"></i>جاهز للمراجعة</span>
+      <span class="nb-tile-num" data-draw="tile" data-status="review" data-source="status_counts" data-field="n" data-where="status=review">—</span>
+    </div>
+    <div class="nb-tile">
+      <span class="nb-tile-label"><i class="nb-dot info"></i>سكريبت مكتوب</span>
+      <span class="nb-tile-num" data-draw="tile" data-status="script" data-source="status_counts" data-field="n" data-where="status=script">—</span>
+    </div>
+    <div class="nb-tile">
+      <span class="nb-tile-label"><i class="nb-dot muted"></i>فكرة بالخطة</span>
+      <span class="nb-tile-num" data-draw="tile" data-status="idea" data-source="status_counts" data-field="n" data-where="status=idea">—</span>
+    </div>
+  </section>
+
+  <div class="nb-pipe" data-draw="pipe" data-source="status_counts" role="img" aria-label="توزيع المنشورات حسب الحالة"></div>
+
+  <section class="nb-todo" id="todo" aria-labelledby="todo-title">
+    <h2 id="todo-title">مطلوب منك قبل النشر</h2>
+    <ul class="nb-todo-list" data-draw="todo" data-source="posts"></ul>
+  </section>
+
+  <div class="nb-main">
+    <section aria-labelledby="plan-title" id="plan">
+      <h2 class="nb-section-title" id="plan-title">خطة المحتوى</h2>
+      <div class="nb-filters" role="group" aria-label="فلترة حسب الأسبوع">
+        <button type="button" class="nb-chipbtn" data-week="all" aria-pressed="true">كل الأسابيع</button>
+        <button type="button" class="nb-chipbtn" data-week="1" aria-pressed="false">الأسبوع 1</button>
+        <button type="button" class="nb-chipbtn" data-week="2" aria-pressed="false">الأسبوع 2</button>
+        <button type="button" class="nb-chipbtn" data-week="3" aria-pressed="false">الأسبوع 3</button>
+        <button type="button" class="nb-chipbtn" data-week="4" aria-pressed="false">الأسبوع 4</button>
+      </div>
+      <div class="nb-board" data-draw="board" data-source="posts"></div>
+    </section>
+
+    <aside class="nb-detail" aria-labelledby="detail-title" id="detail">
+      <div>
+        <div class="nb-detail-eyebrow" id="detail-title">تفاصيل المنشور · <span data-draw="field" data-field="day" data-source="posts">—</span> <span data-draw="field" data-field="date" data-source="posts">—</span></div>
+        <p class="nb-detail-hook" data-draw="field" data-field="hook" data-source="posts">—</p>
+      </div>
+
+      <dl class="nb-facts">
+        <div><dt>الحالة</dt><dd data-draw="field" data-field="status" data-source="posts">—</dd></div>
+        <div><dt>النوع</dt><dd data-draw="field" data-field="type" data-source="posts">—</dd></div>
+        <div><dt>الركيزة</dt><dd data-draw="field" data-field="pillar" data-source="posts">—</dd></div>
+        <div><dt>وقت النشر</dt><dd data-draw="field" data-field="time" data-source="posts">—</dd></div>
+        <div><dt>المدة</dt><dd data-draw="field" data-field="duration" data-source="posts">—</dd></div>
+        <div><dt>الـCTA</dt><dd data-draw="field" data-field="cta" data-source="posts">—</dd></div>
+      </dl>
+
+      <div class="nb-block">
+        <div class="nb-block-head"><h4>الفكرة</h4></div>
+        <p class="nb-text soft" data-draw="field" data-field="idea" data-source="posts">—</p>
+      </div>
+
+      <div class="nb-block" data-need="script">
+        <div class="nb-block-head"><h4>النص (التعليق الصوتي / السلايدات)</h4><button type="button" class="nb-copy" data-copy="script" aria-label="نسخ النص"></button></div>
+        <p class="nb-quote" data-draw="field" data-field="script" data-source="posts">—</p>
+      </div>
+
+      <div class="nb-block" data-need="caption">
+        <div class="nb-block-head"><h4>الكابشن</h4><button type="button" class="nb-copy" data-copy="caption,hashtags" aria-label="نسخ الكابشن مع الهاشتاغات"></button></div>
+        <p class="nb-quote" data-draw="field" data-field="caption" data-source="posts">—</p>
+        <p class="nb-text soft" data-draw="field" data-field="hashtags" data-source="posts">—</p>
+      </div>
+
+      <div class="nb-block" data-need="first_comment">
+        <div class="nb-block-head"><h4>أول تعليق</h4><button type="button" class="nb-copy" data-copy="first_comment" aria-label="نسخ أول تعليق"></button></div>
+        <p class="nb-text" data-draw="field" data-field="first_comment" data-source="posts">—</p>
+      </div>
+
+      <div class="nb-block" data-need="ar_keyword">
+        <div class="nb-block-head"><h4>الرد الآلي (ManyChat)</h4><button type="button" class="nb-copy" data-copy="ar_dm" aria-label="نسخ رسالة الخاص"></button></div>
+        <div class="nb-ar">
+          <p class="nb-ar-status" data-draw="field" data-field="ar_status" data-source="posts">—</p>
+          <div><div class="nb-label">الكلمة اللي بتشغّله</div><span class="nb-kw" data-draw="field" data-field="ar_keyword" data-source="posts">—</span></div>
+          <div><div class="nb-label">الرد العلني على التعليق</div><p class="nb-text" data-draw="field" data-field="ar_reply" data-source="posts">—</p></div>
+          <div><div class="nb-label">رسالة الخاص</div><p class="nb-quote" data-draw="field" data-field="ar_dm" data-source="posts">—</p></div>
+        </div>
+      </div>
+      <div class="nb-block" data-need-not="ar_keyword">
+        <div class="nb-block-head"><h4>الرد الآلي (ManyChat)</h4></div>
+        <p class="nb-text soft">ما في رد آلي لهالمنشور، الـCTA متابعة أو حفظ.</p>
+      </div>
+
+      <div class="nb-block" data-need="metricool_id">
+        <div class="nb-block-head"><h4>النشر</h4></div>
+        <dl class="nb-facts">
+          <div><dt>Metricool</dt><dd data-draw="field" data-field="metricool_id" data-source="posts">—</dd></div>
+          <div><dt>الغلاف</dt><dd data-draw="field" data-field="cover" data-source="posts">—</dd></div>
+          <div><dt>علامة AI</dt><dd data-draw="field" data-field="ai_label" data-source="posts">—</dd></div>
+          <div><dt>كريدت Higgsfield</dt><dd data-draw="field" data-field="credits" data-source="posts">—</dd></div>
+          <div><dt>الملف</dt><dd data-draw="field" data-field="file" data-source="posts">—</dd></div>
+        </dl>
+      </div>
+
+      <div class="nb-block" data-need="notes">
+        <div class="nb-block-head"><h4>ملاحظات</h4></div>
+        <p class="nb-text" data-draw="field" data-field="notes" data-source="posts">—</p>
+      </div>
+
+      <p class="nb-text soft" data-need-not="script">لسا ما انكتب سكريبت هالمنشور. اطلب من Claude: «اكتبلي ريل هالأسبوع».</p>
+    </aside>
+  </div>
+</div>
+
+<script>
+  // Status codes in the data → Arabic label and colour class.
+  const NB_STATUS = {
+    scheduled: { label: "مجدول", cls: "ok" },
+    review: { label: "جاهز للمراجعة", cls: "warn" },
+    ready: { label: "جاهز", cls: "info" },
+    script: { label: "سكريبت مكتوب", cls: "info" },
+    idea: { label: "فكرة", cls: "muted" },
+  };
+  window.nb = window.nb || { week: "all", sel: null };
+
+  dash.calc("status_counts", {
+    title: "Posts by status",
+    description: "Counts the posts in the plan by their status.",
+    inputs: ["posts"],
+    fn: (posts) => ["scheduled", "review", "ready", "script", "idea"].map((s) => ({ status: s, n: posts.filter((p) => p.status === s).length })),
+  });
+
+  dash.calc("summary", {
+    title: "Plan summary",
+    description: "Total posts and the earliest scheduled one.",
+    inputs: ["posts"],
+    fn: (posts) => {
+      const next = posts.filter((p) => p.status === "scheduled").sort((a, b) => (a.date < b.date ? -1 : 1))[0];
+      return [{ total: posts.length, next_hook: next ? next.hook : "", next_date: next ? next.date : "" }];
+    },
+  });
+
+  const nbRows = () => {
+    const d = dash.data("posts");
+    return d.status === "ok" ? [...d.data].sort((a, b) => Number(a.n) - Number(b.n)) : [];
+  };
+  const nbSelected = () => {
+    const rows = nbRows();
+    return rows.find((r) => r.id === window.nb.sel) || rows[0] || null;
+  };
+  const nbDate = (iso) => {
+    const [y, m, d] = String(iso).split("-").map(Number);
+    return { d, m, label: new Intl.DateTimeFormat("ar-EG-u-nu-latn", { day: "numeric", month: "long", timeZone: "UTC" }).format(new Date(Date.UTC(y, m - 1, d))) };
+  };
+
+  // Show or hide the detail blocks that depend on the selected post having a field.
+  const nbVisibility = () => {
+    const r = nbSelected();
+    document.querySelectorAll("[data-need]").forEach((el) => { el.hidden = !r || !r[el.dataset.need]; });
+    document.querySelectorAll("[data-need-not]").forEach((el) => { el.hidden = !r || !!r[el.dataset.needNot]; });
+  };
+  dash.onData(nbVisibility);
+
+  dash.draw("tile", (el) => {
+    const d = dash.data("status_counts");
+    const row = d.status === "ok" ? d.data.find((r) => r.status === el.dataset.status) : null;
+    el.textContent = row ? d3.format(",")(row.n) : "—";
+  });
+
+  dash.draw("sched", (el) => {
+    const d = dash.data("status_counts");
+    const row = d.status === "ok" ? d.data.find((r) => r.status === "scheduled") : null;
+    el.textContent = row ? d3.format(",")(row.n) : "—";
+  });
+
+  dash.draw("total", (el) => {
+    const d = dash.data("summary");
+    el.textContent = d.status === "ok" && d.data[0] ? d3.format(",")(d.data[0].total) : "—";
+  });
+
+  dash.draw("next", (el) => {
+    const d = dash.data("summary");
+    const r = d.status === "ok" ? d.data[0] : null;
+    el.textContent = r && r.next_hook ? `${r.next_hook} (${nbDate(r.next_date).label})` : "—";
+  });
+
+  dash.draw("pipe", (el) => {
+    const d = dash.data("status_counts");
+    el.replaceChildren();
+    if (d.status !== "ok") return;
+    const total = d3.sum(d.data, (r) => r.n) || 1;
+    const color = { ok: "var(--color-ok)", warn: "var(--color-warn)", info: "var(--nb-info, #3d6fb6)", muted: "var(--cds-chart-muted)" };
+    d.data.filter((r) => r.n > 0).forEach((r) => {
+      const s = document.createElement("span");
+      s.style.width = `${(r.n / total) * 100}%`;
+      s.style.background = color[NB_STATUS[r.status].cls];
+      s.title = `${NB_STATUS[r.status].label}: ${r.n}`;
+      el.append(s);
+    });
+  });
+
+  dash.draw("todo", (el) => {
+    el.replaceChildren();
+    const rows = nbRows().filter((r) => r.ar_status);
+    if (!rows.length) {
+      const li = document.createElement("li");
+      li.textContent = "ما في شي مطلوب منك هلأ.";
+      el.append(li);
+      return;
+    }
+    rows.forEach((r) => {
+      const li = document.createElement("li");
+      li.dataset.key = r.id;
+      const t = document.createElement("span");
+      t.textContent = `رد آلي لكلمة «${r.ar_keyword}»: ${r.ar_status}`;
+      const s = document.createElement("small");
+      s.textContent = ` · ${r.day} ${nbDate(r.date).label}`;
+      li.append(t, s);
+      el.append(li);
+    });
+  });
+
+  dash.draw("board", (el) => {
+    el.replaceChildren();
+    const rows = nbRows();
+    if (!rows.length) { el.textContent = "—"; return; }
+    if (!window.nb.sel) window.nb.sel = rows[0].id;
+    const shown = rows.filter((r) => window.nb.week === "all" || String(r.week) === window.nb.week);
+    d3.groups(shown, (r) => r.week).forEach(([week, items]) => {
+      const sec = document.createElement("div");
+      sec.className = "nb-week";
+      const head = document.createElement("div");
+      head.className = "nb-week-head";
+      const h = document.createElement("h3");
+      h.textContent = `الأسبوع ${week}`;
+      const range = document.createElement("span");
+      range.textContent = `${nbDate(items[0].date).label} – ${nbDate(items[items.length - 1].date).label} · ${items.filter((r) => r.status === "scheduled").length} من ${items.length} مجدول`;
+      head.append(h, range);
+      const ul = document.createElement("ul");
+      ul.className = "nb-cards";
+      items.forEach((r) => {
+        const st = NB_STATUS[r.status] || NB_STATUS.idea;
+        const li = document.createElement("li");
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "nb-card";
+        b.dataset.key = r.id;
+        b.setAttribute("aria-current", r.id === window.nb.sel ? "true" : "false");
+        const dt = nbDate(r.date);
+        const date = document.createElement("div");
+        date.className = "nb-date";
+        const num = document.createElement("b");
+        num.textContent = dt.d;
+        const day = document.createElement("span");
+        day.textContent = r.day;
+        date.append(num, day);
+        const body = document.createElement("div");
+        body.className = "nb-card-body";
+        const meta = document.createElement("div");
+        meta.className = "nb-meta";
+        const pill = document.createElement("span");
+        pill.className = `nb-pill ${st.cls}`;
+        pill.textContent = st.label;
+        meta.append(pill);
+        [r.type, r.pillar].filter(Boolean).forEach((txt) => {
+          const tag = document.createElement("span");
+          tag.className = "nb-tag";
+          tag.textContent = txt;
+          meta.append(tag);
+        });
+        const hook = document.createElement("div");
+        hook.className = "nb-hook";
+        hook.textContent = r.hook;
+        body.append(meta, hook);
+        if (r.time) {
+          const time = document.createElement("div");
+          time.className = "nb-time";
+          time.textContent = `${dt.label} · ${r.time} الصبح (الرياض/إسطنبول)`;
+          body.append(time);
+        }
+        b.append(date, body);
+        b.addEventListener("click", () => {
+          window.nb.sel = r.id;
+          nbVisibility();
+          dash.draw("board");
+          dash.draw("field");
+        });
+        li.append(b);
+        ul.append(li);
+      });
+      sec.append(head, ul);
+      el.append(sec);
+    });
+  });
+
+  dash.draw("field", (el) => {
+    const r = nbSelected();
+    const f = el.dataset.field;
+    if (!r) { el.textContent = "—"; return; }
+    el.setAttribute("data-where", `id=${encodeURIComponent(r.id)}`);
+    let v = r[f];
+    if (f === "status") v = (NB_STATUS[v] || NB_STATUS.idea).label;
+    if (f === "date") v = nbDate(v).label;
+    if (f === "time" && v) v = `${v} الصبح`;
+    el.textContent = v || "—";
+  });
+
+  document.querySelectorAll(".nb-chipbtn[data-week]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      window.nb.week = btn.dataset.week;
+      document.querySelectorAll(".nb-chipbtn[data-week]").forEach((b) => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+      dash.draw("board");
+    });
+  });
+
+  document.querySelectorAll(".nb-copy[data-copy]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const r = nbSelected();
+      if (!r) return;
+      const text = btn.dataset.copy.split(",").map((f) => r[f]).filter(Boolean).join("\n\n");
+      const done = () => { btn.classList.add("done"); setTimeout(() => btn.classList.remove("done"), 1600); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done).catch(() => {});
+    });
+  });
+</script>
