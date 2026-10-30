@@ -59,7 +59,15 @@ ffmpeg -i out/reel-01-v2-raw.mp4 -c:v libx264 -crf 18 -preset slow -pix_fmt yuv4
 ## Connected services
 - **Higgsfield** (MCP, Plus plan) — AI video/images. Always preflight cost (`get_cost`) and get Salah's OK before spending credits.
 - **Metricool** (MCP) — brand id `7735679`, Instagram `salahhammal1`, timezone `Asia/Riyadh`. Confirm every post with Salah before scheduling.
-- **Social Media Skills** plugin — installed on the other PC only; not enabled on this one yet.
+
+## Project skills (`.claude/skills/`, synced with the repo — work on both PCs)
+| Skill | Use for |
+|-------|---------|
+| `nova-hook` | 6 Syrian-dialect hooks per topic (voice line + on-screen text) |
+| `nova-reel-script` | Hook/calendar entry → voice script, captions text, scene plan, IG caption |
+| `nova-reel-produce` | Approved script → voice (G4) → images → Remotion edit → render → Metricool |
+
+Use these instead of third-party social plugins. `charlie947/social-media-skills` was reviewed 30/10 and not installed (LinkedIn-focused, forces British English).
 
 ## Rules
 - Only real Nova Labs results/numbers in content — never invent case studies.
@@ -69,5 +77,5 @@ ffmpeg -i out/reel-01-v2-raw.mp4 -c:v libx264 -crf 18 -preset slow -pix_fmt yuv4
 ## Status (update as you go)
 - Reel 1 (Sat 31/10): **v2 done** → `video/reel-01/reel-01-v2.mp4` (31.1s, 1080×1920, -14 LUFS, mp4 git-ignored — re-render with `Reel01v2`). Brand style, Amin, G4 voice, 9 element images (13.5 credits; Higgsfield balance ~864). Waiting for Salah's review. Still missing: Nova logo (end card shows text "NOVA LABS GROUP"). After OK → schedule on Metricool Sat 31/10 ~20:30.
 - Higgsfield batch tip: submitting 6 jobs at once returns a false "Out of credits" on some items — just resubmit the failed ones one batch later.
-- Social Media Skills plugin is not enabled on the office PC session — install it from the plugin card / claude.ai, then use `hook-writer` / `reels-script` for future scripts.
+- Office PC set up 30/10: Python requirements, `reel-studio` npm packages and Remotion headless browser installed; test still rendered OK.
 - Inner-pause tightening (used for D2): ffmpeg `silenceremove=stop_periods=-1:stop_duration=0.3:stop_threshold=-40dB:stop_silence=0.18` after mastering.
