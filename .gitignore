@@ -13,3 +13,6 @@ __pycache__/
 *.pyc
 desktop.ini
 Thumbs.db
+
+# node dependencies
+node_modules/

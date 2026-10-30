@@ -110,6 +110,7 @@ def main():
         nxt = plain(lines[i + 1]) if i + 1 < len(lines) else ""
         variants = fixes[str(i + 1)] if fixes else [line]
         takes = list(report[i]["takes"]) if fixes else []
+        first_new = len(takes)
         for v, text in enumerate(variants, 1):
             for k in range(1, a.takes + 1):
                 tag = f"_{Path(a.name).stem}_v{v}" if fixes else ""  # unique per fix run
@@ -118,8 +119,9 @@ def main():
                 s, m, c, heard = score(plain(text), eleven.transcribe(f))
                 takes.append({"file": f.name, "text": plain(text), "score": s, "match": m, "conf": c, "heard": heard})
                 print(f"line {i + 1}{tag} take {k}: score {s}  match {m}  conf {c}  | {heard}")
-        new = [t for t in takes if t.get("text")] if fixes else takes
-        best = max(new, key=lambda t: t["score"])
+        # A fix only competes among its own new takes: STT can't hear "sounds fake",
+        # so an older take must never win back just because it transcribed cleaner.
+        best = max(takes[first_new:], key=lambda t: t["score"])
         report[i] = {"line": best.get("text", plain(line)), "pick": best["file"], "takes": takes}
     picks = [out / "_raw" / r["pick"] for r in report]
     stitch(picks, a.gap, out / a.name)

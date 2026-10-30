@@ -46,13 +46,17 @@ Reuse `audio/sfx/` (whoosh, pop, tick, impact, cashing, glitch, music-bed). Only
 ```
 cd reel-studio && npx remotion render ReelXX out/reel-XX-raw.mp4 --codec=h264 --crf=18
 FF=$(python -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())")
-"$FF" -y -i out/reel-XX-raw.mp4 -c:v libx264 -crf 18 -preset slow -pix_fmt yuv420p -movflags +faststart -af loudnorm=I=-14:TP=-1.5:LRA=9 -c:a aac -b:a 192k ../video/reel-XX/reel-XX.mp4
+"$FF" -y -i out/reel-XX-raw.mp4 -vf "scale=in_range=pc:out_range=tv,format=yuv420p" -color_range tv -c:v libx264 -crf 18 -preset slow -movflags +faststart -af loudnorm=I=-14:TP=-1.5:LRA=9 -ar 48000 -c:a aac -b:a 192k ../video/reel-XX/reel-XX.mp4
 ```
-Check duration, 1080×1920, and that the file plays. ⛔ Send the mp4 to Salah for review; apply notes and re-render.
+(The range fix matters: Remotion outputs full-range `yuvj420p`, and loudnorm alone resamples audio to 96 kHz.)
+Check duration, 1080×1920, `yuv420p(tv)`, 48 kHz, ~-14 LUFS (`-af ebur128 -f null -`), and that the file plays.
+
+Before rendering, a quick low-res full preview (`--scale=0.35 --crf=28`) plus a frame contact sheet catches layout mistakes faster than single stills. ⛔ Send the mp4 to Salah for review; apply notes and re-render.
 
 ## 7. Schedule (Metricool)
 - Brand id `7735679`, timezone `Asia/Riyadh`, network `instagram`, `instagramData.type: "REEL"`. Use `getBestTimeToPostByNetwork` if the calendar has no time (default 20:00–21:30).
-- Metricool needs a **public URL** for the video. If there is none, ask Salah for a Google Drive/Dropbox link to the final mp4, or give him the caption to attach the video himself in Metricool.
+- Metricool needs a **public URL** for the video: upload the final mp4 with Higgsfield `media_upload`, `curl -X PUT -H "Content-Type: video/mp4" -H "If-None-Match: *" --data-binary @FILE "UPLOAD_URL"`, then `media_confirm` (type video) and use the returned cloudfront `url` (check `Content-Length` matches the local file). Metricool copies it into its own storage.
+- Default time 10:00 Asia/Riyadh (Metricool best-time peak); `videoCoverMilliseconds` = a frame where the hook tag is on screen.
 - Caption + first comment + cover from `video/reel-XX/scenes.md`. Ask Salah about `isAiGenerated` (AI voice and AI images are used).
 - ⛔ Show date, time, caption and media, get an explicit yes, then `createScheduledPost`. Report the `plannerUrl`.
 
