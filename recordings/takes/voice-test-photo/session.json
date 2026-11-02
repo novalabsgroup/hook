@@ -6,7 +6,7 @@
     {
      "file": "line-01-take-1.wav",
      "pass": true,
-     "score": 1.0,
+     "score": 1,
      "heard": "صورت منتجك على الطاولة ونزلته على Instagram؟",
      "reason": "",
      "words": [
@@ -41,7 +41,7 @@
     {
      "file": "line-01-take-2.wav",
      "pass": true,
-     "score": 1.0,
+     "score": 1,
      "heard": "صورت منتجك على الطاولة ونزلته على Instagram؟",
      "reason": "",
      "words": [
@@ -76,7 +76,7 @@
     {
      "file": "line-01-take-3.wav",
      "pass": true,
-     "score": 1.0,
+     "score": 1,
      "heard": "صورت منتجك عالطاولة نزلته على Instagram",
      "reason": "",
      "words": [
@@ -111,7 +111,7 @@
     {
      "file": "line-01-take-4.wav",
      "pass": false,
-     "score": 0.0,
+     "score": 0,
      "heard": "سويت؟",
      "reason": "في كلمة ناقصة أو غلط",
      "words": [
@@ -146,7 +146,7 @@
     {
      "file": "line-01-take-5.wav",
      "pass": true,
-     "score": 1.0,
+     "score": 1,
      "heard": "صورت منتجك على الطاولة، نزلته على Instagram",
      "reason": "",
      "words": [
@@ -181,7 +181,7 @@
     {
      "file": "line-01-take-6.wav",
      "pass": true,
-     "score": 1.0,
+     "score": 1,
      "heard": "صورت منتجك على الطاولة ونزلته على Instagram؟",
      "reason": "",
      "words": [
@@ -216,7 +216,7 @@
     {
      "file": "line-01-take-7.wav",
      "pass": true,
-     "score": 1.0,
+     "score": 1,
      "heard": "صورت منتجك على الطاولة ونزلته على Instagram؟",
      "reason": "",
      "words": [
@@ -251,7 +251,7 @@
     {
      "file": "line-01-take-8.wav",
      "pass": true,
-     "score": 1.0,
+     "score": 1,
      "heard": "صورت منتجك على الطاولة ونزلته على Instagram؟",
      "reason": "",
      "words": [
@@ -286,7 +286,7 @@
     {
      "file": "line-01-take-9.wav",
      "pass": true,
-     "score": 1.0,
+     "score": 1,
      "heard": "صورت منتجك على الطاولة، نزلته على Instagram",
      "reason": "",
      "words": [
@@ -321,7 +321,7 @@
     {
      "file": "line-01-take-10.wav",
      "pass": true,
-     "score": 1.0,
+     "score": 1,
      "heard": "صورت منتجك على الطاولة ونزلته على Instagram؟",
      "reason": "",
      "words": [
@@ -356,7 +356,7 @@
     {
      "file": "line-01-take-11.wav",
      "pass": true,
-     "score": 1.0,
+     "score": 1,
      "heard": "صورت منتجك عالطاولة ونزلته على Instagram؟",
      "reason": "",
      "words": [
@@ -423,34 +423,862 @@
       }
      ],
      "at": "2026-11-02T19:03:25.091Z"
+    },
+    {
+     "file": "line-01-take-13.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "[صوت تحريك الكرسي].",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "صوّرت",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "منتجك",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "عالطاولة…",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ونزّلته",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "عالإنستغرام؟",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-02T19:06:44.513Z"
+    },
+    {
+     "file": "line-01-take-14.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "صورت منتجك على الطاولة ونزلته على Instagram",
+     "reason": "",
+     "words": [
+      {
+       "text": "صوّرت",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منتجك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عالطاولة…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ونزّلته",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عالإنستغرام؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:06:53.868Z"
     }
    ],
    "text": "صوّرت منتجك عالطاولة… ونزّلته عالإنستغرام؟",
-   "chosen": "line-01-take-11.wav"
+   "chosen": "line-01-take-14.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-02-take-1.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "هل الصورة بتقرر؟ الزبون بكمل ولا بيقلب؟",
+     "reason": "",
+     "words": [
+      {
+       "text": "هالصورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتقرر:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزبون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيكمّل…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ولا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيقلّب.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:07:02.989Z"
+    },
+    {
+     "file": "line-02-take-2.wav",
+     "pass": false,
+     "score": 0.833,
+     "heard": "هالصورة بتقرر إزبوم بكمل ولا بيقلب؟",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "هالصورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتقرر:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزبون",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بيكمّل…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ولا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيقلّب.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:07:11.564Z"
+    },
+    {
+     "file": "line-02-take-3.wav",
+     "pass": false,
+     "score": 1.0,
+     "heard": "هالصورة بتقرر الزبون بيقلب، بكمل ولا بيقلب؟",
+     "reason": "قلت كلام زيادة: «بيقلب،»",
+     "words": [
+      {
+       "text": "هالصورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتقرر:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزبون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيكمّل…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ولا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيقلّب.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:07:23.148Z"
+    },
+    {
+     "file": "line-02-take-4.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "هالصورة تقرر الزبون بكمل ولا بيقلب؟",
+     "reason": "",
+     "words": [
+      {
+       "text": "هالصورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتقرر:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزبون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيكمّل…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ولا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيقلّب.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:07:36.809Z"
+    },
+    {
+     "file": "line-02-take-5.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "هالصورة بتقرر الزبون بكمل ولا بيقلب",
+     "reason": "",
+     "words": [
+      {
+       "text": "هالصورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتقرر:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزبون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيكمّل…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ولا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيقلّب.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:07:45.971Z"
+    },
+    {
+     "file": "line-02-take-6.wav",
+     "pass": false,
+     "score": 0.833,
+     "heard": "هالصورة بتقرر زمون بكمل ولا بيقلب؟",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "هالصورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتقرر:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزبون",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بيكمّل…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ولا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيقلّب.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:07:55.518Z"
+    },
+    {
+     "file": "line-02-take-7.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "هالصورة بتقرر الزبون بكمل ولا بيقلب؟",
+     "reason": "",
+     "words": [
+      {
+       "text": "هالصورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتقرر:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزبون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيكمّل…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ولا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيقلّب.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:08:06.068Z"
+    },
+    {
+     "file": "line-02-take-8.wav",
+     "pass": false,
+     "score": 0.833,
+     "heard": "هالصورة بتقرر الأسبوع بكمل ولا بيقلب؟",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "هالصورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتقرر:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزبون",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بيكمّل…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ولا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيقلّب.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:08:15.425Z"
+    },
+    {
+     "file": "line-02-take-9.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "هالصورة بتقرر الزبون بكمل ولا بيقلب",
+     "reason": "",
+     "words": [
+      {
+       "text": "هالصورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتقرر:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزبون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيكمّل…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ولا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيقلّب.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:08:25.598Z"
+    },
+    {
+     "file": "line-02-take-10.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "هالصورة بتقرر الزبون بكمل ولا بيقلب؟",
+     "reason": "",
+     "words": [
+      {
+       "text": "هالصورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتقرر:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزبون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيكمّل…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ولا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيقلّب.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:08:35.817Z"
+    },
+    {
+     "file": "line-02-take-11.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "هل الصورة بتقرر الزبون بكمل ولا بيقلب؟",
+     "reason": "",
+     "words": [
+      {
+       "text": "هالصورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتقرر:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزبون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيكمّل…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ولا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيقلّب.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:08:46.557Z"
+    },
+    {
+     "file": "line-02-take-12.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "هالصورة بتقرر الزبون بكمل ولا بيقلب؟",
+     "reason": "",
+     "words": [
+      {
+       "text": "هالصورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتقرر:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزبون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيكمّل…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ولا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيقلّب.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:08:56.007Z"
+    },
+    {
+     "file": "line-02-take-13.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "هالصورة بتقرر الزبون بكمل ولا بيقلب",
+     "reason": "",
+     "words": [
+      {
+       "text": "هالصورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتقرر:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزبون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيكمّل…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ولا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيقلّب.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:09:05.092Z"
+    },
+    {
+     "file": "line-02-take-14.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "[صوت إغلاق الباب].",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "هالصورة",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بتقرر:",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الزبون",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بيكمّل…",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ولا",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بيقلّب.",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-02T19:09:13.339Z"
+    },
+    {
+     "file": "line-02-take-15.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "هالصورة بتقرر الزبون بكمل ولا بيقلب؟",
+     "reason": "",
+     "words": [
+      {
+       "text": "هالصورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتقرر:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزبون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيكمّل…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ولا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيقلّب.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:09:22.887Z"
+    },
+    {
+     "file": "line-02-take-16.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "هالصورة بتقرر الزبون بكمل ولا بيقلب",
+     "reason": "",
+     "words": [
+      {
+       "text": "هالصورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتقرر:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزبون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيكمّل…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ولا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيقلّب.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:09:31.478Z"
+    },
+    {
+     "file": "line-02-take-17.wav",
+     "pass": false,
+     "score": 0.0,
+     "heard": "أه.",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "هالصورة",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بتقرر:",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الزبون",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بيكمّل…",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ولا",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بيقلّب.",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-02T19:09:36.821Z"
+    },
+    {
+     "file": "line-02-take-18.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "هل الصورة بتقرر الزبون بكمل ولا بيقلب؟",
+     "reason": "",
+     "words": [
+      {
+       "text": "هالصورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتقرر:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزبون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيكمّل…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ولا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيقلّب.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:09:53.393Z"
+    },
+    {
+     "file": "line-02-take-19.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "هالصورة بتقرر الزبون بكمل ولا بيقلب؟",
+     "reason": "",
+     "words": [
+      {
+       "text": "هالصورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتقرر:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزبون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيكمّل…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ولا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيقلّب.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:10:02.707Z"
+    }
+   ],
+   "text": "هالصورة بتقرر: الزبون بيكمّل… ولا بيقلّب.",
+   "chosen": "line-02-take-19.wav"
   },
   {
    "takes": [],
-   "text": "هاي الصورة هي اللي بتقرر إذا الزبون بيكمّل… ولا بيقلّب."
+   "text": "الضو: جنب الشباك، مو تحت لمبة صفرا."
   },
   {
    "takes": [],
-   "text": "أول شي: الضو. حطّ المنتج جنب الشباك، مو تحت لمبة صفرا."
+   "text": "الخلفية: حيط سادة، بلا أغراض حواليه."
   },
   {
    "takes": [],
-   "text": "تاني شي: الخلفية. حيط سادة أو قماشة، بلا أغراض حواليه."
+   "text": "والقرب: خلّي المنتج يعبّي الصورة."
   },
   {
    "takes": [],
-   "text": "تالت شي: القرب. خلّي المنتج يعبّي الصورة، مو ضايع بالنص."
-  },
-  {
-   "takes": [],
-   "text": "صورة نضيفة بتخلّي منتجك يبين أغلى… بدون ما تغيّر فيه ولا شي."
-  },
-  {
-   "takes": [],
-   "text": "احفظ هالفيديو قبل ما تصوّر منتجك الجاي، وتابعني لنصايح متل هيك."
+   "text": "صورة نضيفة بتخلّي منتجك يبين أغلى… احفظ الفيديو وتابعني."
   }
  ]
 }

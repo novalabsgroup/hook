@@ -46,11 +46,24 @@ def norm(w: str) -> str:
     return w
 
 
+def skel(w: str) -> str:
+    """Spelling skeleton: doubled letters collapsed, long vowels inside the word dropped. First and last letters
+    stay, so wrong endings still fail (اسمه≠اسم) while dialect spellings pass (بيكمل=بكمل, بتقول لك=بتقلك)."""
+    w = re.sub(r"(.)\1+", r"\1", w)
+    return w if len(w) <= 2 else w[0] + re.sub("[اوي]", "", w[1:-1]) + w[-1]
+
+
 def same(a: str, b: str) -> bool:
     if not a or not b:
         return False
     if a == b:
         return True
+    if min(len(a), len(b)) >= 3 and skel(a) == skel(b):
+        return True
+    # «بـ150» is often transcribed as just «150»
+    for x, y in ((a, b), (b, a)):
+        if x[:1] in "بو" and x[1:].isdigit() and x[1:] == y:
+            return True
     a2, b2 = (a[1:] if a.startswith("و") and len(a) > 2 else a), (b[1:] if b.startswith("و") and len(b) > 2 else b)
     if a2 == b2:
         return True
@@ -99,12 +112,21 @@ def heard_tokens(res: dict, expected=frozenset()):
         if glue:
             prev = out.pop()
             w = {**w, "text": prev["text"][0] + w["text"] if norm(prev["text"]) == "بي" else prev["text"] + w["text"], "logprob": min(prev.get("logprob", 0), w.get("logprob", 0))}
-        if out and norm(out[-1]["text"]) in ("علي", "ع", "عال"):
-            nw = norm(w["text"])
-            merged = "عال" + (nw[2:] if nw.startswith("ال") else nw)
-            if merged in expected:
+        if out:
+            # one spoken word split in two by the transcription: «على الطاولة»=«عالطاولة», «هل الصورة»=«هالصورة»,
+            # «بتقول لك»=«بتقلك». Join only when the joined form is a script word and the parts are not.
+            pw, nw = norm(out[-1]["text"]), norm(w["text"])
+            bare = nw[2:] if nw.startswith("ال") else nw
+            cands = [pw + nw]
+            if pw in ("علي", "ع", "عال"):
+                cands.append("عال" + bare)
+            if pw in ("هل", "ها", "هال"):
+                cands.append("هال" + bare)
+            exp_skel = {skel(x) for x in expected}
+            hit = next((m for m in cands if skel(m) in exp_skel), None)
+            if hit and not (skel(pw) in exp_skel and skel(nw) in exp_skel):
                 prev = out.pop()
-                w = {**w, "text": merged, "logprob": min(prev.get("logprob", 0), w.get("logprob", 0))}
+                w = {**w, "text": hit, "logprob": min(prev.get("logprob", 0), w.get("logprob", 0))}
         out.append(w)
     return out
 
