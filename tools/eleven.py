@@ -177,6 +177,58 @@ def transcribe(path, model="scribe_v1"):
     return res
 
 
+def cmd_isolate(a):
+    """Remove room noise/echo from a human recording (Voice Isolator, ~1000 chars per minute)."""
+    boundary = "----nova" + os.urandom(8).hex()
+    audio = Path(a.audio).read_bytes()
+    body = (
+        f"--{boundary}\r\nContent-Disposition: form-data; name=\"audio\"; filename=\"{Path(a.audio).name}\"\r\n"
+        f"Content-Type: application/octet-stream\r\n\r\n"
+    ).encode("utf-8") + audio + f"\r\n--{boundary}--\r\n".encode("utf-8")
+    req = urllib.request.Request(API + "/v1/audio-isolation", data=body, method="POST")
+    req.add_header("xi-api-key", load_key())
+    req.add_header("Content-Type", f"multipart/form-data; boundary={boundary}")
+    try:
+        with urllib.request.urlopen(req, timeout=300) as resp:
+            data = resp.read()
+    except urllib.error.HTTPError as e:
+        sys.exit(f"HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:500]}")
+    out = Path(a.out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_bytes(data)
+    print(f"saved {out} ({len(data) // 1024} KB)")
+
+
+def cmd_sts(a):
+    """Speech-to-speech: keep the delivery of a human recording, swap the timbre for a library voice."""
+    boundary = "----nova" + os.urandom(8).hex()
+    fields = {
+        "model_id": a.model,
+        "remove_background_noise": "true",
+        "voice_settings": json.dumps({"stability": a.stability, "similarity_boost": a.similarity}),
+    }
+    body = b"".join(
+        f"--{boundary}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n".encode("utf-8")
+        for k, v in fields.items()
+    ) + (
+        f"--{boundary}\r\nContent-Disposition: form-data; name=\"audio\"; filename=\"{Path(a.audio).name}\"\r\n"
+        f"Content-Type: application/octet-stream\r\n\r\n"
+    ).encode("utf-8") + Path(a.audio).read_bytes() + f"\r\n--{boundary}--\r\n".encode("utf-8")
+    req = urllib.request.Request(
+        API + f"/v1/speech-to-speech/{a.voice_id}?output_format=mp3_44100_128", data=body, method="POST")
+    req.add_header("xi-api-key", load_key())
+    req.add_header("Content-Type", f"multipart/form-data; boundary={boundary}")
+    try:
+        with urllib.request.urlopen(req, timeout=300) as resp:
+            data = resp.read()
+    except urllib.error.HTTPError as e:
+        sys.exit(f"HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:500]}")
+    out = Path(a.out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_bytes(data)
+    print(f"saved {out} ({len(data) // 1024} KB)")
+
+
 def cmd_sfx(a):
     """Sound effect / short music bed from a text prompt."""
     body = {"text": a.prompt, "prompt_influence": a.influence}
@@ -237,6 +289,20 @@ def main():
     stt.add_argument("--model", default="scribe_v1")
     stt.add_argument("--threshold", type=float, default=-0.5)
     stt.set_defaults(fn=cmd_stt)
+
+    iso = sp.add_parser("isolate")
+    iso.add_argument("audio")
+    iso.add_argument("--out", required=True)
+    iso.set_defaults(fn=cmd_isolate)
+
+    sts = sp.add_parser("sts")
+    sts.add_argument("audio")
+    sts.add_argument("voice_id")
+    sts.add_argument("--out", required=True)
+    sts.add_argument("--model", default="eleven_multilingual_sts_v2")
+    sts.add_argument("--stability", type=float, default=0.5)
+    sts.add_argument("--similarity", type=float, default=0.8)
+    sts.set_defaults(fn=cmd_sts)
 
     sfx = sp.add_parser("sfx")
     sfx.add_argument("prompt")
