@@ -1,0 +1,102 @@
+{
+ "preset": "Claude: الأنسب لصوتك",
+ "source": "audio/studio-sources/assembled-denoise85.wav",
+ "params": {
+  "input": {
+   "on": true,
+   "gain": 6
+  },
+  "hpf": {
+   "on": true,
+   "freq": 80
+  },
+  "gate": {
+   "on": true,
+   "threshold": -56,
+   "range": -12,
+   "attack": 2,
+   "release": 220
+  },
+  "cut": {
+   "on": true,
+   "f1": 190,
+   "g1": -4,
+   "f2": 450,
+   "g2": -3,
+   "f3": 4000,
+   "g3": -2.5
+  },
+  "comp1": {
+   "on": true,
+   "threshold": -26,
+   "ratio": 3,
+   "attack": 8,
+   "release": 100,
+   "makeup": 3
+  },
+  "deess": {
+   "on": true,
+   "freq": 6000,
+   "threshold": -30,
+   "ratio": 4
+  },
+  "tone": {
+   "on": true,
+   "lowF": 110,
+   "lowG": 0,
+   "warmF": 140,
+   "warmG": 0,
+   "presF": 3500,
+   "presG": 0,
+   "airF": 7000,
+   "airG": 7
+  },
+  "mb": {
+   "on": true,
+   "x1": 250,
+   "x2": 4000,
+   "ratio": 3,
+   "lowT": -30,
+   "lowG": -1,
+   "midT": -24,
+   "midG": 0,
+   "highT": -28,
+   "highG": 3
+  },
+  "exciter": {
+   "on": true,
+   "freq": 5000,
+   "drive": 15,
+   "mix": -24
+  },
+  "sat": {
+   "on": true,
+   "drive": 12,
+   "mix": -24
+  },
+  "space": {
+   "on": false,
+   "size": 1.6,
+   "predelay": 25,
+   "tone": 5500,
+   "mix": -24
+  },
+  "echo": {
+   "on": false,
+   "time": 180,
+   "feedback": 0.25,
+   "mix": -20
+  },
+  "limiter": {
+   "on": true,
+   "ceiling": -1.5,
+   "release": 60
+  },
+  "output": {
+   "on": true,
+   "gain": 0
+  }
+ },
+ "exported": "2026-11-02T12:59:44.276Z",
+ "file": "audio/reel-06/final-claude.wav"
+}

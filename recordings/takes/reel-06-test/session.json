@@ -1,0 +1,1543 @@
+{
+ "script": "reel-06-test",
+ "lines": [
+  {
+   "takes": [
+    {
+     "file": "line-01-take-1.wav",
+     "pass": false,
+     "score": 0.0,
+     "heard": "",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "ليش",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "هالعطر",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بـ150",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "دولار…",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وهاد",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بـ25؟",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-02T14:14:57.775Z"
+    },
+    {
+     "file": "line-01-take-2.wav",
+     "pass": false,
+     "score": 0.667,
+     "heard": "ليش هالعطر 150 دولار وهاد 25؟",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "ليش",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هالعطر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بـ150",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "دولار…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وهاد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بـ25؟",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-02T14:15:09.435Z"
+    },
+    {
+     "file": "line-01-take-3.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "ليش هالعطر ب150 دولار وهادا ب25؟",
+     "reason": "",
+     "words": [
+      {
+       "text": "ليش",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هالعطر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بـ150",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "دولار…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وهاد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بـ25؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T14:15:19.250Z"
+    },
+    {
+     "file": "line-01-take-4.wav",
+     "pass": false,
+     "score": 0.833,
+     "heard": "ليش هالCutter بـ 150 دولار؟ وهذا بـ 25؟",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "ليش",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هالعطر",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بـ150",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "دولار…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وهاد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بـ25؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T14:43:37.849Z"
+    },
+    {
+     "file": "line-01-take-5.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "ليش هالعطر ب 150 دولار؟ وهاد ب 25؟",
+     "reason": "",
+     "words": [
+      {
+       "text": "ليش",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هالعطر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بـ150",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "دولار…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وهاد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بـ25؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T14:43:48.078Z"
+    },
+    {
+     "file": "line-01-take-6.wav",
+     "pass": false,
+     "score": 0.833,
+     "heard": "ليش هالعطر 150 دولار وهذا بـ 25؟",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "ليش",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هالعطر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بـ150",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "دولار…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وهاد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بـ25؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T14:44:13.990Z"
+    }
+   ],
+   "text": "ليش هالعطر بـ150 دولار… وهاد بـ25؟",
+   "chosen": "line-01-take-5.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-02-take-1.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "ونفس الريحة تقريباً؟",
+     "reason": "",
+     "words": [
+      {
+       "text": "ونفس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الريحة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تقريباً.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T14:15:25.660Z"
+    },
+    {
+     "file": "line-02-take-2.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "ونفس الريحة تقريبًا؟",
+     "reason": "",
+     "words": [
+      {
+       "text": "ونفس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الريحة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تقريباً.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T14:44:20.368Z"
+    }
+   ],
+   "text": "ونفس الريحة تقريباً.",
+   "chosen": "line-02-take-2.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-03-take-1.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "الفرق مو بالزجاجة، الفرق بي اللي حوالين الزجاجة",
+     "reason": "",
+     "words": [
+      {
+       "text": "الفرق",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بالزجاجة…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الفرق",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "باللي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "حوالين",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزجاجة.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T14:15:35.236Z"
+    },
+    {
+     "file": "line-03-take-2.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "الفرق مو بالزجاجة، الفرق بي اللي حوالين الزجاجة",
+     "reason": "",
+     "words": [
+      {
+       "text": "الفرق",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بالزجاجة…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الفرق",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "باللي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "حوالين",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزجاجة.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T14:44:30.322Z"
+    }
+   ],
+   "text": "الفرق مو بالزجاجة… الفرق باللي حوالين الزجاجة.",
+   "chosen": "line-03-take-2.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-04-take-1.wav",
+     "pass": false,
+     "score": 0.455,
+     "heard": "أول شيء التغليف العلبة الفخمة",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شي:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "التغليف.",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "العلبة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الفخمة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتقلك",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "\"أنا",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "غالي\"",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "قبل",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ما",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "تفتحها.",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-02T14:15:43.605Z"
+    },
+    {
+     "file": "line-04-take-2.wav",
+     "pass": false,
+     "score": 0.091,
+     "heard": "آه، أنا فنان",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "أول",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "شي:",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "التغليف.",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "العلبة",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الفخمة",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بتقلك",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "\"أنا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "غالي\"",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "قبل",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ما",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "تفتحها.",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-02T14:15:50.307Z"
+    },
+    {
+     "file": "line-04-take-3.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "أول شي التغليف، العلبة الفخمة بتقلك أنا غالي قبل ما تفتحها",
+     "reason": "",
+     "words": [
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شي:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "التغليف.",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "العلبة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الفخمة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتقلك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "\"أنا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "غالي\"",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "قبل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ما",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تفتحها.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T14:16:00.638Z"
+    },
+    {
+     "file": "line-04-take-4.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "أول شي التغليف، العلبة فخمة بتقلك أنا غالي قبل ما تفتحها",
+     "reason": "",
+     "words": [
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شي:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "التغليف.",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "العلبة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الفخمة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتقلك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "\"أنا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "غالي\"",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "قبل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ما",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تفتحها.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T14:44:39.777Z"
+    }
+   ],
+   "text": "أول شي: التغليف. العلبة الفخمة بتقلك \"أنا غالي\" قبل ما تفتحها.",
+   "chosen": "line-04-take-4.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-05-take-1.wav",
+     "pass": false,
+     "score": 0.909,
+     "heard": "تاني شي الهوية اسمه وlogo وألوان تعطيك ثقة من أول نظرة.",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "تاني",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شي:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الهوية.",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "اسم",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ولوغو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وألوان",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتعطيك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ثقة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "من",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "نظرة.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T14:16:13.160Z"
+    },
+    {
+     "file": "line-05-take-2.wav",
+     "pass": false,
+     "score": 0.727,
+     "heard": "تاني شي اسمه وlogo وألوانه بتعطيك ثقة من أول نظرة.",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "تاني",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شي:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الهوية.",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "اسم",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ولوغو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وألوان",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بتعطيك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ثقة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "من",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "نظرة.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T14:44:49.755Z"
+    }
+   ],
+   "text": "تاني شي: الهوية. اسم ولوغو وألوان بتعطيك ثقة من أول نظرة."
+  },
+  {
+   "takes": [
+    {
+     "file": "line-06-take-1.wav",
+     "pass": false,
+     "score": 0.818,
+     "heard": "وتالت شي والأهم التصوير، الناس بتشتري بعيونها قبل ما تم",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "وتالت",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شي،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وهو",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الأهم:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "التصوير.",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الناس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتشتري",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بعيونها",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "قبل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ما",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تشم.",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-02T14:16:23.407Z"
+    },
+    {
+     "file": "line-06-take-2.wav",
+     "pass": false,
+     "score": 0.091,
+     "heard": "وثالث شيء",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "وتالت",
+       "ok": false,
+       "state": "unclear",
+       "heard": "وثالث"
+      },
+      {
+       "text": "شي،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وهو",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الأهم:",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "التصوير.",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الناس",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بتشتري",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بعيونها",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "قبل",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ما",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "تشم.",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-02T14:16:37.051Z"
+    },
+    {
+     "file": "line-06-take-3.wav",
+     "pass": false,
+     "score": 0.0,
+     "heard": "[صوت ضحك].",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "وتالت",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "شي،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وهو",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الأهم:",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "التصوير.",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الناس",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بتشتري",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بعيونها",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "قبل",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ما",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "تشم.",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-02T14:16:42.599Z"
+    },
+    {
+     "file": "line-06-take-4.wav",
+     "pass": false,
+     "score": 0.0,
+     "heard": "وذلك что",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "وتالت",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "شي،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وهو",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الأهم:",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "التصوير.",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الناس",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بتشتري",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بعيونها",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "قبل",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ما",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "تشم.",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-02T14:16:49.285Z"
+    },
+    {
+     "file": "line-06-take-5.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "وثالث شيء وهو الأهم التصوير، الناس بتشتري بعيونها قبل ما تشم",
+     "reason": "",
+     "words": [
+      {
+       "text": "وتالت",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شي،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وهو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الأهم:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "التصوير.",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الناس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتشتري",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بعيونها",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "قبل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ما",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تشم.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T14:16:59.824Z"
+    },
+    {
+     "file": "line-06-take-6.wav",
+     "pass": false,
+     "score": 0.909,
+     "heard": "وثالث شيء وهو الأهم، التصوير الناس بتشتريه بعيونها قبل ما تشم.",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "وتالت",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شي،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وهو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الأهم:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "التصوير.",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الناس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتشتري",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بعيونها",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "قبل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ما",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تشم.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T14:45:02.207Z"
+    }
+   ],
+   "text": "وتالت شي، وهو الأهم: التصوير. الناس بتشتري بعيونها قبل ما تشم.",
+   "chosen": "line-06-take-5.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-07-take-1.wav",
+     "pass": false,
+     "score": 0.818,
+     "heard": "يعني إذا منتجك منيح بس شكله رخيص حتظل تبيعه رخيص",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "يعني",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "إذا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منتجك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منيح…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شكله",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "رخيص،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "رح",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "تضل",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "تبيعه",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "رخيص.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T14:17:09.568Z"
+    },
+    {
+     "file": "line-07-take-2.wav",
+     "pass": false,
+     "score": 0.818,
+     "heard": "يعني إذا منتجك منيح بس شكله رخيص راح تظلت فيه على رخيص",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "يعني",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "إذا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منتجك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منيح…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شكله",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "رخيص،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "رح",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تضل",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "تبيعه",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "رخيص.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T14:17:19.928Z"
+    },
+    {
+     "file": "line-07-take-3.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "يعني إذا منتجك منيح بس شكله رخيص راح تضل تبيعه رخيص",
+     "reason": "",
+     "words": [
+      {
+       "text": "يعني",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "إذا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منتجك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منيح…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شكله",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "رخيص،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "رح",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تضل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تبيعه",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "رخيص.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T14:17:31.455Z"
+    },
+    {
+     "file": "line-07-take-4.wav",
+     "pass": false,
+     "score": 0.818,
+     "heard": "يعني إذا منتجك منيح بس شكله رخيص راح تضلوا يبيعوه رخيص",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "يعني",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "إذا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منتجك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منيح…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شكله",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "رخيص،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "رح",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تضل",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "تبيعه",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "رخيص.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T14:45:12.267Z"
+    }
+   ],
+   "text": "يعني إذا منتجك منيح… بس شكله رخيص، رح تضل تبيعه رخيص.",
+   "chosen": "line-07-take-3.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-08-take-1.wav",
+     "pass": false,
+     "score": 0.6,
+     "heard": "تابعني وفرجيك كيف تبع عقله",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "تابعني،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وبفرجيك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كيف",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تبيع",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "أغلى.",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-02T14:17:39.139Z"
+    },
+    {
+     "file": "line-08-take-2.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "تابعني وأفرجيك كيف تبيع أغلى",
+     "reason": "",
+     "words": [
+      {
+       "text": "تابعني،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وبفرجيك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كيف",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تبيع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أغلى.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T14:45:19.932Z"
+    }
+   ],
+   "text": "تابعني، وبفرجيك كيف تبيع أغلى.",
+   "chosen": "line-08-take-2.wav"
+  }
+ ]
+}

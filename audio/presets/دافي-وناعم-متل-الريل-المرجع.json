@@ -1,0 +1,100 @@
+{
+ "name": "دافي وناعم (متل الريل المرجع)",
+ "params": {
+  "input": {
+   "on": true,
+   "gain": 6
+  },
+  "hpf": {
+   "on": true,
+   "freq": 70
+  },
+  "gate": {
+   "on": true,
+   "threshold": -56,
+   "range": -12,
+   "attack": 2,
+   "release": 220
+  },
+  "cut": {
+   "on": true,
+   "f1": 190,
+   "g1": -4.5,
+   "f2": 450,
+   "g2": -3,
+   "f3": 3200,
+   "g3": -5
+  },
+  "comp1": {
+   "on": true,
+   "threshold": -28,
+   "ratio": 3.5,
+   "attack": 12,
+   "release": 140,
+   "makeup": 4
+  },
+  "deess": {
+   "on": true,
+   "freq": 6000,
+   "threshold": -34,
+   "ratio": 4
+  },
+  "tone": {
+   "on": true,
+   "lowF": 110,
+   "lowG": 3,
+   "warmF": 150,
+   "warmG": 1,
+   "presF": 3500,
+   "presG": 0,
+   "airF": 8000,
+   "airG": 6
+  },
+  "mb": {
+   "on": true,
+   "x1": 250,
+   "x2": 4000,
+   "ratio": 3,
+   "lowT": -30,
+   "lowG": -1,
+   "midT": -24,
+   "midG": 0,
+   "highT": -28,
+   "highG": 0
+  },
+  "exciter": {
+   "on": false,
+   "freq": 5000,
+   "drive": 15,
+   "mix": -24
+  },
+  "sat": {
+   "on": true,
+   "drive": 12,
+   "mix": -20
+  },
+  "space": {
+   "on": false,
+   "size": 1.6,
+   "predelay": 25,
+   "tone": 5500,
+   "mix": -24
+  },
+  "echo": {
+   "on": false,
+   "time": 180,
+   "feedback": 0.25,
+   "mix": -20
+  },
+  "limiter": {
+   "on": true,
+   "ceiling": -1.5,
+   "release": 60
+  },
+  "output": {
+   "on": true,
+   "gain": 0
+  }
+ },
+ "saved": "2026-11-02T13:39:48.852Z"
+}

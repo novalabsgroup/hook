@@ -7,6 +7,8 @@ audio/voice-previews/
 *.mp4
 *.mov
 *.wav
+# voice files the Remotion reels render from
+!reel-studio/public/**/*.wav
 
 # system
 __pycache__/
@@ -19,3 +21,12 @@ node_modules/
 
 # generated board wrapper
 content/board/index.doc.json
+
+# Salah's raw voice recordings (large, personal) — except the phone-recorder sessions,
+# which both PCs need to keep recording a script and assemble it
+recordings/*
+!recordings/takes/
+!recordings/takes/**/*.wav
+audio/**/work/
+audio/studio-sources/
+board-app/.phone-token

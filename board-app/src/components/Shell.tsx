@@ -1,14 +1,15 @@
 import type { ReactNode } from "react";
-import { CalendarDays, Columns3, Film, LayoutDashboard, Moon, Search, Sun } from "lucide-react";
+import { AudioLines, CalendarDays, Columns3, Film, LayoutDashboard, Moon, Search, Sun } from "lucide-react";
 import { cx, Sprig } from "./ui";
 
-export type View = "overview" | "calendar" | "board" | "library";
+export type View = "overview" | "calendar" | "board" | "library" | "voice";
 
 const NAV: { id: View; label: string; icon: typeof LayoutDashboard }[] = [
   { id: "overview", label: "نظرة عامة", icon: LayoutDashboard },
   { id: "calendar", label: "التقويم", icon: CalendarDays },
   { id: "board", label: "مراحل الإنتاج", icon: Columns3 },
   { id: "library", label: "المكتبة", icon: Film },
+  { id: "voice", label: "استوديو الصوت", icon: AudioLines },
 ];
 
 export function Sidebar({ view, onView }: { view: View; onView: (v: View) => void }) {
@@ -58,7 +59,7 @@ export function Sidebar({ view, onView }: { view: View; onView: (v: View) => voi
 
 export function MobileNav({ view, onView }: { view: View; onView: (v: View) => void }) {
   return (
-    <nav className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-4 border-t border-line bg-panel/95 backdrop-blur lg:hidden">
+    <nav className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-5 border-t border-line bg-panel/95 backdrop-blur lg:hidden">
       {NAV.map(({ id, label, icon: Icon }) => (
         <button key={id} type="button" onClick={() => onView(id)} className={cx("flex flex-col items-center gap-1 py-2.5 text-[11px]", view === id ? "text-accent" : "text-muted")}>
           <Icon className="h-5 w-5" />

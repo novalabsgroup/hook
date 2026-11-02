@@ -1,0 +1,102 @@
+{
+ "preset": "طبيعي نضيف",
+ "source": "audio/studio-sources/assembled-denoise85-denoise100.wav",
+ "params": {
+  "input": {
+   "on": true,
+   "gain": 8
+  },
+  "hpf": {
+   "on": false,
+   "freq": 80
+  },
+  "gate": {
+   "on": true,
+   "threshold": -20,
+   "range": 0,
+   "attack": 20,
+   "release": 600
+  },
+  "cut": {
+   "on": true,
+   "f1": 400,
+   "g1": 6,
+   "f2": 800,
+   "g2": 6,
+   "f3": 5000,
+   "g3": 6
+  },
+  "comp1": {
+   "on": true,
+   "threshold": -24,
+   "ratio": 3,
+   "attack": 6,
+   "release": 90,
+   "makeup": 4
+  },
+  "deess": {
+   "on": false,
+   "freq": 5500,
+   "threshold": -32,
+   "ratio": 5
+  },
+  "tone": {
+   "on": true,
+   "lowF": 250,
+   "lowG": 9,
+   "warmF": 400,
+   "warmG": 6,
+   "presF": 7000,
+   "presG": 9,
+   "airF": 16000,
+   "airG": 9
+  },
+  "mb": {
+   "on": true,
+   "x1": 250,
+   "x2": 4000,
+   "ratio": 3,
+   "lowT": -26,
+   "lowG": 2,
+   "midT": -22,
+   "midG": 2.5,
+   "highT": -30,
+   "highG": 3
+  },
+  "exciter": {
+   "on": true,
+   "freq": 3000,
+   "drive": 18,
+   "mix": -17
+  },
+  "sat": {
+   "on": true,
+   "drive": 12,
+   "mix": -28
+  },
+  "space": {
+   "on": false,
+   "size": 1.6,
+   "predelay": 25,
+   "tone": 5500,
+   "mix": -24
+  },
+  "echo": {
+   "on": false,
+   "time": 180,
+   "feedback": 0.25,
+   "mix": -20
+  },
+  "limiter": {
+   "on": true,
+   "ceiling": -2,
+   "release": 60
+  },
+  "output": {
+   "on": true,
+   "gain": 6
+  }
+ },
+ "exported": "2026-11-02T12:51:54.537Z",
+ "file": "audio/voice-test/final-studio4.wav"
+}

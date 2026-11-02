@@ -5,12 +5,14 @@ import { PostDrawer } from "./components/PostDrawer";
 import { MobileNav, Sidebar, Topbar, type View } from "./components/Shell";
 import { BoardView, CalendarView, LibraryView } from "./components/Views";
 import { ToastProvider, cx } from "./components/ui";
+import { VoiceStudio } from "./voice/VoiceStudio";
 
 const TITLES: Record<View, [string, string]> = {
   overview: ["نظرة عامة", "وين وصلنا بخطة الـ30 يوم، وشو الجاي، وشو مطلوب منك"],
   calendar: ["التقويم", "كل منشور بيومه، ملوّن حسب الركيزة"],
   board: ["مراحل الإنتاج", "من الفكرة لحد النشر"],
   library: ["المكتبة", "الفيديوهات والكاروسيلات الجاهزة"],
+  voice: ["استوديو الصوت", "عدّل صوتك بإيدك: شغّل وطفّي كل طبقة، اسمع النتيجة فوراً، وصدّر لما يعجبك"],
 };
 
 const readPref = <T,>(key: string, fallback: T): T => {
@@ -49,7 +51,7 @@ export default function App() {
   const [title, subtitle] = TITLES[view];
   const counts = (s: Status) => posts.filter((p) => p.status === s).length;
 
-  const weekFilter = view !== "overview" && (
+  const weekFilter = view !== "overview" && view !== "voice" && (
     <div className="flex rounded-xl border border-line bg-panel p-1 text-xs">
       {(["all", 1, 2, 3, 4] as const).map((w) => (
         <button key={w} type="button" onClick={() => setWeek(w)} className={cx("rounded-lg px-3 py-1.5 transition", week === w ? "bg-raised text-fg shadow-soft" : "text-muted hover:text-fg")}>
@@ -70,6 +72,7 @@ export default function App() {
             {view === "calendar" && <CalendarView items={items} onOpen={setOpenId} />}
             {view === "board" && <BoardView items={items} onOpen={setOpenId} />}
             {view === "library" && <LibraryView items={items} onOpen={setOpenId} />}
+            {view === "voice" && <VoiceStudio />}
             <footer className="num text-center text-xs text-muted">
               {posts.length} منشور بالخطة · {counts("scheduled")} مجدول · البيانات من content/posts.json
             </footer>
