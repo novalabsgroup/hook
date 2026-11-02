@@ -423,7 +423,7 @@ export function PhoneRecorder() {
             <div className="mt-2 text-xs text-muted">
               <div dir="ltr" className="break-all">{assembled}</div>
               <audio controls src={fileUrl(assembled)} className="mt-2 w-full" />
-              <div className="mt-2">جاهز بالاستوديو على الكمبيوتر، أو قلّي لـClaude «خلصت تسجيل {session.script}».</div>
+              <div className="mt-2">انبعت للاستوديو على الكمبيوتر، وبينفتح هونيك لحاله: بدون تبتب، ومنضّف، وجاهز للتعديل.</div>
             </div>
           )}
         </div>

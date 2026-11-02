@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { Check, Headphones, Loader2, Pause, Play, Power, Repeat, RotateCcw, Save, Sparkles, Upload, Wand2 } from "lucide-react";
+import { Check, Headphones, Loader2, Pause, Play, Power, Repeat, RotateCcw, Save, Smartphone, Sparkles, Upload, Wand2, X } from "lucide-react";
 import { Card, Eyebrow, cx, useToast } from "../components/ui";
 import { BUILTIN, MODULES, buildEngine, defaults, loadGate, renderWav, type Engine, type ModuleSpec, type Num, type Params } from "./engine";
 
@@ -141,6 +141,9 @@ export function VoiceStudio() {
   const [gr, setGr] = useState<Record<string, number>>({});
   const [exportName, setExportName] = useState("final-studio");
   const [exported, setExported] = useState<string | null>(null);
+  const [srcVersion, setSrcVersion] = useState(0);
+  const [phoneNews, setPhoneNews] = useState<{ orig: string; clean?: string; stage: "cleaning" | "ready" | "error" } | null>(null);
+  const seenPhone = useRef<Record<string, number> | null>(null);
 
   const ctxRef = useRef<AudioContext | null>(null);
   const eng = useRef<{ engine: Engine; mono: GainNode; wet: GainNode; dry: GainNode; main: GainNode; refG: GainNode; analyser: AnalyserNode } | null>(null);
@@ -160,6 +163,7 @@ export function VoiceStudio() {
   const loadPresets = useCallback(async () => setSaved(await fetch(api("/presets")).then((r) => r.json())), []);
   useEffect(() => {
     loadSources().then((list) => {
+      seenPhone.current = Object.fromEntries(list.filter((s) => /phone-assembled\.wav$/.test(s.path)).map((s) => [s.path, s.mtime]));
       if (!src && list.length) setSrc(list.find((s) => /assembled/.test(s.path))?.path ?? list[0].path);
       if (!ref) setRef(list.find((s) => /final-pro\.wav$/.test(s.path))?.path ?? "");
     });
@@ -225,7 +229,7 @@ export function VoiceStudio() {
     })();
     return () => { alive = false; };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [src]);
+  }, [src, srcVersion]);
 
   // live parameter + routing updates
   useEffect(() => { eng.current?.engine.update(params); }, [params]);
@@ -409,6 +413,46 @@ export function VoiceStudio() {
     }
   };
 
+  // ---------- new phone recording → clean it and open it ----------
+  const onPhoneRecording = async (orig: string) => {
+    stop();
+    setPhoneNews({ orig, stage: "cleaning" });
+    toast("وصل تسجيل جديد من الموبايل 📱");
+    try {
+      const post = (route: string, body: object) =>
+        fetch(api(route), { method: "POST", body: JSON.stringify(body) }).then((x) => x.json()).then((r) => { if (r.error) throw new Error(r.error); return r.path as string; });
+      const declicked = await post("/declick", { path: orig });
+      const clean = await post("/denoise", { path: declicked, amount: 0.85 });
+      [orig, declicked, clean].forEach((p) => bufs.current.delete(p)); // same file names are rewritten
+      await loadSources();
+      setSrc(clean);
+      setSrcVersion((v) => v + 1);
+      setPhoneNews({ orig, clean, stage: "ready" });
+    } catch {
+      bufs.current.delete(orig);
+      setSrc(orig);
+      setSrcVersion((v) => v + 1);
+      setPhoneNews({ orig, stage: "error" });
+    }
+  };
+  const onPhoneRef = useRef(onPhoneRecording);
+  onPhoneRef.current = onPhoneRecording;
+
+  useEffect(() => {
+    const id = window.setInterval(async () => {
+      if (!seenPhone.current) return;
+      try {
+        const list: Source[] = await fetch(api("/sources")).then((r) => r.json());
+        const fresh = list.filter((s) => /phone-assembled\.wav$/.test(s.path) && s.mtime > (seenPhone.current![s.path] ?? 0));
+        if (!fresh.length) return;
+        for (const s of fresh) seenPhone.current![s.path] = s.mtime;
+        setSources(list);
+        onPhoneRef.current(fresh.sort((a, b) => b.mtime - a.mtime)[0].path);
+      } catch { /* server restarting */ }
+    }, 4000);
+    return () => window.clearInterval(id);
+  }, []);
+
   const savePreset = async () => {
     const name = window.prompt("اسم الإعداد:", presetName.replace(/^Pro \(اللي عجبك\)$/, "إعدادي"));
     if (!name) return;
@@ -461,12 +505,51 @@ export function VoiceStudio() {
   return (
     <div className="grid gap-6 xl:grid-cols-[1fr_320px]">
       <div className="grid min-w-0 gap-6">
+        {phoneNews && (
+          <Card className="border-olive/60 bg-olive/10 p-4">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div className="flex items-center gap-3">
+                <span className="grid h-10 w-10 place-items-center rounded-xl bg-olive text-ink">
+                  {phoneNews.stage === "cleaning" ? <Loader2 className="h-5 w-5 animate-spin" /> : <Smartphone className="h-5 w-5" />}
+                </span>
+                <div>
+                  <div className="font-medium">وصل تسجيل جديد من الموبايل</div>
+                  <div className="text-xs text-muted">
+                    {phoneNews.stage === "cleaning" ? "عم شيل التبتب ونضّف ضجة الغرفة…"
+                      : phoneNews.stage === "ready" ? "شلت التبتب ونضّفت الضجة، وفتحته. جاهز للتعديل."
+                        : "ما زبط التنظيف التلقائي، فتحتلك الصوت الخام."}
+                  </div>
+                  <div className="text-[10px] text-muted" dir="ltr">{phoneNews.orig}</div>
+                </div>
+              </div>
+              <div className="flex flex-wrap items-center gap-2">
+                {phoneNews.stage === "ready" && saved.some((pr) => pr.name.startsWith("دافي")) && (
+                  <button type="button" onClick={() => applyPreset(saved.find((pr) => pr.name.startsWith("دافي"))!)} className="rounded-lg bg-olive px-3 py-2 text-xs font-medium text-ink">
+                    طبّق «دافي وناعم»
+                  </button>
+                )}
+                {phoneNews.stage !== "cleaning" && (
+                  <>
+                    <button type="button" onClick={() => start(0)} className="inline-flex items-center gap-1 rounded-lg bg-fg/[0.07] px-3 py-2 text-xs"><Play className="h-3.5 w-3.5" /> اسمع</button>
+                    {phoneNews.clean && (
+                      <button type="button" onClick={() => setSrc(src === phoneNews.orig ? phoneNews.clean! : phoneNews.orig)} className="rounded-lg bg-fg/[0.07] px-3 py-2 text-xs">
+                        {src === phoneNews.orig ? "النسخة المنضّفة" : "الصوت الخام"}
+                      </button>
+                    )}
+                  </>
+                )}
+                <button type="button" onClick={() => setPhoneNews(null)} aria-label="سكّر" className="grid h-8 w-8 place-items-center rounded-lg text-muted hover:bg-fg/5"><X className="h-4 w-4" /></button>
+              </div>
+            </div>
+          </Card>
+        )}
+
         {/* transport */}
         <Card className="p-5">
           <div className="flex flex-wrap items-end gap-3">
-            <label className="grid min-w-[240px] flex-1 gap-1">
+            <label className="grid min-w-0 basis-full gap-1 md:min-w-[240px] md:basis-0 md:flex-1">
               <Eyebrow>الصوت اللي عم تعدّله</Eyebrow>
-              <select value={src} onChange={(e) => setSrc(e.target.value)} className="rounded-xl border border-line bg-raised px-3 py-2 text-sm" dir="ltr">
+              <select value={src} onChange={(e) => setSrc(e.target.value)} className="w-full min-w-0 truncate rounded-xl border border-line bg-raised px-3 py-2 text-sm" dir="ltr">
                 {grouped.map(([g, list]) => (
                   <optgroup key={g} label={g}>
                     {list.map((s) => <option key={s.path} value={s.path}>{label(s.path)}</option>)}
