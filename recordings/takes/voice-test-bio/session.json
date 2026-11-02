@@ -1,0 +1,506 @@
+{
+ "script": "voice-test-bio",
+ "lines": [
+  {
+   "takes": [
+    {
+     "file": "line-01-take-1.wav",
+     "pass": false,
+     "score": 0.857,
+     "heard": "افتح صفحتك هلأ [يسعل] وقرأ أول سطر",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "افتح",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "صفحتك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هلأ،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "واقرأ",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "سطر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "فوق.",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-02T20:17:43.700Z"
+    },
+    {
+     "file": "line-01-take-2.wav",
+     "pass": false,
+     "score": 0.714,
+     "heard": "افتح شفتك هلأ واقرأوا السطر فوق",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "افتح",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "صفحتك",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "هلأ،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "واقرأ",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أول",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "سطر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "فوق.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T20:17:52.509Z"
+    },
+    {
+     "file": "line-01-take-3.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "افتح صفحتك هلأ واقرا أول سطر فوق",
+     "reason": "",
+     "words": [
+      {
+       "text": "افتح",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "صفحتك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هلأ،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "واقرأ",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "سطر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "فوق.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T20:18:00.894Z"
+    }
+   ],
+   "text": "افتح صفحتك هلأ، واقرأ أول سطر فوق.",
+   "chosen": "line-01-take-3.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-02-take-1.wav",
+     "pass": false,
+     "score": 0.875,
+     "heard": "إذا ما بيقول شو بتبيع لزبون راح يطلع",
+     "reason": "في كلمة مو واضحة، لفظها أوضح",
+     "words": [
+      {
+       "text": "إذا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ما",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيقول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتبيع…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزبون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "رح",
+       "ok": false,
+       "state": "unclear",
+       "heard": "راح"
+      },
+      {
+       "text": "يطلع.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T20:18:08.975Z"
+    },
+    {
+     "file": "line-02-take-2.wav",
+     "pass": false,
+     "score": 0.875,
+     "heard": "إذا ما بيقول شو بتبيع للزبون، راح يطلع",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "إذا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ما",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيقول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتبيع…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزبون",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "رح",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يطلع.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T20:18:17.571Z"
+    },
+    {
+     "file": "line-02-take-3.wav",
+     "pass": false,
+     "score": 1,
+     "heard": "إذا ما بتـ-- إذا ما بيقول شو بتبيع الزبون راح يطلع",
+     "reason": "قلت كلام زيادة: «بتـ-- إذا ما»",
+     "words": [
+      {
+       "text": "إذا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ما",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيقول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتبيع…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزبون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "رح",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يطلع.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T20:18:27.998Z"
+    },
+    {
+     "file": "line-02-take-4.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "إذا ما بيقول شو بتبيع، الزبون راح يطلع",
+     "reason": "",
+     "words": [
+      {
+       "text": "إذا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ما",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيقول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتبيع…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزبون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "رح",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يطلع.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T20:18:37.626Z"
+    }
+   ],
+   "text": "إذا ما بيقول شو بتبيع… الزبون رح يطلع.",
+   "chosen": "line-02-take-4.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-03-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "اكتب شو بتبيع، ووين إنت، وكيف يطلب.",
+     "reason": "",
+     "words": [
+      {
+       "text": "اكتب",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتبيع،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ووين",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أنت،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وكيف",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يطلب.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T20:18:47.059Z"
+    }
+   ],
+   "text": "اكتب شو بتبيع، ووين أنت، وكيف يطلب.",
+   "chosen": "line-03-take-1.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-04-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "تلات كلمات واضحة أحسن من سطر كله زخرفة",
+     "reason": "",
+     "words": [
+      {
+       "text": "تلات",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كلمات",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "واضحة…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أحسن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "من",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "سطر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كله",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "زخرفة.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T20:18:56.373Z"
+    }
+   ],
+   "text": "تلات كلمات واضحة… أحسن من سطر كله زخرفة.",
+   "chosen": "line-04-take-1.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-05-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "جربها اليوم وتابعني لنصائح مثل هيك.",
+     "reason": "",
+     "words": [
+      {
+       "text": "جرّبها",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "اليوم،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وتابعني",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "لنصايح",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "متل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هيك.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T20:19:05.683Z"
+    }
+   ],
+   "text": "جرّبها اليوم، وتابعني لنصايح متل هيك.",
+   "chosen": "line-05-take-1.wav"
+  }
+ ]
+}

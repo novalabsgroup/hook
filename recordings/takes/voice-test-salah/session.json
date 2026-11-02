@@ -1,0 +1,529 @@
+{
+ "script": "voice-test-salah",
+ "lines": [
+  {
+   "takes": [
+    {
+     "file": "line-01-take-1.wav",
+     "pass": false,
+     "score": 1,
+     "heard": "كل يوم بحكي مع أصحاب محلات كتير ومطاعم",
+     "reason": "قلت كلام زيادة: «كتير»",
+     "words": [
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يوم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بحكي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أصحاب",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "محلات",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ومطاعم.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T20:44:22.146Z"
+    },
+    {
+     "file": "line-01-take-2.wav",
+     "pass": false,
+     "score": 0.857,
+     "heard": "كل يوم بحكي مع أصحاب مطاعم",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يوم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بحكي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أصحاب",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "محلات",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ومطاعم.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T20:44:30.312Z"
+    },
+    {
+     "file": "line-01-take-3.wav",
+     "pass": false,
+     "score": 0.857,
+     "heard": "كل يوم بحكي مع أصحاب مطاعم ومحلات",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يوم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بحكي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أصحاب",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "محلات",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ومطاعم.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T20:44:39.015Z"
+    },
+    {
+     "file": "line-01-take-4.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "كل يوم بحكي مع أصحاب محلات ومطاعم",
+     "reason": "",
+     "words": [
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يوم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بحكي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أصحاب",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "محلات",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ومطاعم.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T20:44:47.638Z"
+    }
+   ],
+   "text": "كل يوم بحكي مع أصحاب محلات ومطاعم.",
+   "chosen": "line-01-take-4.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-02-take-1.wav",
+     "pass": false,
+     "score": 0.857,
+     "heard": "وأكثر سؤال بسمعه ليش ما عم يبيع؟",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "وأكتر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "سؤال",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بسمعه:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ليش",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ما",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيع؟",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-02T20:44:55.423Z"
+    },
+    {
+     "file": "line-02-take-2.wav",
+     "pass": false,
+     "score": 0.857,
+     "heard": "وأكثر سؤال بسمعه ليش ما عم يبيع؟",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "وأكتر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "سؤال",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بسمعه:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ليش",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ما",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيع؟",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-02T20:45:04.088Z"
+    },
+    {
+     "file": "line-02-take-3.wav",
+     "pass": false,
+     "score": 0.857,
+     "heard": "وأكثر سؤال بسمعه ليش ما عم يبيع؟",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "وأكتر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "سؤال",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بسمعه:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ليش",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ما",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيع؟",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-02T20:45:13.058Z"
+    },
+    {
+     "file": "line-02-take-4.wav",
+     "pass": false,
+     "score": 0.571,
+     "heard": "وأكثر شيء غريب سمعوه: ليش ما عم نبيع؟",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "وأكتر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "سؤال",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بسمعه:",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ليش",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ما",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيع؟",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-02T20:45:24.750Z"
+    },
+    {
+     "file": "line-02-take-5.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "وأكتر سؤال بسمعه ليش ما عم بيع؟",
+     "reason": "",
+     "words": [
+      {
+       "text": "وأكتر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "سؤال",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بسمعه:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ليش",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ما",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيع؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T20:45:34.023Z"
+    }
+   ],
+   "text": "وأكتر سؤال بسمعه: ليش ما عم بيع؟",
+   "chosen": "line-02-take-5.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-03-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "والجواب غالباً بسيط، الناس ما عم تشوفك صح",
+     "reason": "",
+     "words": [
+      {
+       "text": "والجواب",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "غالباً",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بسيط…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الناس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ما",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تشوفك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "صح.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T20:45:42.436Z"
+    }
+   ],
+   "text": "والجواب غالباً بسيط… الناس ما عم تشوفك صح.",
+   "chosen": "line-03-take-1.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-04-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "تابعني، كل أسبوع بحكيلك شغلة تفرق معك",
+     "reason": "",
+     "words": [
+      {
+       "text": "تابعني،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وكل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسبوع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بحكيلك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شغلة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتفرق",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "معك.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T20:45:51.106Z"
+    }
+   ],
+   "text": "تابعني، وكل أسبوع بحكيلك شغلة بتفرق معك.",
+   "chosen": "line-04-take-1.wav"
+  }
+ ]
+}
