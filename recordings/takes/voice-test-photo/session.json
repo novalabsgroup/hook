@@ -1,0 +1,456 @@
+{
+ "script": "voice-test-photo",
+ "lines": [
+  {
+   "takes": [
+    {
+     "file": "line-01-take-1.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "صورت منتجك على الطاولة ونزلته على Instagram؟",
+     "reason": "",
+     "words": [
+      {
+       "text": "صوّرت",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منتجك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عالطاولة…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ونزّلته",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عالإنستغرام؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:01:39.231Z"
+    },
+    {
+     "file": "line-01-take-2.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "صورت منتجك على الطاولة ونزلته على Instagram؟",
+     "reason": "",
+     "words": [
+      {
+       "text": "صوّرت",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منتجك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عالطاولة…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ونزّلته",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عالإنستغرام؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:01:48.686Z"
+    },
+    {
+     "file": "line-01-take-3.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "صورت منتجك عالطاولة نزلته على Instagram",
+     "reason": "",
+     "words": [
+      {
+       "text": "صوّرت",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منتجك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عالطاولة…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ونزّلته",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عالإنستغرام؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:01:58.854Z"
+    },
+    {
+     "file": "line-01-take-4.wav",
+     "pass": false,
+     "score": 0.0,
+     "heard": "سويت؟",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "صوّرت",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "منتجك",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "عالطاولة…",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ونزّلته",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "عالإنستغرام؟",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-02T19:02:06.322Z"
+    },
+    {
+     "file": "line-01-take-5.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "صورت منتجك على الطاولة، نزلته على Instagram",
+     "reason": "",
+     "words": [
+      {
+       "text": "صوّرت",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منتجك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عالطاولة…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ونزّلته",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عالإنستغرام؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:02:15.206Z"
+    },
+    {
+     "file": "line-01-take-6.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "صورت منتجك على الطاولة ونزلته على Instagram؟",
+     "reason": "",
+     "words": [
+      {
+       "text": "صوّرت",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منتجك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عالطاولة…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ونزّلته",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عالإنستغرام؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:02:24.339Z"
+    },
+    {
+     "file": "line-01-take-7.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "صورت منتجك على الطاولة ونزلته على Instagram؟",
+     "reason": "",
+     "words": [
+      {
+       "text": "صوّرت",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منتجك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عالطاولة…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ونزّلته",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عالإنستغرام؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:02:33.660Z"
+    },
+    {
+     "file": "line-01-take-8.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "صورت منتجك على الطاولة ونزلته على Instagram؟",
+     "reason": "",
+     "words": [
+      {
+       "text": "صوّرت",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منتجك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عالطاولة…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ونزّلته",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عالإنستغرام؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:02:44.300Z"
+    },
+    {
+     "file": "line-01-take-9.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "صورت منتجك على الطاولة، نزلته على Instagram",
+     "reason": "",
+     "words": [
+      {
+       "text": "صوّرت",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منتجك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عالطاولة…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ونزّلته",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عالإنستغرام؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:02:55.259Z"
+    },
+    {
+     "file": "line-01-take-10.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "صورت منتجك على الطاولة ونزلته على Instagram؟",
+     "reason": "",
+     "words": [
+      {
+       "text": "صوّرت",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منتجك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عالطاولة…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ونزّلته",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عالإنستغرام؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:03:05.060Z"
+    },
+    {
+     "file": "line-01-take-11.wav",
+     "pass": true,
+     "score": 1.0,
+     "heard": "صورت منتجك عالطاولة ونزلته على Instagram؟",
+     "reason": "",
+     "words": [
+      {
+       "text": "صوّرت",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منتجك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عالطاولة…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ونزّلته",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عالإنستغرام؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:03:14.605Z"
+    },
+    {
+     "file": "line-01-take-12.wav",
+     "pass": false,
+     "score": 0.8,
+     "heard": "صورت منتجك على الطاولة ونزلته على Instagram؟",
+     "reason": "في كلمة مو واضحة، لفظها أوضح",
+     "words": [
+      {
+       "text": "صوّرت",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منتجك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عالطاولة…",
+       "ok": false,
+       "state": "unclear",
+       "heard": "عالطاوله"
+      },
+      {
+       "text": "ونزّلته",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عالإنستغرام؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-02T19:03:25.091Z"
+    }
+   ],
+   "text": "صوّرت منتجك عالطاولة… ونزّلته عالإنستغرام؟",
+   "chosen": "line-01-take-11.wav"
+  },
+  {
+   "takes": [],
+   "text": "هاي الصورة هي اللي بتقرر إذا الزبون بيكمّل… ولا بيقلّب."
+  },
+  {
+   "takes": [],
+   "text": "أول شي: الضو. حطّ المنتج جنب الشباك، مو تحت لمبة صفرا."
+  },
+  {
+   "takes": [],
+   "text": "تاني شي: الخلفية. حيط سادة أو قماشة، بلا أغراض حواليه."
+  },
+  {
+   "takes": [],
+   "text": "تالت شي: القرب. خلّي المنتج يعبّي الصورة، مو ضايع بالنص."
+  },
+  {
+   "takes": [],
+   "text": "صورة نضيفة بتخلّي منتجك يبين أغلى… بدون ما تغيّر فيه ولا شي."
+  },
+  {
+   "takes": [],
+   "text": "احفظ هالفيديو قبل ما تصوّر منتجك الجاي، وتابعني لنصايح متل هيك."
+  }
+ ]
+}

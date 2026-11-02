@@ -87,8 +87,9 @@ def align(expected: list[str], heard: list[str]):
     return match
 
 
-def heard_tokens(res: dict):
-    """Scribe words, with lone one-letter prefixes («ب 150») glued to the next word."""
+def heard_tokens(res: dict, expected=frozenset()):
+    """Scribe words, with lone one-letter prefixes («ب 150») glued to the next word, and «على X» / «ع X»
+    joined into the spoken contraction «عالX» when the script writes it that way («عالطاولة», «عالإنستغرام»)."""
     out = []
     for w in res.get("words", []):
         if w.get("type") != "word" or not w["text"].strip():
@@ -98,6 +99,12 @@ def heard_tokens(res: dict):
         if glue:
             prev = out.pop()
             w = {**w, "text": prev["text"][0] + w["text"] if norm(prev["text"]) == "بي" else prev["text"] + w["text"], "logprob": min(prev.get("logprob", 0), w.get("logprob", 0))}
+        if out and norm(out[-1]["text"]) in ("علي", "ع", "عال"):
+            nw = norm(w["text"])
+            merged = "عال" + (nw[2:] if nw.startswith("ال") else nw)
+            if merged in expected:
+                prev = out.pop()
+                w = {**w, "text": merged, "logprob": min(prev.get("logprob", 0), w.get("logprob", 0))}
         out.append(w)
     return out
 
@@ -108,10 +115,10 @@ def main():
         small = Path(tmp) / "take.mp3"  # 16 kHz mono mp3: fast upload, plenty for recognition
         subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-v", "error", "-i", take, "-ac", "1", "-ar", "16000", "-b:a", "64k", small], check=True)
         res = eleven.transcribe(small)
-    heard = heard_tokens(res)
-    h = [norm(w["text"]) for w in heard]
     exp_words = expected_text.split()
     e = [norm(w) for w in exp_words]
+    heard = heard_tokens(res, frozenset(e))
+    h = [norm(w["text"]) for w in heard]
     e_idx = [i for i, w in enumerate(e) if w]
     h_idx = [j for j, w in enumerate(h) if w]
     sub = align([e[i] for i in e_idx], [h[j] for j in h_idx])

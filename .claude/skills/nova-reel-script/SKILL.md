@@ -12,10 +12,10 @@ Produces everything `nova-reel-produce` needs. Reel 1 is the reference: `scripts
 - `01-strategy.md` (persona, structure), `brand/BRAND.md`, and the Voice-over section of `CLAUDE.md`.
 - Pick the reel number `XX` from the calendar order (reel 1 = `01`).
 
-## Structure (~28–30s at natural pace, 6–8 lines, ~60–75 words)
+## Structure (**20–25s** — Salah's rule 2/11 — 5–6 short lines, ~38–45 words max)
 1. **الهوك (0–2s)** — one line, same words as the approved hook.
 2. **الشد** — why it matters / the wrong assumption ("مو السعر… ولا البضاعة").
-3. **القيمة** — max 3 points, one line each, numbered out loud (واحد / تنين / تلاتة).
+3. **القيمة** — max 3 points, one SHORT line each (≤7 words), numbered out loud (واحد / تنين / تلاتة).
 4. **الدفعة** — the before→after or the one idea to remember.
 5. **CTA** — end with the series line: "كل سبت بفرجيك مشروع… وإذا بدّك مشروعك يكون الجاي، تابعني!" or the calendar's CTA (comment keyword / DM).
 
@@ -34,7 +34,7 @@ Produces everything `nova-reel-produce` needs. Reel 1 is the reference: `scripts
 ## Self-check before showing Salah
 - Hook in the first line and identical to the approved hook.
 - Every claim/number is real; nothing invented about clients or results.
-- No line longer than ~14 words; read it aloud in your head at a fast talking pace.
+- No line longer than ~10 words. Count the words before showing Salah: over ~45 → cut. CTA = one line, merged with the last point when possible.
 - On-screen texts avoid the glyphs Amin doesn't have.
 - CTA matches the calendar row.
 

@@ -35,7 +35,7 @@ See `brand/BRAND.md`: maroon `#5B1817` / `#660B15`, black-navy `#10141C`, olive 
 - **Line by line**: 3 takes per line (with previous/next text for continuity), auto-picked by Scribe STT, stitched with 0.22s gaps, loudnorm only. **Never** speed up (no tempo, no 1.2 speed) and no compressor — that is what made B4 sound ~90% AI.
 - Shouted one-word openers («وقّف!») sound fake on Khaled — open with a calm question/statement instead («شايف هاد؟»).
 - Write dialect words the model can say: when a word keeps sounding fake, **swap it for a simpler synonym** (worked better than tashkeel tricks). Words that failed: زبون (→"زابون"), تمن ثواني (run together), تبين, بشرّح (→"بشراح"). Ask Salah which words sound fake, then redo only those lines with `--fix`.
-- Natural pace makes reels ~28–30s (rule "under 25s" relaxed for natural sound).
+- **Reels must be 20–25 s (Salah, 2/11)** — scripts 5–6 short lines, ~38–45 words max (≈2 words/s incl. pauses). Shorten the text, never speed up the voice.
 - ElevenLabs Starter: 40k chars/month, 128 kbps max, commercial use OK. Extra voices on the account: Yazan, Mr FF, Adb Shami, Fadi, Rami, Odai. Fallback if TTS ever isn't enough: speech-to-speech (`eleven_multilingual_sts_v2`) from a human recording.
 
 ```
