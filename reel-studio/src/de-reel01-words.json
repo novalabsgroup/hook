@@ -1,0 +1,387 @@
+[
+ {
+  "text": "Ein",
+  "start": 0.02,
+  "end": 0.2
+ },
+ {
+  "text": "Kunde",
+  "start": 0.26,
+  "end": 0.56
+ },
+ {
+  "text": "kommt",
+  "start": 0.62,
+  "end": 0.78
+ },
+ {
+  "text": "in",
+  "start": 0.84,
+  "end": 0.9
+ },
+ {
+  "text": "deinen",
+  "start": 0.94,
+  "end": 1.14
+ },
+ {
+  "text": "Laden…",
+  "start": 1.2,
+  "end": 1.5
+ },
+ {
+  "text": "schaut",
+  "start": 1.98,
+  "end": 2.16
+ },
+ {
+  "text": "sich",
+  "start": 2.22,
+  "end": 2.36
+ },
+ {
+  "text": "kurz",
+  "start": 2.4,
+  "end": 2.64
+ },
+ {
+  "text": "um",
+  "start": 2.72,
+  "end": 2.84
+ },
+ {
+  "text": "und",
+  "start": 3.32,
+  "end": 3.44
+ },
+ {
+  "text": "geht.",
+  "start": 3.5,
+  "end": 3.82
+ },
+ {
+  "text": "Acht",
+  "start": 4.5,
+  "end": 4.74
+ },
+ {
+  "text": "Sekunden.",
+  "start": 4.8,
+  "end": 5.4
+ },
+ {
+  "text": "Und",
+  "start": 6.0,
+  "end": 6.08
+ },
+ {
+  "text": "er",
+  "start": 6.12,
+  "end": 6.2
+ },
+ {
+  "text": "kommt",
+  "start": 6.24,
+  "end": 6.5
+ },
+ {
+  "text": "nicht",
+  "start": 6.56,
+  "end": 6.8
+ },
+ {
+  "text": "wieder.",
+  "start": 6.84,
+  "end": 7.14
+ },
+ {
+  "text": "Warum?",
+  "start": 7.44,
+  "end": 7.92
+ },
+ {
+  "text": "Nicht",
+  "start": 8.48,
+  "end": 8.7
+ },
+ {
+  "text": "wegen",
+  "start": 8.74,
+  "end": 8.96
+ },
+ {
+  "text": "des",
+  "start": 9.0,
+  "end": 9.16
+ },
+ {
+  "text": "Preises…",
+  "start": 9.2,
+  "end": 9.74
+ },
+ {
+  "text": "und",
+  "start": 10.16,
+  "end": 10.3
+ },
+ {
+  "text": "nicht",
+  "start": 10.46,
+  "end": 10.72
+ },
+ {
+  "text": "wegen",
+  "start": 10.76,
+  "end": 10.96
+ },
+ {
+  "text": "der",
+  "start": 11.02,
+  "end": 11.14
+ },
+ {
+  "text": "Ware.",
+  "start": 11.18,
+  "end": 11.54
+ },
+ {
+  "text": "Eins:",
+  "start": 11.86,
+  "end": 12.18
+ },
+ {
+  "text": "Dein",
+  "start": 12.58,
+  "end": 12.8
+ },
+ {
+  "text": "Schaufenster",
+  "start": 12.86,
+  "end": 13.54
+ },
+ {
+  "text": "sagt",
+  "start": 13.64,
+  "end": 13.96
+ },
+ {
+  "text": "nichts.",
+  "start": 14.02,
+  "end": 14.38
+ },
+ {
+  "text": "Zwei:",
+  "start": 14.8,
+  "end": 15.18
+ },
+ {
+  "text": "Das",
+  "start": 15.72,
+  "end": 15.9
+ },
+ {
+  "text": "Licht",
+  "start": 15.98,
+  "end": 16.3
+ },
+ {
+  "text": "lässt",
+  "start": 16.34,
+  "end": 16.58
+ },
+ {
+  "text": "selbst",
+  "start": 16.64,
+  "end": 16.9
+ },
+ {
+  "text": "dein",
+  "start": 16.94,
+  "end": 17.16
+ },
+ {
+  "text": "schönstes",
+  "start": 17.24,
+  "end": 17.78
+ },
+ {
+  "text": "Stück",
+  "start": 17.82,
+  "end": 18.22
+ },
+ {
+  "text": "billig",
+  "start": 18.28,
+  "end": 18.62
+ },
+ {
+  "text": "aussehen.",
+  "start": 18.72,
+  "end": 19.2
+ },
+ {
+  "text": "Drei:",
+  "start": 19.54,
+  "end": 19.94
+ },
+ {
+  "text": "Du",
+  "start": 20.48,
+  "end": 20.56
+ },
+ {
+  "text": "hast",
+  "start": 20.62,
+  "end": 20.88
+ },
+ {
+  "text": "keine",
+  "start": 20.94,
+  "end": 21.22
+ },
+ {
+  "text": "Marke…",
+  "start": 21.28,
+  "end": 21.68
+ },
+ {
+  "text": "also",
+  "start": 22.16,
+  "end": 22.56
+ },
+ {
+  "text": "erinnert",
+  "start": 22.62,
+  "end": 23.04
+ },
+ {
+  "text": "sich",
+  "start": 23.08,
+  "end": 23.26
+ },
+ {
+  "text": "niemand",
+  "start": 23.32,
+  "end": 23.62
+ },
+ {
+  "text": "an",
+  "start": 23.68,
+  "end": 23.78
+ },
+ {
+  "text": "dich.",
+  "start": 23.82,
+  "end": 24.06
+ },
+ {
+  "text": "Gleicher",
+  "start": 24.4,
+  "end": 24.8
+ },
+ {
+  "text": "Laden,",
+  "start": 24.84,
+  "end": 25.24
+ },
+ {
+  "text": "gleiche",
+  "start": 25.5,
+  "end": 25.92
+ },
+ {
+  "text": "Ware…",
+  "start": 25.98,
+  "end": 26.34
+ },
+ {
+  "text": "aber",
+  "start": 26.8,
+  "end": 27.06
+ },
+ {
+  "text": "jetzt",
+  "start": 27.14,
+  "end": 27.6
+ },
+ {
+  "text": "eine",
+  "start": 27.68,
+  "end": 27.94
+ },
+ {
+  "text": "Marke.",
+  "start": 28.02,
+  "end": 28.4
+ },
+ {
+  "text": "Jeden",
+  "start": 28.78,
+  "end": 29.08
+ },
+ {
+  "text": "Samstag",
+  "start": 29.14,
+  "end": 29.58
+ },
+ {
+  "text": "zeige",
+  "start": 29.66,
+  "end": 29.94
+ },
+ {
+  "text": "ich",
+  "start": 29.98,
+  "end": 30.08
+ },
+ {
+  "text": "dir",
+  "start": 30.12,
+  "end": 30.2
+ },
+ {
+  "text": "ein",
+  "start": 30.24,
+  "end": 30.36
+ },
+ {
+  "text": "Projekt.",
+  "start": 30.4,
+  "end": 30.84
+ },
+ {
+  "text": "Soll",
+  "start": 31.2,
+  "end": 31.42
+ },
+ {
+  "text": "deins",
+  "start": 31.48,
+  "end": 31.76
+ },
+ {
+  "text": "das",
+  "start": 31.8,
+  "end": 31.96
+ },
+ {
+  "text": "nächste",
+  "start": 32.0,
+  "end": 32.34
+ },
+ {
+  "text": "sein?",
+  "start": 32.4,
+  "end": 32.619
+ },
+ {
+  "text": "Folge",
+  "start": 33.02,
+  "end": 33.32
+ },
+ {
+  "text": "mir!",
+  "start": 33.36,
+  "end": 33.58
+ }
+]

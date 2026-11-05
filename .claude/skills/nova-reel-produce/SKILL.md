@@ -53,6 +53,14 @@ Check duration, 1080×1920, `yuv420p(tv)`, 48 kHz, ~-14 LUFS (`-af ebur128 -f nu
 
 Before rendering, a quick low-res full preview (`--scale=0.35 --crf=28`) plus a frame contact sheet catches layout mistakes faster than single stills. ⛔ Send the mp4 to Salah for review; apply notes and re-render.
 
+## 6b. Virality check (test phase from week 2, 7/11 — Arabic and German)
+- Cut the hook part: `python tools/virality_clip.py video/reel-XX/reel-XX.mp4` (the tool only takes clips ≤ 15 s).
+- Upload it like the Metricool video (Higgsfield `media_upload` → curl PUT → `media_confirm`, type video), then
+  `virality_predictor` action `create` with `medias: [{role: "video", id: <media_id>}]`, model `virality_predictor`.
+  It spends Higgsfield credits: the first run of a session needs Salah's OK; note the balance before/after.
+- Write score, peak-hook second and hold rate into `analytics/virality-log.md`; after 24 h and 7 d add the real
+  3 s view rate, average watch and views from Metricool. If a hook scores weak, offer Salah a re-cut opening before scheduling.
+
 ## 7. Schedule (Metricool)
 - Brand id `7735679`, timezone `Asia/Riyadh`, network `instagram`, `instagramData.type: "REEL"`. Use `getBestTimeToPostByNetwork` if the calendar has no time (default 20:00–21:30).
 - Metricool needs a **public URL** for the video: upload the final mp4 with Higgsfield `media_upload`, `curl -X PUT -H "Content-Type: video/mp4" -H "If-None-Match: *" --data-binary @FILE "UPLOAD_URL"`, then `media_confirm` (type video) and use the returned cloudfront `url` (check `Content-Length` matches the local file). Metricool copies it into its own storage.

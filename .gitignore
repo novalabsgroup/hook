@@ -30,3 +30,5 @@ recordings/*
 audio/**/work/
 audio/studio-sources/
 board-app/.phone-token
+# Virality Predictor reports (6 MB HTML each, re-downloadable)
+analytics/virality/

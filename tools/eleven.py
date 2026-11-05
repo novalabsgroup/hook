@@ -64,7 +64,7 @@ def cmd_usage(_):
 
 def cmd_library(a):
     res = request("GET", "/v1/shared-voices", {
-        "language": "ar",
+        "language": a.language,
         "gender": a.gender,
         "search": a.search,
         "accent": a.accent,
@@ -155,10 +155,10 @@ def cmd_stt(a):
         print(f"{w['start']:6.2f} {w['text']:<14} {lp if lp is not None else '':>8}{flag}")
 
 
-def transcribe(path, model="scribe_v1"):
+def transcribe(path, model="scribe_v1", language="ara"):
     boundary = "----nova" + os.urandom(8).hex()
     audio = Path(path).read_bytes()
-    fields = {"model_id": model, "language_code": "ara", "timestamps_granularity": "word"}
+    fields = {"model_id": model, "language_code": language, "timestamps_granularity": "word"}
     body = b"".join(
         f"--{boundary}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n".encode("utf-8")
         for k, v in fields.items()
@@ -252,6 +252,7 @@ def main():
     lib.add_argument("--search")
     lib.add_argument("--accent")
     lib.add_argument("--n", type=int, default=30)
+    lib.add_argument("--language", default="ar", help="ISO code, e.g. ar, de")
     lib.add_argument("--previews", action="store_true")
     lib.set_defaults(fn=cmd_library)
 
