@@ -11,6 +11,7 @@ import { VOICETEST_SECONDS, VoiceTest } from "./VoiceTest";
 import { REEL06TEST_SECONDS, Reel06Test } from "./Reel06Test";
 import { REEL06PHONE_SECONDS, Reel06Phone } from "./Reel06Phone";
 import { REEL06CINE_SECONDS, Reel06Cine } from "./Reel06Cine";
+import { REEL06BOLD_SECONDS, Reel06Bold } from "./Reel06Bold";
 import { REELPHOTO_SECONDS, ReelPhotoTest } from "./ReelPhotoTest";
 
 export const RemotionRoot: React.FC = () => {
@@ -60,6 +61,14 @@ export const RemotionRoot: React.FC = () => {
         id="Reel05"
         component={Reel05}
         durationInFrames={Math.round(REEL05_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Reel06Bold"
+        component={Reel06Bold}
+        durationInFrames={Math.round(REEL06BOLD_SECONDS * 30)}
         fps={30}
         width={1080}
         height={1920}
