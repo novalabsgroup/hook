@@ -1,0 +1,212 @@
+[
+ {
+  "line": "Ein Kunde kommt in deinen Laden… schaut sich kurz um – und geht. Acht Sekunden. Und er kommt nicht wieder.",
+  "pick": "line01_t1.mp3",
+  "takes": [
+   {
+    "file": "line01_t1.mp3",
+    "text": "Ein Kunde kommt in deinen Laden… schaut sich kurz um – und geht. Acht Sekunden. Und er kommt nicht wieder.",
+    "score": 1.0,
+    "match": 1.0,
+    "conf": -0.0,
+    "heard": "ein kunde kommt in deinen laden schaut sich kurz um und geht acht sekunden und er kommt nicht wieder"
+   },
+   {
+    "file": "line01_t2.mp3",
+    "text": "Ein Kunde kommt in deinen Laden… schaut sich kurz um – und geht. Acht Sekunden. Und er kommt nicht wieder.",
+    "score": 1.0,
+    "match": 1.0,
+    "conf": -0.0,
+    "heard": "ein kunde kommt in deinen laden schaut sich kurz um und geht acht sekunden und er kommt nicht wieder"
+   },
+   {
+    "file": "line01_t3.mp3",
+    "text": "Ein Kunde kommt in deinen Laden… schaut sich kurz um – und geht. Acht Sekunden. Und er kommt nicht wieder.",
+    "score": 0.9997,
+    "match": 1.0,
+    "conf": -0.001,
+    "heard": "ein kunde kommt in deinen laden schaut sich kurz um und geht acht sekunden und er kommt nicht wieder"
+   }
+  ]
+ },
+ {
+  "line": "Warum? Nicht wegen des Preises… und nicht wegen der Ware.",
+  "pick": "line02_t1.mp3",
+  "takes": [
+   {
+    "file": "line02_t1.mp3",
+    "text": "Warum? Nicht wegen des Preises… und nicht wegen der Ware.",
+    "score": 1.0,
+    "match": 1.0,
+    "conf": -0.0,
+    "heard": "warum nicht wegen des preises und nicht wegen der ware"
+   },
+   {
+    "file": "line02_t2.mp3",
+    "text": "Warum? Nicht wegen des Preises… und nicht wegen der Ware.",
+    "score": 1.0,
+    "match": 1.0,
+    "conf": -0.0,
+    "heard": "warum nicht wegen des preises und nicht wegen der ware"
+   },
+   {
+    "file": "line02_t3.mp3",
+    "text": "Warum? Nicht wegen des Preises… und nicht wegen der Ware.",
+    "score": 1.0,
+    "match": 1.0,
+    "conf": -0.0,
+    "heard": "warum nicht wegen des preises und nicht wegen der ware"
+   }
+  ]
+ },
+ {
+  "line": "Eins: Dein Schaufenster sagt nichts.",
+  "pick": "line03_t2.mp3",
+  "takes": [
+   {
+    "file": "line03_t1.mp3",
+    "text": "Eins: Dein Schaufenster sagt nichts.",
+    "score": 0.9992,
+    "match": 1.0,
+    "conf": -0.002,
+    "heard": "eins dein schaufenster sagt nichts"
+   },
+   {
+    "file": "line03_t2.mp3",
+    "text": "Eins: Dein Schaufenster sagt nichts.",
+    "score": 0.9997,
+    "match": 1.0,
+    "conf": -0.001,
+    "heard": "eins dein schaufenster sagt nichts"
+   },
+   {
+    "file": "line03_t3.mp3",
+    "text": "Eins: Dein Schaufenster sagt nichts.",
+    "score": 0.9986,
+    "match": 1.0,
+    "conf": -0.003,
+    "heard": "eins dein schaufenster sagt nichts"
+   }
+  ]
+ },
+ {
+  "line": "Zwei: Das Licht lässt selbst dein schönstes Stück billig aussehen.",
+  "pick": "line04_t1.mp3",
+  "takes": [
+   {
+    "file": "line04_t1.mp3",
+    "text": "Zwei: Das Licht lässt selbst dein schönstes Stück billig aussehen.",
+    "score": 0.9999,
+    "match": 1.0,
+    "conf": -0.0,
+    "heard": "zwei das licht lässt selbst dein schönstes stück billig aussehen"
+   },
+   {
+    "file": "line04_t2.mp3",
+    "text": "Zwei: Das Licht lässt selbst dein schönstes Stück billig aussehen.",
+    "score": 0.9998,
+    "match": 1.0,
+    "conf": -0.0,
+    "heard": "zwei das licht lässt selbst dein schönstes stück billig aussehen"
+   },
+   {
+    "file": "line04_t3.mp3",
+    "text": "Zwei: Das Licht lässt selbst dein schönstes Stück billig aussehen.",
+    "score": 0.9983,
+    "match": 1.0,
+    "conf": -0.003,
+    "heard": "zwei das licht lässt selbst dein schönstes stück billig aussehen"
+   }
+  ]
+ },
+ {
+  "line": "Drei: Du hast keine Marke… also erinnert sich niemand an dich.",
+  "pick": "line05_t1.mp3",
+  "takes": [
+   {
+    "file": "line05_t1.mp3",
+    "text": "Drei: Du hast keine Marke… also erinnert sich niemand an dich.",
+    "score": 1.0,
+    "match": 1.0,
+    "conf": -0.0,
+    "heard": "drei du hast keine marke also erinnert sich niemand an dich"
+   },
+   {
+    "file": "line05_t2.mp3",
+    "text": "Drei: Du hast keine Marke… also erinnert sich niemand an dich.",
+    "score": 1.0,
+    "match": 1.0,
+    "conf": -0.0,
+    "heard": "drei du hast keine marke also erinnert sich niemand an dich"
+   },
+   {
+    "file": "line05_t3.mp3",
+    "text": "Drei: Du hast keine Marke… also erinnert sich niemand an dich.",
+    "score": 1.0,
+    "match": 1.0,
+    "conf": -0.0,
+    "heard": "drei du hast keine marke also erinnert sich niemand an dich"
+   }
+  ]
+ },
+ {
+  "line": "Gleicher Laden, gleiche Ware… aber jetzt eine Marke.",
+  "pick": "line06_t1.mp3",
+  "takes": [
+   {
+    "file": "line06_t1.mp3",
+    "text": "Gleicher Laden, gleiche Ware… aber jetzt eine Marke.",
+    "score": 0.9999,
+    "match": 1.0,
+    "conf": -0.0,
+    "heard": "gleicher laden gleiche ware aber jetzt eine marke"
+   },
+   {
+    "file": "line06_t2.mp3",
+    "text": "Gleicher Laden, gleiche Ware… aber jetzt eine Marke.",
+    "score": 0.9999,
+    "match": 1.0,
+    "conf": -0.0,
+    "heard": "gleicher laden gleiche ware aber jetzt eine marke"
+   },
+   {
+    "file": "line06_t3.mp3",
+    "text": "Gleicher Laden, gleiche Ware… aber jetzt eine Marke.",
+    "score": 0.9998,
+    "match": 1.0,
+    "conf": -0.0,
+    "heard": "gleicher laden gleiche ware aber jetzt eine marke"
+   }
+  ]
+ },
+ {
+  "line": "Jeden Samstag zeige ich dir ein Projekt. Soll deins das nächste sein? Folge mir!",
+  "pick": "line07_t3.mp3",
+  "takes": [
+   {
+    "file": "line07_t1.mp3",
+    "text": "Jeden Samstag zeige ich dir ein Projekt. Soll deins das nächste sein? Folge mir!",
+    "score": 0.9986,
+    "match": 1.0,
+    "conf": -0.003,
+    "heard": "jeden samstag zeige ich dir ein projekt soll deins das nächste sein folge mir"
+   },
+   {
+    "file": "line07_t2.mp3",
+    "text": "Jeden Samstag zeige ich dir ein Projekt. Soll deins das nächste sein? Folge mir!",
+    "score": 0.998,
+    "match": 1.0,
+    "conf": -0.004,
+    "heard": "jeden samstag zeige ich dir ein projekt soll deins das nächste sein folge mir"
+   },
+   {
+    "file": "line07_t3.mp3",
+    "text": "Jeden Samstag zeige ich dir ein Projekt. Soll deins das nächste sein? Folge mir!",
+    "score": 0.9991,
+    "match": 1.0,
+    "conf": -0.002,
+    "heard": "jeden samstag zeige ich dir ein projekt soll deins das nächste sein folge mir"
+   }
+  ]
+ }
+]

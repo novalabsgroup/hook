@@ -9,6 +9,9 @@ Usage:
       [--takes 3] [--model eleven_v4] [--stability 0.5] [--speed 1.0] [--gap 0.22]
 Writes OUT/_raw/lineNN_tK.mp3, OUT/voice.mp3 and OUT/takes.json (scores + picks).
 
+German (or any language): add --lang de → TTS language_code + Scribe in that language.
+Output format follows --name: voice.wav = 24-bit 48 kHz WAV (Salah wants WAV), voice.mp3 = 192 kbps.
+
 Fix only some lines (keeps the other picks from OUT/takes.json):
   python tools/line_takes.py SCRIPT VOICE OUT_DIR --fix fixes.json --name voice-fix.mp3
   fixes.json = {"1": ["spelling variant A", "variant B"], "4": [...]}
@@ -39,7 +42,7 @@ def plain(line):
 def norm_words(text):
     text = TASHKEEL.sub("", text)
     text = re.sub(r"[^\w\s]", " ", text)
-    return [DIGITS.get(w, w) for w in text.split()]
+    return [DIGITS.get(w, w) for w in text.lower().split()]
 
 
 def score(expected, res):
@@ -54,6 +57,8 @@ def score(expected, res):
 def tts(voice, text, prev, nxt, a, out):
     settings = {"stability": a.stability, "similarity_boost": 0.8, "speed": a.speed}
     body = {"text": text, "model_id": a.model, "voice_settings": settings}
+    if a.lang != "ar":
+        body["language_code"] = a.lang
     if prev:
         body["previous_text"] = prev
     if nxt:
@@ -79,7 +84,8 @@ def stitch(files, gap, dst):
     subprocess.run([FFMPEG, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
                     "-c", "copy", str(joined)], check=True)
     subprocess.run([FFMPEG, "-y", "-loglevel", "error", "-i", str(joined), "-af",
-                    "loudnorm=I=-14:TP=-1:LRA=11,aresample=44100", "-b:a", "192k", str(dst)], check=True)
+                    "loudnorm=I=-14:TP=-1:LRA=11,aresample=48000",
+                    *(["-c:a", "pcm_s24le"] if Path(dst).suffix == ".wav" else ["-b:a", "192k"]), str(dst)], check=True)
     for p in [*wavs, lst, joined]:
         p.unlink()
 
@@ -95,7 +101,8 @@ def main():
     p.add_argument("--speed", type=float, default=1.0)
     p.add_argument("--gap", type=float, default=0.22)
     p.add_argument("--fix", help='JSON {"line_no": ["spelling variant", ...]} — redo only these lines, keep the rest')
-    p.add_argument("--name", default="voice.mp3", help="output file name inside OUT_DIR")
+    p.add_argument("--name", default="voice.mp3", help="output file name inside OUT_DIR (.wav or .mp3)")
+    p.add_argument("--lang", default="ar", help="ar | de | … (TTS language + Scribe language)")
     a = p.parse_args()
 
     lines = [l.strip() for l in Path(a.script).read_text(encoding="utf-8").splitlines() if l.strip()]
@@ -116,7 +123,8 @@ def main():
                 tag = f"_{Path(a.name).stem}_v{v}" if fixes else ""  # unique per fix run
                 f = out / "_raw" / f"line{i + 1:02d}{tag}_t{k}.mp3"
                 tts(a.voice_id, text, prev, nxt, a, f)
-                s, m, c, heard = score(plain(text), eleven.transcribe(f))
+                stt_lang = {"ar": "ara", "de": "deu", "en": "eng"}.get(a.lang, a.lang)
+                s, m, c, heard = score(plain(text), eleven.transcribe(f, language=stt_lang))
                 takes.append({"file": f.name, "text": plain(text), "score": s, "match": m, "conf": c, "heard": heard})
                 print(f"line {i + 1}{tag} take {k}: score {s}  match {m}  conf {c}  | {heard}")
         # A fix only competes among its own new takes: STT can't hear "sounds fake",

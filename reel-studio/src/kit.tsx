@@ -57,6 +57,15 @@ const useAbsSpring = (at: number, damping = 13, mass = 0.7) => {
   return spring({ frame: frame - Math.round(at * fps), fps, config: { damping, mass } });
 };
 
+// ---------------- language direction ----------------
+// Arabic reels are RTL (default). German reels wrap the composition in <LangDir dir="ltr">:
+// tags mirror (badge on the left), tags slide in from the left, captions and words read left-to-right.
+const DirContext = React.createContext<"rtl" | "ltr">("rtl");
+export const LangDir: React.FC<{ dir: "rtl" | "ltr"; children: React.ReactNode }> = ({ dir, children }) => (
+  <DirContext.Provider value={dir}>{children}</DirContext.Provider>
+);
+export const useDir = () => React.useContext(DirContext);
+
 // ---------------- background ----------------
 export const StoneBackground: React.FC<{ dim?: number }> = ({ dim = 0 }) => {
   const { t } = useT();
@@ -146,9 +155,11 @@ export const Tag: React.FC<{ color: string; text: string; width?: number; height
   textColor = B.ink,
 }) => {
   const head = 250;
+  const dir = useDir();
+  const ltr = dir === "ltr";
   return (
     <div style={{ position: "relative", width, height, direction: "ltr" }}>
-      <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
+      <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} style={{ position: "absolute", inset: 0, overflow: "visible", transform: ltr ? "scaleX(-1)" : undefined }}>
         <path
           d={`M${width - 40} 8 H120 Q20 8 10 ${height - 8} H${width - 140} Q${width - 60} ${height - 8} ${width - 40} 8 Z`}
           fill="rgba(255,255,255,0.55)"
@@ -161,7 +172,7 @@ export const Tag: React.FC<{ color: string; text: string; width?: number; height
         <div
           style={{
             position: "absolute",
-            right: 70,
+            ...(ltr ? { left: 70 } : { right: 70 }),
             top: 0,
             height,
             width: head - 100,
@@ -181,8 +192,8 @@ export const Tag: React.FC<{ color: string; text: string; width?: number; height
         style={{
           position: "absolute",
           inset: 0,
-          left: 30,
-          right: head - 30,
+          left: ltr ? head - 30 : 30,
+          right: ltr ? 30 : head - 30,
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
@@ -190,7 +201,7 @@ export const Tag: React.FC<{ color: string; text: string; width?: number; height
           fontFamily: amin,
           fontSize: text.length > 11 ? Math.min(fontSize, 64) : text.length > 8 ? Math.min(fontSize, 76) : fontSize,
           color: textColor,
-          direction: "rtl",
+          direction: dir,
           paddingBottom: 8,
         }}
       >
@@ -211,8 +222,9 @@ export const TopTag: React.FC<{ at: number; color: string; text: string; badge?:
   width,
 }) => {
   const s = useAbsSpring(at, 15);
+  const side = useDir() === "ltr" ? -1 : 1;
   return (
-    <div style={{ position: "absolute", top, width: "100%", display: "flex", justifyContent: "center", translate: `${(1 - s) * 1100}px 0px`, opacity: s }}>
+    <div style={{ position: "absolute", top, width: "100%", display: "flex", justifyContent: "center", translate: `${(1 - s) * 1100 * side}px 0px`, opacity: s }}>
       <Tag color={color} text={text} badge={badge} textColor={textColor} width={width} />
     </div>
   );
@@ -246,7 +258,7 @@ export const BigWord: React.FC<{ at: number; text: string; top: number; size?: n
   const u = interpolate(frame, [Math.round((at + 0.15) * fps), Math.round((at + 0.45) * fps)], [0, 1], clamp);
   return (
     <div style={{ position: "absolute", top, width: "100%", display: "flex", flexDirection: "column", alignItems: "center" }}>
-      <div style={{ fontFamily: amin, fontSize: size, color, lineHeight: 1.1, scale: String(s), direction: "rtl", textShadow: "0 8px 24px rgba(91,24,23,0.25)" }}>
+      <div style={{ fontFamily: amin, fontSize: size, color, lineHeight: 1.1, scale: String(s), direction: useDir(), textShadow: "0 8px 24px rgba(91,24,23,0.25)" }}>
         {text}
       </div>
       {underline ? <div style={{ marginTop: 6, height: 14, width: 420 * u, background: underline, borderRadius: 7 }} /> : null}
@@ -321,7 +333,7 @@ export const StrikeX: React.FC<{ at: number; size: number; color?: string }> = (
 export const Label: React.FC<{ at: number; text: string; x: number; y: number; color?: string; size?: number }> = ({ at, text, x, y, color = B.maroon, size = 78 }) => {
   const s = useAbsSpring(at, 14);
   return (
-    <div style={{ position: "absolute", left: x - 300, top: y, width: 600, textAlign: "center", fontFamily: amin, fontSize: size, color, scale: String(s), direction: "rtl" }}>
+    <div style={{ position: "absolute", left: x - 300, top: y, width: 600, textAlign: "center", fontFamily: amin, fontSize: size, color, scale: String(s), direction: useDir() }}>
       {text}
     </div>
   );
@@ -345,7 +357,7 @@ export const Stamp: React.FC<{ at: number; text: string; top: number }> = ({ at,
           rotate: "-7deg",
           scale: String(interpolate(s, [0, 1], [2.3, 1])),
           opacity: interpolate(frame, [Math.round(at * fps), Math.round(at * fps) + 3], [0, 1], clamp),
-          direction: "rtl",
+          direction: useDir(),
           boxShadow: "0 20px 50px rgba(40,20,20,0.35)",
         }}
       >
@@ -479,6 +491,7 @@ const pagesOf = (words: Word[]) => {
 
 export const BrandCaptions: React.FC<{ words: Word[]; until: number; top?: number }> = ({ words, until, top = 1470 }) => {
   const { t, frame, fps } = useT();
+  const dir = useDir(); // before the early returns (hook order)
   if (t >= until) return null;
   const pages = pagesOf(words);
   const idx = pages.findIndex((p, i) => {
@@ -499,7 +512,7 @@ export const BrandCaptions: React.FC<{ words: Word[]; until: number; top?: numbe
         flexWrap: "wrap",
         justifyContent: "center",
         gap: "8px 14px",
-        direction: "rtl",
+        direction: dir,
         fontFamily: amin,
         fontSize: 84,
         lineHeight: 1.3,
