@@ -15,6 +15,7 @@ The tool takes clips ≤ 15 s, so it only judges the hook and the opening — co
 | Reel 6 perfume, cinematic, hook A (bottle rises slowly) | AR | 7/11 | 43 / **27** / 45 / 89 | 8 | 37 | | | | | free run (0 credits); hook too slow, peak only at the hero shot |
 | Reel 6 perfume, cinematic, hook B (question on screen from frame 0, bottles in place) | AR | 7/11 | 43 / **26** / 45 / 90 | 7 | 37 | | | | | B ≈ A: the hook score did not react to a clearly faster opening |
 | Reel 6 perfume, BOLD re-edit (cut every ~1 s, giant words, colour blocks, shake/glitch, beat) | AR | 7/11 | 45 / **28** / 46 / 97 | 8 | 38 | | | | | radical restyle moved the scores by only +1–2 (noise level) |
+| Reel 6 perfume, **NOVA PRO** (AI hook clip Kling 3.0, photoreal stills, Alexandria, Salah's voice) — the version to publish | AR | 7/11 | 43 / **28** / 45 / 85 | 8 | 37 | | | | | job f3af0d92; same band as every other version and as reel 1 (46/26) — hook score ties the best we have logged |
 
 **Cost:** the predictor run did not change the Higgsfield balance (714.15 before and after, 5/11) — free so far.
 

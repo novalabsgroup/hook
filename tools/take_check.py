@@ -27,7 +27,8 @@ FOLD = str.maketrans({"أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا", "ة": "ه"
 # STT spellings of the same spoken word (after folding: ذ→د, so «هذا» arrives as «هدا»)
 ALIASES = {"logo": "لوغو", "لوجو": "لوغو", "brand": "براند", "instagram": "انستغرام", "انستجرام": "انستغرام",
            "راح": "رح", "هدا": "هاد", "هادا": "هاد", "هيدا": "هاد", "هلق": "هلا",
-           "بيللي": "باللي", "بللي": "باللي", "بالي": "باللي"}
+           "بيللي": "باللي", "بللي": "باللي", "بالي": "باللي",
+           "جوه": "جوا", "اللوجو": "اللوغو", "باللوجو": "باللوغو", "b": "بي"}
 DIALECT_PREFIX = set("بماتين")
 MIN_CONFIDENCE = math.log(0.4)  # below 40 % → mumbled / unclear
 
@@ -53,9 +54,18 @@ def skel(w: str) -> str:
     return w if len(w) <= 2 else w[0] + re.sub("[اوي]", "", w[1:-1]) + w[-1]
 
 
+def msa_pronoun(w: str) -> str:
+    """Syrian plural pronoun endings ـكن/ـهن («وعدتكن», «إلهن») are always transcribed as MSA ـكم/ـهم by Scribe
+    (Salah's take 7/11 failed 14 times on «وعدتكن»). Compare both sides in the MSA form."""
+    return w[:-1] + "م" if len(w) >= 4 and w.endswith(("كن", "هن")) else w
+
+
 def same(a: str, b: str) -> bool:
     if not a or not b:
         return False
+    if a == b:
+        return True
+    a, b = msa_pronoun(a), msa_pronoun(b)
     if a == b:
         return True
     if min(len(a), len(b)) >= 3 and skel(a) == skel(b):
@@ -107,7 +117,11 @@ def heard_tokens(res: dict, expected=frozenset()):
     for w in res.get("words", []):
         if w.get("type") != "word" or not w["text"].strip():
             continue
-        glue = out and (len(norm(out[-1]["text"])) == 1 and norm(out[-1]["text"]) in "بولف"
+        # the letter «B» said as «بي» is transcribed as a lone «ب»: keep it a word when the script has «بي»
+        lone_b = out and norm(out[-1]["text"]) == "ب" and "بي" in expected
+        if lone_b:
+            out[-1] = {**out[-1], "text": "بي"}
+        glue = out and not lone_b and (len(norm(out[-1]["text"])) == 1 and norm(out[-1]["text"]) in "بولف"
                         or norm(out[-1]["text"]) == "بي" and norm(w["text"]).startswith("ال"))  # «بي اللي» = «باللي»
         if glue:
             prev = out.pop()

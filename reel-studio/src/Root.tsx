@@ -14,6 +14,18 @@ import { REEL06CINE_SECONDS, Reel06Cine } from "./Reel06Cine";
 import { REEL06BOLD_SECONDS, Reel06Bold } from "./Reel06Bold";
 import { REELPHOTO_SECONDS, ReelPhotoTest } from "./ReelPhotoTest";
 import { REELSALAH_SECONDS, ReelSalahTest } from "./ReelSalahTest";
+import { REEL06HOOK3D_SECONDS, Reel06Hook3D } from "./Reel06Hook3D";
+import { REEL06PRO_SECONDS, Reel06Pro } from "./Reel06Pro";
+import { REELMENU_SECONDS, ReelMenuPro } from "./ReelMenuPro";
+import { REELAD_SECONDS, ReelAdPro } from "./ReelAdPro";
+import { CAROUSEL10_SLIDES, Carousel10 } from "./Carousel10";
+import { BBFontTest } from "./bushra/FontTest";
+import { BBConcept, BBOverview } from "./bushra/Logo";
+import { BBSvgPng, type SvgPngProps } from "./bushra/SvgPng";
+import { BBHighlight, BBPost, BBProfile, BBStory, type PostKind } from "./bushra/Social";
+import { BBGuide } from "./bushra/Guide";
+import { REELEP01_SECONDS, ReelEp01 } from "./ReelEp01";
+import { REELPROCESS_SECONDS, ReelProcess } from "./ReelProcess";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -108,6 +120,41 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
       />
       <Composition
+        id="ReelAdPro"
+        component={ReelAdPro}
+        durationInFrames={Math.round(REELAD_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ hook: false }}
+      />
+      <Composition
+        id="ReelMenuPro"
+        component={ReelMenuPro}
+        durationInFrames={Math.round(REELMENU_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ hook: false }}
+      />
+      <Composition
+        id="Reel06Pro"
+        component={Reel06Pro}
+        durationInFrames={Math.round(REEL06PRO_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ hook: false }}
+      />
+      <Composition
+        id="Reel06Hook3D"
+        component={Reel06Hook3D}
+        durationInFrames={Math.round(REEL06HOOK3D_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
         id="ReelSalahTest"
         component={ReelSalahTest}
         durationInFrames={Math.round(REELSALAH_SECONDS * 30)}
@@ -139,6 +186,42 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1350}
       />
+      <Composition
+        id="ReelProcess"
+        component={ReelProcess}
+        defaultProps={{ hook: false }}
+        durationInFrames={Math.round(REELPROCESS_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ReelEp01"
+        component={ReelEp01}
+        defaultProps={{ hook: false }}
+        durationInFrames={Math.round(REELEP01_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="Carousel10"
+        component={Carousel10}
+        durationInFrames={CAROUSEL10_SLIDES}
+        fps={30}
+        width={1080}
+        height={1350}
+      />
+      <Still id="BBConcept" component={BBConcept} width={1920} height={1240} defaultProps={{ concept: "mirror" as const, title: "", idea: "" }} />
+      <Still id="BBSvgPng" component={BBSvgPng} width={1000} height={1000} defaultProps={{ src: "bb-monogram-mulberry.svg", w: 1000, h: 1000 } as SvgPngProps}
+        calculateMetadata={({ props }) => ({ width: props.w, height: props.h })} />
+      <Still id="BBPost" component={BBPost} width={1080} height={1350} defaultProps={{ kind: "offer" as PostKind }} />
+      <Still id="BBHighlight" component={BBHighlight} width={1080} height={1080} defaultProps={{ icon: "laser" as const }} />
+      <Still id="BBStory" component={BBStory} width={1080} height={1920} />
+      <Still id="BBProfile" component={BBProfile} width={1080} height={1920} />
+      <Still id="BBGuide" component={BBGuide} width={2400} height={1500} />
+      <Still id="BBOverview" component={BBOverview} width={1920} height={1080} />
+      <Still id="BBFontTest" component={BBFontTest} width={1600} height={1400} />
       <Still id="BrandTest" component={BrandTest} width={1080} height={1920} />
     </>
   );

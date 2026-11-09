@@ -1,0 +1,1296 @@
+{
+ "script": "reel-ep01",
+ "lines": [
+  {
+   "takes": [
+    {
+     "file": "line-01-take-1.wav",
+     "pass": false,
+     "score": 0.778,
+     "heard": "وأعدكم كل أسبوع هوية كاملة مجانًا، وهذا أول مشروع.",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "وعدتكن",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسبوع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هويّة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كاملة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ببلاش…",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وهاد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشروع.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-07T18:05:56.983Z"
+    },
+    {
+     "file": "line-01-take-2.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "وعدتكم كل أسبوع هوية كاملة ببلاش، وهذا أول مشروع",
+     "reason": "",
+     "words": [
+      {
+       "text": "وعدتكن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسبوع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هويّة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كاملة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ببلاش…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وهاد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشروع.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-07T18:06:06.806Z"
+    },
+    {
+     "file": "line-01-take-3.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "وعدتكم كل أسبوع هوية كاملة ببلاش، وهذا أول مشروع",
+     "reason": "",
+     "words": [
+      {
+       "text": "وعدتكن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسبوع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هويّة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كاملة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ببلاش…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وهاد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشروع.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-07T18:06:17.612Z"
+    },
+    {
+     "file": "line-01-take-4.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "وعدتكم كل أسبوع هوية كاملة ببلاش، وهذا أول مشروع",
+     "reason": "",
+     "words": [
+      {
+       "text": "وعدتكن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسبوع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هويّة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كاملة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ببلاش…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وهاد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشروع.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-07T18:06:28.130Z"
+    },
+    {
+     "file": "line-01-take-5.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "وعدتكم كل أسبوع هوية كاملة ببلاش، وهذا أول مشروع",
+     "reason": "",
+     "words": [
+      {
+       "text": "وعدتكن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسبوع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هويّة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كاملة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ببلاش…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وهاد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشروع.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-07T18:06:38.094Z"
+    },
+    {
+     "file": "line-01-take-6.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "وعدتكم كل أسبوع هوية كاملة ببلاش، وهذا أول مشروع.",
+     "reason": "",
+     "words": [
+      {
+       "text": "وعدتكن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسبوع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هويّة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كاملة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ببلاش…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وهاد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشروع.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-07T18:06:49.514Z"
+    },
+    {
+     "file": "line-01-take-7.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "وعدتكم كل أسبوع هوية كاملة ببلاش، وهاد أول مشروع",
+     "reason": "",
+     "words": [
+      {
+       "text": "وعدتكن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسبوع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هويّة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كاملة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ببلاش…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وهاد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشروع.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-07T18:07:03.791Z"
+    },
+    {
+     "file": "line-01-take-8.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "وعادتكم كل أسبوع هوية كاملة ببلاش. هذا أول مشروع",
+     "reason": "",
+     "words": [
+      {
+       "text": "وعدتكن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسبوع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هويّة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كاملة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ببلاش…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وهاد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشروع.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-07T18:07:14.199Z"
+    },
+    {
+     "file": "line-01-take-9.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "وعدتكم كل أسبوع هوية كاملة ببلاش، وهذا أول مشروع",
+     "reason": "",
+     "words": [
+      {
+       "text": "وعدتكن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسبوع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هويّة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كاملة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ببلاش…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وهاد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشروع.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-07T18:07:24.712Z"
+    },
+    {
+     "file": "line-01-take-10.wav",
+     "pass": false,
+     "score": 0.889,
+     "heard": "وعاجيتكن كل أسبوع هوية كاملة ببلاش، وهذا أول مشروع",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "وعدتكن",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسبوع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هويّة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كاملة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ببلاش…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وهاد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشروع.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-07T18:07:35.360Z"
+    },
+    {
+     "file": "line-01-take-11.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "وعدتكم",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "وعدتكن",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "كل",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "أسبوع",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "هويّة",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "كاملة",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ببلاش…",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وهاد",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "أول",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "مشروع.",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-07T18:07:42.600Z"
+    },
+    {
+     "file": "line-01-take-12.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "وعدتكم كل أسبوع هوية كاملة ببلاش، وهذا أول مشروع",
+     "reason": "",
+     "words": [
+      {
+       "text": "وعدتكن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسبوع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هويّة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كاملة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ببلاش…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وهاد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشروع.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-07T18:07:56.977Z"
+    },
+    {
+     "file": "line-01-take-13.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "[صوت كتابة].",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "وعدتكن",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "كل",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "أسبوع",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "هويّة",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "كاملة",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ببلاش…",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وهاد",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "أول",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "مشروع.",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-07T18:08:18.716Z"
+    },
+    {
+     "file": "line-01-take-14.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "وعدتكم كل أسبوع هوية كاملة ببلاش، وهذا أول مشروع",
+     "reason": "",
+     "words": [
+      {
+       "text": "وعدتكن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسبوع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هويّة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كاملة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ببلاش…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وهاد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشروع.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-07T18:08:31.172Z"
+    },
+    {
+     "file": "line-01-take-15.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "وعدتكم كل أسبوع هوية كاملة ببلاش. وهذا أول مشروع",
+     "reason": "",
+     "words": [
+      {
+       "text": "وعدتكن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسبوع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هويّة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كاملة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ببلاش…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وهاد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشروع.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-07T18:11:08.161Z"
+    }
+   ],
+   "text": "وعدتكن كل أسبوع هويّة كاملة ببلاش… وهاد أول مشروع.",
+   "chosen": "line-01-take-15.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-02-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "بشرى خبيرة تجميل ببورصة شغلها حلو بس حسابها مشتت.",
+     "reason": "",
+     "words": [
+      {
+       "text": "بشرى،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "خبيرة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تجميل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ببورصة.",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شغلها",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "حلو…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "حسابها",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشتّت.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-07T18:11:17.330Z"
+    }
+   ],
+   "text": "بشرى، خبيرة تجميل ببورصة. شغلها حلو… بس حسابها مشتّت.",
+   "chosen": "line-02-take-1.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-03-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "تلات أسامي ورقم تليفون جوة اللوجو",
+     "reason": "",
+     "words": [
+      {
+       "text": "تلات",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسامي،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ورقم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تلفون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "جوّا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "اللوغو.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-07T18:11:24.749Z"
+    }
+   ],
+   "text": "تلات أسامي، ورقم تلفون جوّا اللوغو.",
+   "chosen": "line-03-take-1.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-04-take-1.wav",
+     "pass": false,
+     "score": 0.833,
+     "heard": "عملنالها حرفين متقابلين مثل المراية",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "عملنالها",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "حرفين",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بي",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "متقابلين…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "متل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "المراية.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-07T18:11:33.738Z"
+    },
+    {
+     "file": "line-04-take-2.wav",
+     "pass": true,
+     "score": 0.833,
+     "heard": "عملنالها حرفين ب متقابلين مثل المراية",
+     "reason": "",
+     "words": [
+      {
+       "text": "عملنالها",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "حرفين",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "متقابلين…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "متل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "المراية.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-07T18:11:44.255Z"
+    },
+    {
+     "file": "line-04-take-3.wav",
+     "pass": false,
+     "score": 0.667,
+     "heard": "منالها حرفين ب متقابلين مثل المراية",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "عملنالها",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "حرفين",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بي",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "متقابلين…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "متل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "المراية.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-07T18:12:25.752Z"
+    },
+    {
+     "file": "line-04-take-4.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "[ clears throat ]",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "عملنالها",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "حرفين",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بي",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "متقابلين…",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "متل",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "المراية.",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-07T18:12:32.256Z"
+    },
+    {
+     "file": "line-04-take-5.wav",
+     "pass": false,
+     "score": 0.833,
+     "heard": "من لها حرفين بي متقابلين مثل المرآة.",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "عملنالها",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "حرفين",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "متقابلين…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "متل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "المراية.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-07T18:12:40.327Z"
+    }
+   ],
+   "text": "عملنالها حرفين بي متقابلين… متل المراية.",
+   "chosen": "line-04-take-2.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-05-take-1.wav",
+     "pass": false,
+     "score": 0.857,
+     "heard": "ألوان أنماط وكل شيء صـ، صار يشبه بعضه",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "ألوان",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أنضج،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وكل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "صار",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يشبه",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بعضه.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-07T18:13:05.262Z"
+    },
+    {
+     "file": "line-05-take-2.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "ألوان أنضج وكل شي صار يشبه بعضه",
+     "reason": "",
+     "words": [
+      {
+       "text": "ألوان",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أنضج،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وكل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "صار",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يشبه",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بعضه.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-07T18:13:14.825Z"
+    }
+   ],
+   "text": "ألوان أنضج، وكل شي صار يشبه بعضه.",
+   "chosen": "line-05-take-2.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-06-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "بدك مشروعك يكون الجاي؟ اكتب اسمه بالتعليقات.",
+     "reason": "",
+     "words": [
+      {
+       "text": "بدّك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشروعك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يكون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الجاي؟",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "اكتب",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "اسمه",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بالتعليقات.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-07T18:13:23.808Z"
+    }
+   ],
+   "text": "بدّك مشروعك يكون الجاي؟ اكتب اسمه بالتعليقات.",
+   "chosen": "line-06-take-1.wav"
+  }
+ ]
+}
