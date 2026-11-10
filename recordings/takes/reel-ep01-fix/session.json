@@ -1,0 +1,207 @@
+{
+ "script": "reel-ep01-fix",
+ "lines": [
+  {
+   "takes": [
+    {
+     "file": "line-01-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "بشرى خبيرة تجميل ببورصة. شغلها حلو، بس حسابها مشتت.",
+     "reason": "",
+     "words": [
+      {
+       "text": "بشرى،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "خبيرة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تجميل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ببورصة.",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شغلها",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "حلو…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "حسابها",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشتّت.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T19:48:57.616Z"
+    },
+    {
+     "file": "line-01-take-2.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "بشرى خبيرة تجميل ببورصة شغلها حلو بس حسابها مشتت",
+     "reason": "",
+     "words": [
+      {
+       "text": "بشرى،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "خبيرة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تجميل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ببورصة.",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شغلها",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "حلو…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "حسابها",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشتّت.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T19:51:23.543Z"
+    }
+   ],
+   "text": "بشرى، خبيرة تجميل ببورصة. شغلها حلو…  بس حسابها مشتّت.",
+   "chosen": "line-01-take-2.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-02-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "تلات أسامي ورقم تليفون جوة الـ logo",
+     "reason": "",
+     "words": [
+      {
+       "text": "تلات",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسامي…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ورقم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تلفون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "جوّا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "اللوغو!",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T19:49:08.233Z"
+    },
+    {
+     "file": "line-02-take-2.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "تلات أسامي ورقم تليفون جوا الـ logo",
+     "reason": "",
+     "words": [
+      {
+       "text": "تلات",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسامي…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ورقم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تلفون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "جوّا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "اللوغو!",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T19:51:31.395Z"
+    }
+   ],
+   "text": "تلات أسامي…  ورقم تلفون جوّا اللوغو!",
+   "chosen": "line-02-take-2.wav"
+  }
+ ]
+}

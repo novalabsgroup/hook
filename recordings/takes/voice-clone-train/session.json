@@ -1,0 +1,5044 @@
+{
+ "script": "voice-clone-train",
+ "lines": [
+  {
+   "takes": [
+    {
+     "file": "line-01-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "مرحبا، أنا صلاح. اليوم بدي أحكي لك قصة صغيرة عن الشغل",
+     "reason": "",
+     "words": [
+      {
+       "text": "مرحبا،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أنا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "صلاح.",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "اليوم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بدي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "احكيلك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "قصة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "صغيرة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الشغل.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T19:58:37.032Z"
+    }
+   ],
+   "text": "مرحبا، أنا صلاح. اليوم بدي احكيلك قصة صغيرة عن الشغل.",
+   "chosen": "line-01-take-1.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-02-take-1.wav",
+     "pass": false,
+     "score": 0.938,
+     "heard": "من فترة أجاني صاحب مطعم وقال لي: يا صلاح، أكلك طيب كتير، بس ما حدا عم يجي.",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "من",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "فترة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "إجاني",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "صاحب",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مطعم،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وقلي:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "صلاح،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أكلي",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "طيب",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كتير،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ما",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "حدا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يجي.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T19:58:57.280Z"
+    },
+    {
+     "file": "line-02-take-2.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "من فترة أجاني صاحب مطعم وقال لي: يا صلاح أكلي طيب كتير بس ما حدا عم يجي.",
+     "reason": "",
+     "words": [
+      {
+       "text": "من",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "فترة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "إجاني",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "صاحب",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مطعم،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وقلي:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "صلاح،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أكلي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "طيب",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كتير،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ما",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "حدا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يجي.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T19:59:08.622Z"
+    }
+   ],
+   "text": "من فترة إجاني صاحب مطعم، وقلي: يا صلاح، أكلي طيب كتير، بس ما حدا عم يجي.",
+   "chosen": "line-02-take-2.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-03-take-1.wav",
+     "pass": false,
+     "score": 0.909,
+     "heard": "سألتها سؤال بسيط: شو أول شي بيشوفه الزبون لما يفتح حسابك؟",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "سألته",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "سؤال",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بسيط:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيشوفه",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزبون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "لما",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يفتح",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "حسابك؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T19:59:22.751Z"
+    },
+    {
+     "file": "line-03-take-2.wav",
+     "pass": false,
+     "score": 1,
+     "heard": "سألته سؤال بسيط: شو أول شي بيشوفه الزبون أو لما يفتح حسابك؟",
+     "reason": "قلت كلام زيادة: «أو»",
+     "words": [
+      {
+       "text": "سألته",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "سؤال",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بسيط:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيشوفه",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزبون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "لما",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يفتح",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "حسابك؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T19:59:34.464Z"
+    },
+    {
+     "file": "line-03-take-3.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "سألته سؤال بسيط: شو أول شي بيشوفه الزبون لما يفتح حسابك؟",
+     "reason": "",
+     "words": [
+      {
+       "text": "سألته",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "سؤال",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بسيط:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيشوفه",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الزبون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "لما",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يفتح",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "حسابك؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T19:59:44.754Z"
+    }
+   ],
+   "text": "سألته سؤال بسيط: شو أول شي بيشوفه الزبون لما يفتح حسابك؟",
+   "chosen": "line-03-take-3.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-04-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "سكت شوي وبعدين قال لي بصراحة ولا شي مرتب",
+     "reason": "",
+     "words": [
+      {
+       "text": "سكت",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شوي…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وبعدين",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "قلي:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "صراحة؟",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ولا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مرتب.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T19:59:54.865Z"
+    }
+   ],
+   "text": "سكت شوي… وبعدين قلي: صراحة؟ ولا شي مرتب.",
+   "chosen": "line-04-take-1.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-05-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "فتحنا الحساب سوا، لقينا ثلاث أسامي مختلفة ورقم تليفون جوا الـ logo",
+     "reason": "",
+     "words": [
+      {
+       "text": "فتحنا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الحساب",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "سوا،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ولقينا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تلات",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسامي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مختلفة،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ورقم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تلفون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "جوّا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "اللوغو.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:00:06.394Z"
+    }
+   ],
+   "text": "فتحنا الحساب سوا، ولقينا تلات أسامي مختلفة، ورقم تلفون جوّا اللوغو.",
+   "chosen": "line-05-take-1.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-06-take-1.wav",
+     "pass": false,
+     "score": 0.857,
+     "heard": "والصور كل صورة بستايله، كل بوست بلون.",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "والصور؟",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "صورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بستايل،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وكل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بوست",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بلون.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:00:16.444Z"
+    },
+    {
+     "file": "line-06-take-2.wav",
+     "pass": false,
+     "score": 0.714,
+     "heard": "والصور كل صورة بـ style كل post بلون",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "والصور؟",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "صورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بستايل،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وكل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بوست",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بلون.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:00:26.873Z"
+    },
+    {
+     "file": "line-06-take-3.wav",
+     "pass": false,
+     "score": 0.714,
+     "heard": "والصور كل صورة بـ style وكل bust بلون.",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "والصور؟",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "صورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بستايل،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وكل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بوست",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بلون.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:00:35.722Z"
+    },
+    {
+     "file": "line-06-take-4.wav",
+     "pass": false,
+     "score": 0.714,
+     "heard": "والصور كل صورة بـ style كل post بلون",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "والصور؟",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "صورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بستايل،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وكل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بوست",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بلون.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:00:45.526Z"
+    },
+    {
+     "file": "line-06-take-5.wav",
+     "pass": false,
+     "score": 0.714,
+     "heard": "والصور كل صورة بـ style كل post بلون",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "والصور؟",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "صورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بستايل،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وكل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بوست",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بلون.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:00:58.786Z"
+    },
+    {
+     "file": "line-06-take-6.wav",
+     "pass": false,
+     "score": 0.714,
+     "heard": "والصور كل صورة بـ style وكل post بلون.",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "والصور؟",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "صورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بستايل،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وكل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بوست",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بلون.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:01:12.150Z"
+    },
+    {
+     "file": "line-06-take-7.wav",
+     "pass": false,
+     "score": 0.714,
+     "heard": "والصور كل صورة بـ style كل post بلون",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "والصور؟",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "صورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بستايل،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وكل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بوست",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بلون.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:01:23.328Z"
+    },
+    {
+     "file": "line-06-take-8.wav",
+     "pass": false,
+     "score": 0.714,
+     "heard": "والصور كل صورة بـ style كل post بلون",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "والصور؟",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "صورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بستايل،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وكل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بوست",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بلون.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:01:33.781Z"
+    }
+   ],
+   "text": "والصور؟ كل صورة بستايل، وكل بوست بلون.",
+   "chosen": "line-06-take-8.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-07-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "هون المشكلة، الأكل منيح، بس الصورة مشتتة",
+     "reason": "",
+     "words": [
+      {
+       "text": "هون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "المشكلة.",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الأكل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منيح،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الصورة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشتّتة.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:01:51.927Z"
+    }
+   ],
+   "text": "هون المشكلة. الأكل منيح، بس الصورة مشتّتة.",
+   "chosen": "line-07-take-1.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-08-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "فقلت له: خلينا نبلش من الأساس نفهم مشروعك ونشوف مين زباينك.",
+     "reason": "",
+     "words": [
+      {
+       "text": "فقلتله:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "خلينا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "نبلش",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "من",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الأساس.",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منفهم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشروعك،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ومنشوف",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مين",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "زباينك.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:02:04.802Z"
+    }
+   ],
+   "text": "فقلتله: خلينا نبلش من الأساس. منفهم مشروعك، ومنشوف مين زباينك.",
+   "chosen": "line-08-take-1.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-09-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "بعدين بنختار خطوط وألوان بتحكي عنك، مو بس حلوة",
+     "reason": "",
+     "words": [
+      {
+       "text": "بعدين",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منختار",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "خطوط",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وألوان",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتحكي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عنك،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "حلوة.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:02:14.255Z"
+    }
+   ],
+   "text": "بعدين منختار خطوط وألوان بتحكي عنك، مو بس حلوة.",
+   "chosen": "line-09-take-1.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-10-take-1.wav",
+     "pass": false,
+     "score": 0.917,
+     "heard": "وبنرسم أكتر من فكرة، وبنجربها على كل شيء الكارت، الكاس، الكيس، الواجهة",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "ومنرسم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أكتر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "من",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "فكرة،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ومنجرّبها",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "على",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شي:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الكرت،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الكاسة،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الكيس،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "والواجهة.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:02:25.830Z"
+    },
+    {
+     "file": "line-10-take-2.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "ومنرسم أكثر من فكرة، ونجربها على كل شيء، الكرت، الكاسة، الكيس، والواجهة",
+     "reason": "",
+     "words": [
+      {
+       "text": "ومنرسم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أكتر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "من",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "فكرة،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ومنجرّبها",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "على",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شي:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الكرت،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الكاسة،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الكيس،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "والواجهة.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:02:39.043Z"
+    }
+   ],
+   "text": "ومنرسم أكتر من فكرة، ومنجرّبها على كل شي: الكرت، الكاسة، الكيس، والواجهة.",
+   "chosen": "line-10-take-2.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-11-take-1.wav",
+     "pass": false,
+     "score": 0.857,
+     "heard": "وبعد شهر الناس صارت تعرفها من بعيد",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "وبعد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شهر؟",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الناس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "صارت",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تعرفه",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "من",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بعيد!",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:02:47.209Z"
+    },
+    {
+     "file": "line-11-take-2.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "وبعد شهر الناس صارت تعرفه من بعيد",
+     "reason": "",
+     "words": [
+      {
+       "text": "وبعد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شهر؟",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الناس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "صارت",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تعرفه",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "من",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بعيد!",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:02:55.366Z"
+    }
+   ],
+   "text": "وبعد شهر؟ الناس صارت تعرفه من بعيد!",
+   "chosen": "line-11-take-2.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-12-take-1.wav",
+     "pass": false,
+     "score": 0.857,
+     "heard": "حتى أمه قالت له: \"هلق صار شكلك محترم\".",
+     "reason": "في كلمة مو واضحة، لفظها أوضح",
+     "words": [
+      {
+       "text": "حتى",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أمه",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "قالتله:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هلّأ",
+       "ok": false,
+       "state": "unclear",
+       "heard": "\"هلق"
+      },
+      {
+       "text": "صار",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شكلك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "محترم.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:03:07.072Z"
+    },
+    {
+     "file": "line-12-take-2.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "حتى أمه قالت له: هلأ صار شكلك محترم",
+     "reason": "",
+     "words": [
+      {
+       "text": "حتى",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أمه",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "قالتله:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هلّأ",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "صار",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شكلك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "محترم.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:03:16.029Z"
+    }
+   ],
+   "text": "حتى أمه قالتله: هلّأ صار شكلك محترم.",
+   "chosen": "line-12-take-2.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-13-take-1.wav",
+     "pass": false,
+     "score": 0.667,
+     "heard": "والله هيك قالت لي",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "والله",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هيك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "قالتله.",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:03:22.260Z"
+    },
+    {
+     "file": "line-13-take-2.wav",
+     "pass": false,
+     "score": 0.667,
+     "heard": "والله هيك قالت لي",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "والله",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هيك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "قالتله.",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:03:28.862Z"
+    },
+    {
+     "file": "line-13-take-3.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "والله هيك قالت له",
+     "reason": "",
+     "words": [
+      {
+       "text": "والله",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هيك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "قالتله.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:03:35.191Z"
+    }
+   ],
+   "text": "والله هيك قالتله.",
+   "chosen": "line-13-take-3.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-14-take-1.wav",
+     "pass": false,
+     "score": 0.8,
+     "heard": "بس خليني أقلّك شغلة مهمة",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "خليني",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "قلك",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "شغلة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مهمة.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:03:42.418Z"
+    },
+    {
+     "file": "line-14-take-2.wav",
+     "pass": false,
+     "score": 0.8,
+     "heard": "بس خليني أقول لك شغلة مهمة",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "خليني",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "قلك",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "شغلة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مهمة.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:03:49.472Z"
+    },
+    {
+     "file": "line-14-take-3.wav",
+     "pass": false,
+     "score": 0.8,
+     "heard": "بس خليني أقول لك شغلة مهمة",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "خليني",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "قلك",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "شغلة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مهمة.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:03:56.854Z"
+    },
+    {
+     "file": "line-14-take-4.wav",
+     "pass": false,
+     "score": 0.8,
+     "heard": "بس خليني أقول لك شغلة مهمة",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "خليني",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "قلك",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "شغلة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مهمة.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:04:04.689Z"
+    },
+    {
+     "file": "line-14-take-5.wav",
+     "pass": false,
+     "score": 0.8,
+     "heard": "بس خليني أقول لك شغلة مهمة",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "خليني",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "قلك",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "شغلة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مهمة.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:04:11.396Z"
+    }
+   ],
+   "text": "بس خليني قلك شغلة مهمة.",
+   "chosen": "line-14-take-5.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-15-take-1.wav",
+     "pass": false,
+     "score": 0.5,
+     "heard": "السر مو برلوغو لحالو",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "السر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "باللوغو",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "لحاله…",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:04:24.139Z"
+    },
+    {
+     "file": "line-15-take-2.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "السر مو باللوجو لحاله",
+     "reason": "",
+     "words": [
+      {
+       "text": "السر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "باللوغو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "لحاله…",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:04:31.092Z"
+    }
+   ],
+   "text": "السر مو باللوغو لحاله…",
+   "chosen": "line-15-take-2.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-16-take-1.wav",
+     "pass": false,
+     "score": 0.833,
+     "heard": "السر إنه كل شي يشبه بعضه",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "السر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "إنو",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يشبه",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بعضه!",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:04:39.505Z"
+    },
+    {
+     "file": "line-16-take-2.wav",
+     "pass": false,
+     "score": 0.833,
+     "heard": "السر إنه كل شي يشبه بعضه",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "السر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "إنو",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يشبه",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بعضه!",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:04:46.959Z"
+    },
+    {
+     "file": "line-16-take-3.wav",
+     "pass": false,
+     "score": 0.833,
+     "heard": "السر إنه كل شي يشبه بعضه",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "السر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "إنو",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يشبه",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بعضه!",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:04:55.259Z"
+    },
+    {
+     "file": "line-16-take-4.wav",
+     "pass": false,
+     "score": 0.833,
+     "heard": "السر إنه كل شي يشبه بعضه",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "السر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "إنو",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يشبه",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بعضه!",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:05:03.167Z"
+    }
+   ],
+   "text": "السر إنو كل شي يشبه بعضه!",
+   "chosen": "line-16-take-4.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-17-take-1.wav",
+     "pass": false,
+     "score": 0.917,
+     "heard": "طيب إنت شو وضع مشروعك؟ عندك هوية واضحة ولا كل يوم بشكل؟",
+     "reason": "في كلمة مو واضحة، لفظها أوضح",
+     "words": [
+      {
+       "text": "طيب،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "إنت",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وضع",
+       "ok": false,
+       "state": "unclear",
+       "heard": "وضع"
+      },
+      {
+       "text": "مشروعك؟",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عندك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هوية",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "واضحة،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ولا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يوم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بشكل؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:05:17.527Z"
+    },
+    {
+     "file": "line-17-take-2.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "طيب أنت شو وضع مشروعك؟ عندك هوية واضحة ولا كل يوم بشكل...",
+     "reason": "",
+     "words": [
+      {
+       "text": "طيب،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "إنت",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وضع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشروعك؟",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عندك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هوية",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "واضحة،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ولا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يوم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بشكل؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:05:27.912Z"
+    }
+   ],
+   "text": "طيب، إنت شو وضع مشروعك؟ عندك هوية واضحة، ولا كل يوم بشكل؟",
+   "chosen": "line-17-take-2.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-18-take-1.wav",
+     "pass": false,
+     "score": 0.9,
+     "heard": "لا تصرف ألف دولار إعلانات إذا حسابك لسه مو جاهز",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "لا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تصرف",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ألف",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "دولار",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "إعلانات،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "إذا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "حسابك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "لسا",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "مو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "جاهز.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:05:37.265Z"
+    },
+    {
+     "file": "line-18-take-2.wav",
+     "pass": false,
+     "score": 0.9,
+     "heard": "لا تصرف ألف دولار إعلانات إذا حسابك مو جاهز",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "لا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تصرف",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ألف",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "دولار",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "إعلانات،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "إذا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "حسابك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "لسا",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "مو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "جاهز.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:05:46.205Z"
+    },
+    {
+     "file": "line-18-take-3.wav",
+     "pass": false,
+     "score": 0.9,
+     "heard": "لا تصرف ألف دولار إعلانات إذا حسابك لسه مو جاهز",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "لا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تصرف",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ألف",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "دولار",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "إعلانات،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "إذا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "حسابك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "لسا",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "مو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "جاهز.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:05:56.191Z"
+    },
+    {
+     "file": "line-18-take-4.wav",
+     "pass": false,
+     "score": 0.9,
+     "heard": "لا تصرف ألف دولار إعلانات إذا حسابك لسه مو جاهز",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "لا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تصرف",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ألف",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "دولار",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "إعلانات،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "إذا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "حسابك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "لسا",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "مو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "جاهز.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:06:05.589Z"
+    }
+   ],
+   "text": "لا تصرف ألف دولار إعلانات، إذا حسابك لسا مو جاهز.",
+   "chosen": "line-18-take-4.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-19-take-1.wav",
+     "pass": false,
+     "score": 0.9,
+     "heard": "لأن الإعلان بيجيب ناس بس الهوية هي اللي بتخليهم يشتروا",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "لأن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الإعلان",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيجيب",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الناس،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الهوية",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يلي",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بتخليهن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يشتروا.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:06:24.739Z"
+    },
+    {
+     "file": "line-19-take-2.wav",
+     "pass": false,
+     "score": 0.9,
+     "heard": "لأن الإعلان بيجيب ناس بس الهوية هي اللي بتخليهم يشتروا",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "لأن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الإعلان",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيجيب",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الناس،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الهوية",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يلي",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بتخليهن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يشتروا.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:06:35.751Z"
+    },
+    {
+     "file": "line-19-take-3.wav",
+     "pass": false,
+     "score": 0.9,
+     "heard": "لأن الإعلان بيجيب ناس، بس الهوية هي اللي بتخليهم يشتروا",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "لأن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الإعلان",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيجيب",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الناس،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الهوية",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يلي",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بتخليهن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يشتروا.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:06:46.571Z"
+    },
+    {
+     "file": "line-19-take-4.wav",
+     "pass": false,
+     "score": 0.8,
+     "heard": "لأن الإعلام بيجيب ناس بس الهوية هي اللي بتخليهم يشتروا",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "لأن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الإعلان",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بيجيب",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الناس،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الهوية",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يلي",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بتخليهن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يشتروا.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:06:55.982Z"
+    },
+    {
+     "file": "line-19-take-5.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "لأن الإعلان بجيب ناس بس الهوية هي يلي بتخليهم يشتروا",
+     "reason": "",
+     "words": [
+      {
+       "text": "لأن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الإعلان",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيجيب",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الناس،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الهوية",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يلي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتخليهن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يشتروا.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:07:07.831Z"
+    }
+   ],
+   "text": "لأن الإعلان بيجيب الناس، بس الهوية هي يلي بتخليهن يشتروا.",
+   "chosen": "line-19-take-5.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-20-take-1.wav",
+     "pass": false,
+     "score": 0.727,
+     "heard": "شو 50% من الناس تطلع من الصفحة بأقل من ثلاث ثواني؟",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "شو؟!",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "خمسين",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بالمية",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "من",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الناس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتطلع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "من",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الصفحة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بأول",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "تلات",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ثواني؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:07:19.697Z"
+    },
+    {
+     "file": "line-20-take-2.wav",
+     "pass": false,
+     "score": 0.818,
+     "heard": "شو؟ 50% من الناس بتطلع من الصفحة بأول ثلاث ثواني؟",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "شو؟!",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "خمسين",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بالمية",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "من",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الناس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتطلع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "من",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الصفحة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بأول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تلات",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ثواني؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:07:29.907Z"
+    },
+    {
+     "file": "line-20-take-3.wav",
+     "pass": false,
+     "score": 0.818,
+     "heard": "شو 50% من الناس بتطلع من الصفحة بأول تلات ثواني؟",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "شو؟!",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "خمسين",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بالمية",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "من",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الناس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتطلع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "من",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الصفحة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بأول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تلات",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ثواني؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:07:40.555Z"
+    }
+   ],
+   "text": "شو؟! خمسين بالمية من الناس بتطلع من الصفحة بأول تلات ثواني؟",
+   "chosen": "line-20-take-3.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-21-take-1.wav",
+     "pass": false,
+     "score": 0.875,
+     "heard": "إي والله، يعني عندك ثلاث ثواني بس لتقتنعها",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "إي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "والله.",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يعني",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عندك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تلات",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ثواني",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "لتقنعه.",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:08:11.140Z"
+    },
+    {
+     "file": "line-21-take-2.wav",
+     "pass": false,
+     "score": 0.875,
+     "heard": "إي والله، يعني عندك ثلاث ثواني بس لتقنع الزبون",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "إي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "والله.",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يعني",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عندك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تلات",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ثواني",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "لتقنعه.",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:08:20.174Z"
+    },
+    {
+     "file": "line-21-take-3.wav",
+     "pass": false,
+     "score": 0.875,
+     "heard": "إي والله، يعني عندك ثلاث ثواني بس لتقنعها",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "إي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "والله.",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يعني",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عندك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تلات",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ثواني",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "لتقنعه.",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:08:29.211Z"
+    },
+    {
+     "file": "line-21-take-4.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "إي والله، يعني عندك ثلاث ثواني بس لتقنعه",
+     "reason": "",
+     "words": [
+      {
+       "text": "إي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "والله.",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يعني",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "عندك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تلات",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ثواني",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "لتقنعه.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:08:38.467Z"
+    }
+   ],
+   "text": "إي والله. يعني عندك تلات ثواني بس لتقنعه.",
+   "chosen": "line-21-take-4.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-22-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "مشان هيك بنشتغل على كل تفصيل: الاسم، الخط، اللون والتصوير.",
+     "reason": "",
+     "words": [
+      {
+       "text": "مشان",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هيك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منشتغل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "على",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تفصيل:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الاسم،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الخط،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "اللون،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "والتصوير.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:08:49.515Z"
+    }
+   ],
+   "text": "مشان هيك منشتغل على كل تفصيل: الاسم، الخط، اللون، والتصوير.",
+   "chosen": "line-22-take-1.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-23-take-1.wav",
+     "pass": false,
+     "score": 0.6,
+     "heard": "عطر ب 150 دولار وعطر ب 25 نفس الريحة تقريبًا",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "عطر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بمية",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وخمسين",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "دولار،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وعطر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بخمسة",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وعشرين،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "نفس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الريحة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تقريباً.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:09:00.052Z"
+    },
+    {
+     "file": "line-23-take-2.wav",
+     "pass": false,
+     "score": 0.6,
+     "heard": "عطر بـ 150 دولار وعطر بـ 25 نفس الريحة تقريبًا.",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "عطر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بمية",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وخمسين",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "دولار،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وعطر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بخمسة",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وعشرين،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "نفس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الريحة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تقريباً.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:09:11.790Z"
+    },
+    {
+     "file": "line-23-take-3.wav",
+     "pass": false,
+     "score": 0.6,
+     "heard": "عطر ب 150 دولار وعطر ب 25 نفس الريحة تقريبًا",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "عطر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بمية",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وخمسين",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "دولار،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وعطر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بخمسة",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وعشرين،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "نفس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الريحة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تقريباً.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:09:23.606Z"
+    },
+    {
+     "file": "line-23-take-4.wav",
+     "pass": false,
+     "score": 0.6,
+     "heard": "عطر ب 150 دولار وعطر ب 25 دولار نفس الريحة تقريبًا؟",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "عطر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بمية",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وخمسين",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "دولار،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وعطر",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بخمسة",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وعشرين،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "نفس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الريحة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تقريباً.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:09:33.546Z"
+    }
+   ],
+   "text": "عطر بمية وخمسين دولار، وعطر بخمسة وعشرين، نفس الريحة تقريباً.",
+   "chosen": "line-23-take-4.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-24-take-1.wav",
+     "pass": false,
+     "score": 0.8,
+     "heard": "طب الناس ليش بتدفع أكتر؟",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "طب",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ليش",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الناس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتدفع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أكتر؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:10:52.349Z"
+    },
+    {
+     "file": "line-24-take-2.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "[حديث متقاطع]",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "طب",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ليش",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الناس",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بتدفع",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "أكتر؟",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:10:59.146Z"
+    },
+    {
+     "file": "line-24-take-3.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "[background noise]",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "طب",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ليش",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الناس",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بتدفع",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "أكتر؟",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:11:09.580Z"
+    },
+    {
+     "file": "line-24-take-4.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "أسأ خدي أنا البس من هنا يا سارة",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "طب",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ليش",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الناس",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بتدفع",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "أكتر؟",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:11:25.238Z"
+    },
+    {
+     "file": "line-24-take-5.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "أما الـ 230 قوميين متى؟",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "طب",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ليش",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الناس",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بتدفع",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "أكتر؟",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:11:43.179Z"
+    },
+    {
+     "file": "line-24-take-6.wav",
+     "pass": false,
+     "score": 0.2,
+     "heard": "طب ما تعالي إنت",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "طب",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ليش",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الناس",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بتدفع",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "أكتر؟",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:11:53.009Z"
+    },
+    {
+     "file": "line-24-take-7.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "ما شاء الله عليك",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "طب",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ليش",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الناس",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بتدفع",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "أكتر؟",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:12:01.620Z"
+    },
+    {
+     "file": "line-24-take-8.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "ما بقت لحالها إيه؟ لو الله عشق على الجوع",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "طب",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ليش",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الناس",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بتدفع",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "أكتر؟",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:12:13.487Z"
+    },
+    {
+     "file": "line-24-take-9.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "ده شكيت ايه؟ اه",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "طب",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ليش",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الناس",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بتدفع",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "أكتر؟",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:12:27.893Z"
+    },
+    {
+     "file": "line-24-take-10.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "تشفيها على بيكسل",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "طب",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ليش",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الناس",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بتدفع",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "أكتر؟",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:12:42.099Z"
+    },
+    {
+     "file": "line-24-take-11.wav",
+     "pass": false,
+     "score": 0.4,
+     "heard": "طب الناس؟",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "طب",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ليش",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الناس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتدفع",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "أكتر؟",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:12:54.337Z"
+    },
+    {
+     "file": "line-24-take-12.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "طب ليش الناس بتدفع أكتر؟",
+     "reason": "",
+     "words": [
+      {
+       "text": "طب",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ليش",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الناس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتدفع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أكتر؟",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:13:01.527Z"
+    }
+   ],
+   "text": "طب ليش الناس بتدفع أكتر؟",
+   "chosen": "line-24-take-12.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-25-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "لأنك ما بتشتري منتج بتشتري شعور",
+     "reason": "",
+     "words": [
+      {
+       "text": "لأنك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ما",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتشتري",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منتج…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتشتري",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شعور.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:13:08.767Z"
+    }
+   ],
+   "text": "لأنك ما بتشتري منتج… بتشتري شعور.",
+   "chosen": "line-25-take-1.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-26-take-1.wav",
+     "pass": false,
+     "score": 0.4,
+     "heard": "هاد بالظبط شغلنا بـ Nova Labs",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "وهاد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بالزبط",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "شغلنا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بنوفا",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "لابز!",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:13:15.898Z"
+    },
+    {
+     "file": "line-26-take-2.wav",
+     "pass": false,
+     "score": 0.4,
+     "heard": "وهذا بالضبط شغلنا بـ Nova Labs",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "وهاد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بالزبط",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "شغلنا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بنوفا",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "لابز!",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:13:23.570Z"
+    },
+    {
+     "file": "line-26-take-3.wav",
+     "pass": false,
+     "score": 0.2,
+     "heard": "وهذا بالضبط شغل Labnova Labs",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "وهاد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بالزبط",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "شغلنا",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بنوفا",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "لابز!",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:13:31.983Z"
+    },
+    {
+     "file": "line-26-take-4.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "[صوت غلق الباب].",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "وهاد",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بالزبط",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "شغلنا",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بنوفا",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "لابز!",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:13:38.974Z"
+    }
+   ],
+   "text": "وهاد بالزبط شغلنا بنوفا لابز!",
+   "chosen": "line-26-take-3.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-27-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "منصمم مواقع ومنعمل تصوير ومندير إعلانات ومنبني الهوية من الصفر",
+     "reason": "",
+     "words": [
+      {
+       "text": "منصمم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مواقع،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ومنعمل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تصوير،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ومندير",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الإعلانات،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ومنبني",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الهوية",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "من",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الصفر.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:13:59.472Z"
+    }
+   ],
+   "text": "منصمم مواقع، ومنعمل تصوير، ومندير الإعلانات، ومنبني الهوية من الصفر.",
+   "chosen": "line-27-take-1.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-28-take-1.wav",
+     "pass": false,
+     "score": 0.9,
+     "heard": "كل أسبوع بنختار مشروع من التعليقات وبنعمل له هوية كاملة ببلاش",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "وكل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسبوع،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "منختار",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشروع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "من",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "التعليقات،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ومنعمله",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "هوية",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كاملة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ببلاش.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:14:09.595Z"
+    }
+   ],
+   "text": "وكل أسبوع، منختار مشروع من التعليقات، ومنعمله هوية كاملة ببلاش.",
+   "chosen": "line-28-take-1.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-29-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "يمكن تكون إنت الحلقة الجاية",
+     "reason": "",
+     "words": [
+      {
+       "text": "يمكن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تكون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "إنت",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الحلقة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الجاية!",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:14:31.479Z"
+    }
+   ],
+   "text": "يمكن تكون إنت الحلقة الجاية!",
+   "chosen": "line-29-take-1.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-30-take-1.wav",
+     "pass": false,
+     "score": 0.75,
+     "heard": "بس الشرط بسيط. مشروع حقيقي وتكون متابع الحساب",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الشرط",
+       "ok": false,
+       "state": "unclear",
+       "heard": "الشرط"
+      },
+      {
+       "text": "بسيط:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشروع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "حقيقي،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وتكون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "متابع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "للحساب.",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:14:41.439Z"
+    },
+    {
+     "file": "line-30-take-2.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "[يتنحنح]",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "بس",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الشرط",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بسيط:",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "مشروع",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "حقيقي،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وتكون",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "متابع",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "للحساب.",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:14:47.741Z"
+    },
+    {
+     "file": "line-30-take-3.wav",
+     "pass": false,
+     "score": 0.25,
+     "heard": "بس الشرط هايه ايه؟",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الشرط",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بسيط:",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "مشروع",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "حقيقي،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وتكون",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "متابع",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "للحساب.",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:14:55.145Z"
+    },
+    {
+     "file": "line-30-take-4.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "بس الشرط بسيط مشروع حقيقي وتكون تابع لحساب",
+     "reason": "",
+     "words": [
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الشرط",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بسيط:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشروع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "حقيقي،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وتكون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "متابع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "للحساب.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:15:05.105Z"
+    }
+   ],
+   "text": "بس الشرط بسيط: مشروع حقيقي، وتكون متابع للحساب.",
+   "chosen": "line-30-take-4.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-31-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "شو بتستنى؟ اكتب اسم مشروعك ونوعه بالتعليقات.",
+     "reason": "",
+     "words": [
+      {
+       "text": "شو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بتستنى؟",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "اكتب",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "اسم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشروعك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ونوعه",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بالتعليقات.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:15:14.080Z"
+    }
+   ],
+   "text": "شو بتستنى؟ اكتب اسم مشروعك ونوعه بالتعليقات.",
+   "chosen": "line-31-take-1.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-32-take-1.wav",
+     "pass": false,
+     "score": 0.857,
+     "heard": "وإذا بدك تحكي معي مباشر، ابعت لي رسالة",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "وإذا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بدك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تحكي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "معي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مباشرة،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ابعتلي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "رسالة.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:15:22.694Z"
+    },
+    {
+     "file": "line-32-take-2.wav",
+     "pass": false,
+     "score": 0.857,
+     "heard": "وإذا بدك تحكي معي مباشر ابعت لي رسالة",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "وإذا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بدك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تحكي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "معي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مباشرة،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ابعتلي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "رسالة.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:15:32.631Z"
+    }
+   ],
+   "text": "وإذا بدك تحكي معي مباشرة، ابعتلي رسالة.",
+   "chosen": "line-32-take-2.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-33-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "أنا بقرأ كل الرسائل بنفسي، وبرد على الكل",
+     "reason": "",
+     "words": [
+      {
+       "text": "أنا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بقرا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الرسايل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بنفسي،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وبرد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "على",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "الكل.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:15:52.737Z"
+    }
+   ],
+   "text": "أنا بقرا كل الرسايل بنفسي، وبرد على الكل.",
+   "chosen": "line-33-take-1.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-34-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "حتى لو طولت شوي بالرد بس برد",
+     "reason": "",
+     "words": [
+      {
+       "text": "حتى",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "لو",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "طوّلت",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شوي",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بالرد…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "برد.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:16:01.597Z"
+    }
+   ],
+   "text": "حتى لو طوّلت شوي بالرد… بس برد.",
+   "chosen": "line-34-take-1.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-35-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "وتذكر مشروعك بيستاهل يبين بأحسن شكل.",
+     "reason": "",
+     "words": [
+      {
+       "text": "وتذكر:",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشروعك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بيستاهل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "يبين",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بأحسن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شكل.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:16:10.816Z"
+    }
+   ],
+   "text": "وتذكر: مشروعك بيستاهل يبين بأحسن شكل.",
+   "chosen": "line-35-take-1.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-36-take-1.wav",
+     "pass": false,
+     "score": 0.75,
+     "heard": "يلا شوفك ريل جاي",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "يلا،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شوفك",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بالريل",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الجاي!",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:16:19.978Z"
+    },
+    {
+     "file": "line-36-take-2.wav",
+     "pass": false,
+     "score": 0.5,
+     "heard": "يلا شوف الكرير الجاي",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "يلا،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شوفك",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بالريل",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الجاي!",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:16:29.380Z"
+    },
+    {
+     "file": "line-36-take-3.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "مرحبًا، أنا صلاح. اليوم بدي أحكي لك قصة صغيرة عن الشغل. من فترة أجاني صاحب مطعم وقال لي: \"يا صلاح، أكلي طيب كتير، بس ما حدا عم يجي\". سألته سؤال بسيط: شو أول شي بيشوفه الزبون لما يفتح حسابك؟ سكت شوي وبعدين قال لي: \"صراحة؟ ولا شي مرتب\". فتحنا الحساب سوا، لقينا تلات أسامي مختلفة ورقم تليفون وشوف اللوجو.",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "يلا،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "شوفك",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بالريل",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الجاي!",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:17:09.187Z"
+    },
+    {
+     "file": "line-36-take-4.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "هون المشكلة الأكل منيح بس الصورة مشتتة. فقلت لها خلينا نبلش من الأساس نفهم مشروعك ونشوف مين زباينك، بعدين بنختار خطوط وألوان بتحكي عنك، مو بس حلوة. وبنرسم أكتر من فكرة وبنجربها على كل شي، الكرت، الكاسة، الكيس، البور والواجهة. وبعد شهر الناس صارت تعرفه من بعيد",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "يلا،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "شوفك",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بالريل",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الجاي!",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:17:38.903Z"
+    },
+    {
+     "file": "line-36-take-5.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "من الأعلى نجيب ناس",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "يلا،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "شوفك",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بالريل",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الجاي!",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:17:58.796Z"
+    },
+    {
+     "file": "line-36-take-6.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "صح، أول ثلاث ثواني",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "يلا،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "شوفك",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بالريل",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الجاي!",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:18:07.753Z"
+    },
+    {
+     "file": "line-36-take-7.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "يعني هيك بنشتغل على كل تفصيل. الاسم، الخط، اللون، والتصوير. اعطله ب150 دولار واعطله ب25 دولار نفس الريحة تقريبًا. طب ليش الناس بتدفع أكتر؟ لأنك ما بتشتري منتج، بتشتري شعور. وهاد بالظبط شغلنا بNova Labs. بنصمم مواقع، وبنعمل تصوير، وبندير إعلانات، وبنبني هوية من الصفر. كل أسبوع بنختار مشروع وبنتعلمه",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "يلا،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "شوفك",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بالريل",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الجاي!",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:18:37.994Z"
+    },
+    {
+     "file": "line-36-take-8.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "الشرط بسيط: مشروع حقيقي وتكون تابع للحساب. شو بتستنى؟ اكتب اسم مشروعك ونوعه بالتعليقات. وإذا بدك تحكي معي مباشرة، ابعت لي رسالة. أنا بقرأ كل الرسائل بنفسي، وبرد على الكل حتى لو طولت شوي بالرد، بس برد. وتذكر مشروعك يستاهل يبين بأحسن شكل",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "يلا،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "شوفك",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بالريل",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الجاي!",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:19:07.661Z"
+    },
+    {
+     "file": "line-36-take-9.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "[صوت]",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "يلا،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "شوفك",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بالريل",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الجاي!",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:19:33.194Z"
+    },
+    {
+     "file": "line-36-take-10.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "وعدا. بيلي كولا شرب. بيلي شرب.",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "يلا،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "شوفك",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بالريل",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الجاي!",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:19:50.941Z"
+    },
+    {
+     "file": "line-36-take-11.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "[صوت طقطقة].",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "يلا،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "شوفك",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بالريل",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الجاي!",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:20:18.944Z"
+    },
+    {
+     "file": "line-36-take-12.wav",
+     "pass": false,
+     "score": 0,
+     "heard": "[موسيقى].",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "يلا،",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "شوفك",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "بالريل",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "الجاي!",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:20:24.805Z"
+    }
+   ],
+   "text": "يلا، شوفك بالريل الجاي!",
+   "chosen": "line-36-take-2.wav"
+  }
+ ]
+}

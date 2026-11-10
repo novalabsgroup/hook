@@ -94,6 +94,13 @@ def cmd_my_voices(_):
               f"| voice_id={v.get('voice_id')}")
 
 
+def cmd_delete(a):
+    """Remove voices from the account (frees custom-voice slots). Library voices can be re-added with `add`."""
+    for vid in a.voice_ids:
+        request("DELETE", f"/v1/voices/{vid}")
+        print(f"deleted voice_id={vid}")
+
+
 def cmd_add(a):
     res = request("POST", f"/v1/voices/add/{a.owner}/{a.voice_id}", body={"new_name": a.name})
     print(f"added: {a.name} -> voice_id={res.get('voice_id')}")
@@ -195,7 +202,12 @@ def cmd_isolate(a):
         sys.exit(f"HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:500]}")
     out = Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_bytes(data)
+    if a.format.startswith("pcm_"):  # raw 16-bit mono -> WAV
+        import wave
+        with wave.open(str(out), "wb") as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(int(a.format.split("_")[1])); w.writeframes(data)
+    else:
+        out.write_bytes(data)
     print(f"saved {out} ({len(data) // 1024} KB)")
 
 
@@ -215,7 +227,7 @@ def cmd_sts(a):
         f"Content-Type: application/octet-stream\r\n\r\n"
     ).encode("utf-8") + Path(a.audio).read_bytes() + f"\r\n--{boundary}--\r\n".encode("utf-8")
     req = urllib.request.Request(
-        API + f"/v1/speech-to-speech/{a.voice_id}?output_format=mp3_44100_128", data=body, method="POST")
+        API + f"/v1/speech-to-speech/{a.voice_id}?output_format={a.format}", data=body, method="POST")
     req.add_header("xi-api-key", load_key())
     req.add_header("Content-Type", f"multipart/form-data; boundary={boundary}")
     try:
@@ -225,7 +237,12 @@ def cmd_sts(a):
         sys.exit(f"HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:500]}")
     out = Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_bytes(data)
+    if a.format.startswith("pcm_"):  # raw 16-bit mono -> WAV
+        import wave
+        with wave.open(str(out), "wb") as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(int(a.format.split("_")[1])); w.writeframes(data)
+    else:
+        out.write_bytes(data)
     print(f"saved {out} ({len(data) // 1024} KB)")
 
 
@@ -288,6 +305,10 @@ def main():
     add.add_argument("name")
     add.set_defaults(fn=cmd_add)
 
+    dl = sp.add_parser("delete")
+    dl.add_argument("voice_ids", nargs="+")
+    dl.set_defaults(fn=cmd_delete)
+
     tts = sp.add_parser("tts")
     tts.add_argument("voice_id")
     src = tts.add_mutually_exclusive_group(required=True)
@@ -327,6 +348,7 @@ def main():
     sts.add_argument("--model", default="eleven_multilingual_sts_v2")
     sts.add_argument("--stability", type=float, default=0.5)
     sts.add_argument("--similarity", type=float, default=0.8)
+    sts.add_argument("--format", default="pcm_48000", help="pcm_48000 = lossless WAV (Creator); mp3_44100_128 = old")
     sts.set_defaults(fn=cmd_sts)
 
     cl = sp.add_parser("clone")

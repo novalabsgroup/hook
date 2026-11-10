@@ -1,0 +1,23 @@
+[
+ {
+  "line": 1,
+  "src": "line-01-take-3.wav",
+  "pick": "line-01-st0.8-si0.75-r2.wav",
+  "pass": true,
+  "heard": "وعدتكم كل أسبوع هوية كاملة ببلاش. وهذا أول مشروع"
+ },
+ {
+  "line": 2,
+  "src": "line-02-take-1.wav",
+  "pick": "line-02-st0.8-si0.75-r1.wav",
+  "pass": false,
+  "heard": "بشرى خبيرة تجميل ببورصة. شغلها حلو بس حسابها مشدد"
+ },
+ {
+  "line": 3,
+  "src": "line-03-take-1.wav",
+  "pick": "line-03-st0.8-si0.75-r1.wav",
+  "pass": true,
+  "heard": "ثلاث أسامي ورقم تليفون جوة الـ logo."
+ }
+]

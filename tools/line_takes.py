@@ -88,11 +88,16 @@ def tts(voice, text, prev, nxt, a, out):
     if nxt and not a.model.startswith("eleven_v3"):
         body["next_text"] = nxt
     audio = eleven.request("POST", f"/v1/text-to-speech/{voice}",
-                           {"output_format": "mp3_44100_128"}, body, raw=True)
-    out.write_bytes(audio)
+                           {"output_format": a.format}, body, raw=True)
+    if a.format.startswith("pcm_"):  # raw 16-bit LE mono -> WAV (lossless, no mp3 smear)
+        import wave
+        with wave.open(str(out), "wb") as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(int(a.format.split("_")[1])); w.writeframes(audio)
+    else:
+        out.write_bytes(audio)
 
 
-def stitch(files, gap, dst, gaps=None):
+def stitch(files, gap, dst, gaps=None, loudnorm=True):
     # trim each take to WAV first (mp3 -> filter graph -> mp3 in one pass breaks timestamps)
     trim = "silenceremove=start_periods=1:start_threshold=-45dB"
     wavs = []
@@ -101,7 +106,7 @@ def stitch(files, gap, dst, gaps=None):
         w = Path(f).with_suffix(".trim.wav")
         subprocess.run([FFMPEG, "-y", "-loglevel", "error", "-i", str(f), "-af",
                         f"{trim},areverse,{trim},areverse,apad=pad_dur={g}",
-                        "-ar", "44100", "-ac", "1", str(w)], check=True)
+                        "-ar", "48000", "-ac", "1", "-c:a", "pcm_f32le", str(w)], check=True)
         wavs.append(w)
     lst = Path(dst).with_suffix(".list.txt")
     lst.write_text("".join(f"file '{w.resolve().as_posix()}'\n" for w in wavs), encoding="utf-8")
@@ -109,7 +114,7 @@ def stitch(files, gap, dst, gaps=None):
     subprocess.run([FFMPEG, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
                     "-c", "copy", str(joined)], check=True)
     subprocess.run([FFMPEG, "-y", "-loglevel", "error", "-i", str(joined), "-af",
-                    "loudnorm=I=-14:TP=-1:LRA=11,aresample=48000",
+                    "loudnorm=I=-14:TP=-1:LRA=11,aresample=48000" if loudnorm else "aresample=48000",
                     *(["-c:a", "pcm_s24le"] if Path(dst).suffix == ".wav" else ["-b:a", "192k"]), str(dst)], check=True)
     for p in [*wavs, lst, joined]:
         p.unlink()
@@ -130,6 +135,10 @@ def main():
     p.add_argument("--tight", type=float, help="cut pauses inside each line to this many seconds (e.g. 0.22)")
     p.add_argument("--moods", action="store_true", help="per-line stability + pause from the [tag] (MOODS)")
     p.add_argument("--lang", default="ar", help="ar | de | … (TTS language + Scribe language)")
+    p.add_argument("--format", default="pcm_48000",
+                   help="ElevenLabs output_format: pcm_48000 = lossless (works on Creator, 10/11); mp3_44100_128 = old")
+    p.add_argument("--no-loudnorm", action="store_true",
+                   help="join without loudnorm (its dynamic mode lifts the haze between words); clone_polish.py sets -14 LUFS after")
     a = p.parse_args()
 
     lines = [l.strip() for l in Path(a.script).read_text(encoding="utf-8").splitlines() if l.strip()]
@@ -148,7 +157,7 @@ def main():
         for v, text in enumerate(variants, 1):
             for k in range(1, a.takes + 1):
                 tag = f"_{Path(a.name).stem}_v{v}" if fixes else ""  # unique per fix run
-                f = out / "_raw" / f"line{i + 1:02d}{tag}_t{k}.mp3"
+                f = out / "_raw" / (f"line{i + 1:02d}{tag}_t{k}" + (".wav" if a.format.startswith("pcm_") else ".mp3"))
                 tts(a.voice_id, text, prev, nxt, a, f)
                 stt_lang = {"ar": "ara", "de": "deu", "en": "eng"}.get(a.lang, a.lang)
                 s, m, c, heard = score(plain(text), eleven.transcribe(f, language=stt_lang), a.lang)
@@ -170,7 +179,7 @@ def main():
     gaps = None
     if a.moods:  # pause after line n = the pause the NEXT line's mood asks for
         gaps = [(mood(lines[n + 1]) or (0, a.gap))[1] if n + 1 < len(lines) else a.gap for n in range(len(lines))]
-    stitch(picks, a.gap, out / a.name, gaps)
+    stitch(picks, a.gap, out / a.name, gaps, loudnorm=not a.no_loudnorm)
     (out / "takes.json").write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"\nsaved {out / a.name}  picks: {[p.name for p in picks]}")
 

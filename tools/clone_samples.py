@@ -61,13 +61,26 @@ def main():
     p.add_argument("--extra", type=int, default=1)
     p.add_argument("--chunk", type=float, default=60)
     p.add_argument("--out", default="audio/voice-clone/samples")
+    p.add_argument("--session", default="*", help="recordings/takes/<NAME> folder(s), glob (default: all)")
+    p.add_argument("--any-chosen", action="store_true",
+                   help="also use the chosen take of lines that failed the word check (STT spelling misses "
+                        "like «style», «50%%», «لسه» — the voice is fine for training)")
+    p.add_argument("--skip", default="", help="line numbers to leave out, e.g. 26,36")
+    p.add_argument("--keep-dynamics", action="store_true",
+                   help="one gain for everything instead of levelling each take: keeps whisper quiet and "
+                        "excitement loud, so the clone learns the emotional range")
     a = p.parse_args()
+    skip = {int(n) for n in a.skip.split(",") if n.strip()}
 
     picks = []
-    for s in sorted((ROOT / "recordings/takes").glob("*/session.json")):
+    for s in sorted((ROOT / "recordings/takes").glob(f"{a.session}/session.json")):
         j = json.loads(s.read_text(encoding="utf-8"))
-        for line in j["lines"]:
+        for li, line in enumerate(j["lines"], 1):
+            if li in skip:
+                continue
             ok = [t["file"] for t in line["takes"] if t.get("pass") and (s.parent / t["file"]).exists()]
+            if not ok and a.any_chosen and line.get("chosen") and (s.parent / line["chosen"]).exists():
+                ok = [line["chosen"]]
             if not ok:
                 continue
             ch = line.get("chosen") if line.get("chosen") in ok else ok[-1]
@@ -89,9 +102,10 @@ def main():
         old.unlink()
     gap = np.zeros((1, int(0.5 * SR)), np.float32)
     target = -20.0
+    mean_lvl = float(np.mean([c[2] for c in clips]))
     chunks, cur, dur = [], [], 0.0
     for f, y, lvl, _ in clips:
-        cur += [y * 10 ** ((target - lvl) / 20), gap]
+        cur += [y * 10 ** ((target - (mean_lvl if a.keep_dynamics else lvl)) / 20), gap]
         dur += y.shape[1] / SR + 0.5
         if dur >= a.chunk:
             chunks.append(cur)

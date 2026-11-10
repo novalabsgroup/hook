@@ -1,6 +1,7 @@
 # «مشروعك هو الجاي» — الحلقة 1 · Bushra Bakir (الأربعاء 11/11، 10:00 Asia/Riyadh)
 
-**الحالة:** ✅ **مجدول الأربعاء 11/11 10:00** — Metricool post id **422208387** (كان 420155957، استبدلنا الفيديو 9/11؛ AI label on، cover 1.6 ث).
+**الحالة:** ✅ **مجدول الأربعاء 11/11 10:00** — Metricool post id **423683209** (uuid 2808983943981058123؛ AI label on، cover 1.8 ث). استبدلنا الفيديو 11/11 00:01 بـ **`reel-ep01-v4.mp4`** (26.5 ث، −14.3 LUFS): صوت صلاح المستنسخ الجديد من المايك (أول 3 جمل = تسجيلاته محوّلة STS، الباقي TTS بجودة كاملة، «ناعم قريب» لجملة المراية). Public mp4: https://d2ol7oe51mr4n9.cloudfront.net/user_3IrjQ3TsDTffAOdsGtB9khmQYMQ/02f9d680-d011-4be2-8384-e095d5f428b4.mp4
+**قبلها:** id 422208387 / 420155957.
 **النسخة المجدولة (9/11):** `reel-ep01-pro.mp4` = `src/ReelEp01Pro.tsx` (طبقة Nova Pro Motion: انتقالات، ضربات نصوص، اهتزاز، XStamp/CheckBadge، هوك صوتي riser → bass-hit على «ببلاش») + صوت صلاح بصوت بودكاست D (`public/reel-ep01/voice-salah-pod.wav`؛ `tools/podcast_real_voice.py IN OUT 0.4 -24 15`). 22.1 ث، −14.3 LUFS.
 Public mp4: https://d2ol7oe51mr4n9.cloudfront.net/user_3IrjQ3TsDTffAOdsGtB9khmQYMQ/c47684c9-f112-4604-b616-fbce65d2be19.mp4
 النسخة القديمة: `reel-ep01.mp4` (22.1 ث، -14.5 LUFS) — https://d2ol7oe51mr4n9.cloudfront.net/user_3IrjQ3TsDTffAOdsGtB9khmQYMQ/acaf84a0-563e-48da-aea7-a5be94a59507.mp4
@@ -9,7 +10,7 @@ Public mp4: https://d2ol7oe51mr4n9.cloudfront.net/user_3IrjQ3TsDTffAOdsGtB9khmQY
 - [x] بشرى علّقت على ريل 4 + متابعة (صلاح يتأكد)
 - [x] موافقتها برسالة على عرض حسابها القديم ولوغوها + المنشن
 - [x] صلاح سجّل الصوت بصوته (سكريبت `scripts/reel-ep01.txt` بالمسجّل على الموبايل) → الطريقة A → نبدّل `public/reel-ep01/voice.wav` + `src/reelep01-words.json` ونعيد الرندر
-- [ ] نسلّمها ملفات الهوية (`brand/clients/bushra-bakir/`)
+- [x] نسلّمها ملفات الهوية (`brand/clients/bushra-bakir/`) — صلاح بعتهن 11/11
 
 ## الكابشن
 ```

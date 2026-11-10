@@ -1,0 +1,563 @@
+{
+ "script": "reel-ep01-fix2",
+ "lines": [
+  {
+   "takes": [
+    {
+     "file": "line-01-take-1.wav",
+     "pass": false,
+     "score": 0.778,
+     "heard": "وعدتكم كل أسبوع حويكة جديدة ببلاش، وهذا أول مشروع [يسعل].",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "وعدتكن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسبوع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هويّة",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "كاملة",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ببلاش…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وهاد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشروع!",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:45:13.639Z"
+    },
+    {
+     "file": "line-01-take-2.wav",
+     "pass": false,
+     "score": 0.111,
+     "heard": "وعدتكم هـ...",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "وعدتكن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "أسبوع",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "هويّة",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "كاملة",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "ببلاش…",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "وهاد",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "أول",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "مشروع!",
+       "ok": false,
+       "state": "missing"
+      }
+     ],
+     "at": "2026-11-10T20:45:21.343Z"
+    },
+    {
+     "file": "line-01-take-3.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "وعدتكم كل أسبوع هوية كاملة ببلاش. وهاد أول مشروع.",
+     "reason": "",
+     "words": [
+      {
+       "text": "وعدتكن",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسبوع",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "هويّة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "كاملة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ببلاش…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "وهاد",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أول",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشروع!",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:45:35.608Z"
+    }
+   ],
+   "text": "وعدتكن كل أسبوع هويّة كاملة ببلاش… وهاد أول مشروع!",
+   "chosen": "line-01-take-3.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-02-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "بشرى خبيرة تجميل ببورصة شغلها حلو بس حسابها مشتت",
+     "reason": "",
+     "words": [
+      {
+       "text": "بشرى،",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "خبيرة",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تجميل",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ببورصة.",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "شغلها",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "حلو…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "بس",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "حسابها",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "مشتّت.",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:45:46.465Z"
+    }
+   ],
+   "text": "بشرى، خبيرة تجميل ببورصة. شغلها حلو…  بس حسابها مشتّت.",
+   "chosen": "line-02-take-1.wav"
+  },
+  {
+   "takes": [
+    {
+     "file": "line-03-take-1.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "تلات أسامي ورقم تليفون جوة الـ logo.",
+     "reason": "",
+     "words": [
+      {
+       "text": "تلات",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسامي…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ورقم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تلفون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "جوّا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "اللوغو!",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:45:54.579Z"
+    },
+    {
+     "file": "line-03-take-2.wav",
+     "pass": false,
+     "score": 0.667,
+     "heard": "ثلاثة أسامي ورقم تليفون داخل الـ logo",
+     "reason": "في كلمة ناقصة أو غلط",
+     "words": [
+      {
+       "text": "تلات",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "أسامي…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ورقم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تلفون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "جوّا",
+       "ok": false,
+       "state": "missing"
+      },
+      {
+       "text": "اللوغو!",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:47:01.962Z"
+    },
+    {
+     "file": "line-03-take-3.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "تلات أسامي ورقم تليفون جوا الـ logo",
+     "reason": "",
+     "words": [
+      {
+       "text": "تلات",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسامي…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ورقم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تلفون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "جوّا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "اللوغو!",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:47:10.967Z"
+    },
+    {
+     "file": "line-03-take-4.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "ثلاث أسامي ورقم تليفون جوا الـ logo",
+     "reason": "",
+     "words": [
+      {
+       "text": "تلات",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسامي…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ورقم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تلفون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "جوّا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "اللوغو!",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:48:24.292Z"
+    },
+    {
+     "file": "line-03-take-5.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "تلات أسامي ورقم تليفون جوا الـ logo",
+     "reason": "",
+     "words": [
+      {
+       "text": "تلات",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسامي…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ورقم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تلفون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "جوّا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "اللوغو!",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:49:04.569Z"
+    },
+    {
+     "file": "line-03-take-6.wav",
+     "pass": false,
+     "score": 1,
+     "heard": "طيب، ثلاث أسامي ورقم تليفون جوا الـ logo",
+     "reason": "قلت كلام زيادة: «طيب،»",
+     "words": [
+      {
+       "text": "تلات",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسامي…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ورقم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تلفون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "جوّا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "اللوغو!",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:49:31.539Z"
+    },
+    {
+     "file": "line-03-take-7.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "تلات أسامي ورقم تليفون جوا الـ logo",
+     "reason": "",
+     "words": [
+      {
+       "text": "تلات",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسامي…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ورقم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تلفون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "جوّا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "اللوغو!",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:49:44.314Z"
+    },
+    {
+     "file": "line-03-take-8.wav",
+     "pass": true,
+     "score": 1,
+     "heard": "تلات أسامي ورقم تليفون جوة الـ logo",
+     "reason": "",
+     "words": [
+      {
+       "text": "تلات",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "أسامي…",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "ورقم",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "تلفون",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "جوّا",
+       "ok": true,
+       "state": "ok"
+      },
+      {
+       "text": "اللوغو!",
+       "ok": true,
+       "state": "ok"
+      }
+     ],
+     "at": "2026-11-10T20:50:06.233Z"
+    }
+   ],
+   "text": "تلات أسامي…  ورقم تلفون جوّا اللوغو!",
+   "chosen": "line-03-take-8.wav"
+  }
+ ]
+}

@@ -3,10 +3,10 @@ downward expander so the parallel compression doesn't lift room tone in the paus
 import sys
 from pathlib import Path
 import numpy as np, soundfile as sf
-sys.path.insert(0, r"C:\Users\LAPTOP PC WORLD\Desktop\hook\tools")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from studio_voice import room_denoise  # noqa
 import importlib.util
-spec = importlib.util.spec_from_file_location("pv", r"C:\Users\LAPTOP PC WORLD\Desktop\hook\tools\podcast_voice.py")
+spec = importlib.util.spec_from_file_location("pv", str(Path(__file__).resolve().parent / "podcast_voice.py"))
 
 src, out = Path(sys.argv[1]), Path(sys.argv[2])
 denoise = float(sys.argv[3]) if len(sys.argv) > 3 else 60
