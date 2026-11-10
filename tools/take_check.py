@@ -28,7 +28,7 @@ FOLD = str.maketrans({"أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا", "ة": "ه"
 ALIASES = {"logo": "لوغو", "لوجو": "لوغو", "brand": "براند", "instagram": "انستغرام", "انستجرام": "انستغرام",
            "راح": "رح", "هدا": "هاد", "هادا": "هاد", "هيدا": "هاد", "هلق": "هلا",
            "بيللي": "باللي", "بللي": "باللي", "بالي": "باللي",
-           "جوه": "جوا", "اللوجو": "اللوغو", "باللوجو": "باللوغو", "b": "بي"}
+           "جوه": "جوا", "2": "تنين", "3": "تلاته", "4": "اربع", "5": "خمس", "6": "ست", "7": "سبع", "لان": "لانه", "لانو": "لانه", "اللوجو": "اللوغو", "باللوجو": "باللوغو", "b": "بي"}
 DIALECT_PREFIX = set("بماتين")
 MIN_CONFIDENCE = math.log(0.4)  # below 40 % → mumbled / unclear
 
@@ -51,7 +51,8 @@ def skel(w: str) -> str:
     """Spelling skeleton: doubled letters collapsed, long vowels inside the word dropped. First and last letters
     stay, so wrong endings still fail (اسمه≠اسم) while dialect spellings pass (بيكمل=بكمل, بتقول لك=بتقلك)."""
     w = re.sub(r"(.)\1+", r"\1", w)
-    return w if len(w) <= 2 else w[0] + re.sub("[اوي]", "", w[1:-1]) + w[-1]
+    # collapse again after the vowels go: «بيبلش» → «ببلش» must equal the STT's «ببلش» → «بلش»
+    return w if len(w) <= 2 else re.sub(r"(.)\1+", r"\1", w[0] + re.sub("[اوي]", "", w[1:-1]) + w[-1])
 
 
 def msa_pronoun(w: str) -> str:
@@ -145,12 +146,10 @@ def heard_tokens(res: dict, expected=frozenset()):
     return out
 
 
-def main():
-    take, expected_text = Path(sys.argv[1]), clean_line(sys.argv[2])
-    with tempfile.TemporaryDirectory() as tmp:
-        small = Path(tmp) / "take.mp3"  # 16 kHz mono mp3: fast upload, plenty for recognition
-        subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-v", "error", "-i", take, "-ac", "1", "-ar", "16000", "-b:a", "64k", small], check=True)
-        res = eleven.transcribe(small)
+def evaluate(expected_text: str, res: dict) -> dict:
+    """Strict dialect-aware check of one Scribe result against a script line (also used by line_takes.py
+    to pick the TTS take that stayed in Syrian dialect)."""
+    expected_text = clean_line(expected_text)
     exp_words = expected_text.split()
     e = [norm(w) for w in exp_words]
     heard = heard_tokens(res, frozenset(e))
@@ -178,7 +177,7 @@ def main():
     reason = ("" if passed else "في كلمة ناقصة أو غلط" if missing
               else "في كلمة مو واضحة، لفظها أوضح" if unclear
               else "في تكرار أو تلبّك" if repeats else f"قلت كلام زيادة: «{' '.join(extra_words)}»")
-    print(json.dumps({
+    return {
         "pass": passed,
         "score": round((len(e_idx) - missing - unclear) / max(1, len(e_idx)), 3),
         "missing": missing,
@@ -188,7 +187,17 @@ def main():
         "reason": reason,
         "heard": res.get("text", ""),
         "words": words,
-    }, ensure_ascii=False))
+        "extra_words": extra_words,
+    }
+
+
+def main():
+    take, expected_text = Path(sys.argv[1]), clean_line(sys.argv[2])
+    with tempfile.TemporaryDirectory() as tmp:
+        small = Path(tmp) / "take.mp3"  # 16 kHz mono mp3: fast upload, plenty for recognition
+        subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-v", "error", "-i", take, "-ac", "1", "-ar", "16000", "-b:a", "64k", small], check=True)
+        res = eleven.transcribe(small)
+    print(json.dumps(evaluate(expected_text, res), ensure_ascii=False))
 
 
 if __name__ == "__main__":

@@ -28,6 +28,18 @@ import imageio_ffmpeg
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import eleven  # noqa: E402
+import take_check  # noqa: E402
+
+# --moods: the line's first [tag] sets how free the delivery is (lower stability = more expressive)
+# and how long the pause BEFORE that line is (a beat before a serious/whispered line).
+MOODS = {"excited": (0.3, 0.22), "energetic": (0.3, 0.22), "curious": (0.4, 0.3), "confident": (0.45, 0.3),
+         "serious": (0.5, 0.45), "calm": (0.55, 0.35), "whispers": (0.5, 0.5), "soft": (0.55, 0.4),
+         "surprised": (0.3, 0.25), "laughs": (0.3, 0.3), "chuckles": (0.35, 0.3), "sighs": (0.5, 0.4)}
+
+
+def mood(line):
+    m = re.match(r"\[([a-z ]+)\]", line.strip())
+    return MOODS.get(m.group(1).strip()) if m else None
 
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 TAG = re.compile(r"\[[a-z ]+\]\s*")
@@ -45,7 +57,15 @@ def norm_words(text):
     return [DIGITS.get(w, w) for w in text.lower().split()]
 
 
-def score(expected, res):
+def score(expected, res, lang="ar"):
+    if lang == "ar":
+        # strict Syrian check (same rules as the phone recorder): a take that drifted to MSA
+        # («لا تشتري… بل») has missing + extra words and loses, STT spellings («شيء», «ثاني») don't count
+        ev = take_check.evaluate(expected, res)
+        lps = [w["logprob"] for w in res.get("words", []) if w.get("type") == "word" and w.get("logprob") is not None]
+        conf = sum(lps) / len(lps) if lps else -1.0
+        match = ev["score"] - 0.2 * ev["extra"] - 0.2 * ev["repeats"]
+        return round(match + 0.5 * conf, 4), round(match, 3), round(conf, 3), res.get("text", "")
     words = [w for w in res.get("words", []) if w.get("type") == "word"]
     got = norm_words(" ".join(w["text"] for w in words))
     match = difflib.SequenceMatcher(None, norm_words(expected), got).ratio()
@@ -55,27 +75,32 @@ def score(expected, res):
 
 
 def tts(voice, text, prev, nxt, a, out):
-    settings = {"stability": a.stability, "similarity_boost": 0.8, "speed": a.speed}
+    md = mood(text) if a.moods else None
+    st = md[0] if md else a.stability
+    if a.model.startswith("eleven_v3"):  # v3 only takes 0.0 creative / 0.5 natural / 1.0 robust
+        st = 0.0 if st <= 0.35 else 0.5
+    settings = {"stability": st, "similarity_boost": 0.8, "speed": a.speed}
     body = {"text": text, "model_id": a.model, "voice_settings": settings}
     if a.lang != "ar":
         body["language_code"] = a.lang
-    if prev:
+    if prev and not a.model.startswith("eleven_v3"):  # v3 rejects previous/next text
         body["previous_text"] = prev
-    if nxt:
+    if nxt and not a.model.startswith("eleven_v3"):
         body["next_text"] = nxt
     audio = eleven.request("POST", f"/v1/text-to-speech/{voice}",
                            {"output_format": "mp3_44100_128"}, body, raw=True)
     out.write_bytes(audio)
 
 
-def stitch(files, gap, dst):
+def stitch(files, gap, dst, gaps=None):
     # trim each take to WAV first (mp3 -> filter graph -> mp3 in one pass breaks timestamps)
     trim = "silenceremove=start_periods=1:start_threshold=-45dB"
     wavs = []
-    for f in files:
+    for n, f in enumerate(files):
+        g = gaps[n] if gaps else gap
         w = Path(f).with_suffix(".trim.wav")
         subprocess.run([FFMPEG, "-y", "-loglevel", "error", "-i", str(f), "-af",
-                        f"{trim},areverse,{trim},areverse,apad=pad_dur={gap}",
+                        f"{trim},areverse,{trim},areverse,apad=pad_dur={g}",
                         "-ar", "44100", "-ac", "1", str(w)], check=True)
         wavs.append(w)
     lst = Path(dst).with_suffix(".list.txt")
@@ -102,6 +127,8 @@ def main():
     p.add_argument("--gap", type=float, default=0.22)
     p.add_argument("--fix", help='JSON {"line_no": ["spelling variant", ...]} — redo only these lines, keep the rest')
     p.add_argument("--name", default="voice.mp3", help="output file name inside OUT_DIR (.wav or .mp3)")
+    p.add_argument("--tight", type=float, help="cut pauses inside each line to this many seconds (e.g. 0.22)")
+    p.add_argument("--moods", action="store_true", help="per-line stability + pause from the [tag] (MOODS)")
     p.add_argument("--lang", default="ar", help="ar | de | … (TTS language + Scribe language)")
     a = p.parse_args()
 
@@ -124,7 +151,7 @@ def main():
                 f = out / "_raw" / f"line{i + 1:02d}{tag}_t{k}.mp3"
                 tts(a.voice_id, text, prev, nxt, a, f)
                 stt_lang = {"ar": "ara", "de": "deu", "en": "eng"}.get(a.lang, a.lang)
-                s, m, c, heard = score(plain(text), eleven.transcribe(f, language=stt_lang))
+                s, m, c, heard = score(plain(text), eleven.transcribe(f, language=stt_lang), a.lang)
                 takes.append({"file": f.name, "text": plain(text), "score": s, "match": m, "conf": c, "heard": heard})
                 print(f"line {i + 1}{tag} take {k}: score {s}  match {m}  conf {c}  | {heard}")
         # A fix only competes among its own new takes: STT can't hear "sounds fake",
@@ -132,7 +159,18 @@ def main():
         best = max(takes[first_new:], key=lambda t: t["score"])
         report[i] = {"line": best.get("text", plain(line)), "pick": best["file"], "takes": takes}
     picks = [out / "_raw" / r["pick"] for r in report]
-    stitch(picks, a.gap, out / a.name)
+    if a.tight:  # Salah's pause taste (2/11): pauses inside a line cut to ~0.2 s by Scribe word timings
+        tight = []
+        for f in picks:
+            t = f.with_suffix(".tight.wav")
+            subprocess.run([sys.executable, str(Path(__file__).parent / "tight_edit.py"), str(f), str(t),
+                            "--max-gap", str(a.tight), "--line-gap", str(a.tight)], check=True, capture_output=True)
+            tight.append(t)
+        picks = tight
+    gaps = None
+    if a.moods:  # pause after line n = the pause the NEXT line's mood asks for
+        gaps = [(mood(lines[n + 1]) or (0, a.gap))[1] if n + 1 < len(lines) else a.gap for n in range(len(lines))]
+    stitch(picks, a.gap, out / a.name, gaps)
     (out / "takes.json").write_text(json.dumps(report, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"\nsaved {out / a.name}  picks: {[p.name for p in picks]}")
 

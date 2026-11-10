@@ -45,16 +45,21 @@ def main():
     a = p.parse_args()
 
     x = load(a.src)
-    words = [w for w in eleven.transcribe(a.src)["words"] if w.get("type") == "word"]
+    # laughs / sighs (Scribe audio_event) count as words: a pause cut must never remove a laugh
+    words = [w for w in eleven.transcribe(a.src)["words"] if w.get("type") in ("word", "audio_event")]
     if not words:
         sys.exit("no words heard")
 
     # segments of audio to keep: [start, end) in seconds
     keep, cuts = [], []
-    seg_start = max(0.0, words[0]["start"] - PRE)
+    # Scribe marks a laugh as a tiny event at its END, so the laugh itself sits in the gap before it:
+    # keep the whole head before a leading event and never shorten a gap that touches one
+    seg_start = 0.0 if words[0].get("type") == "audio_event" else max(0.0, words[0]["start"] - PRE)
     for w, nxt in zip(words, words[1:]):
         gap = nxt["start"] - w["end"]
         limit = a.line_gap if w["text"].rstrip().endswith((".", "؟", "?", "!", "،", ",")) else a.max_gap
+        if "audio_event" in (w.get("type"), nxt.get("type")):
+            limit = 9e9
         if gap > limit:
             # keep POST after this word and PRE before the next, shrink the rest so the pause == limit
             tail = min(POST, limit * 0.55)

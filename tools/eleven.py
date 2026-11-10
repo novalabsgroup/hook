@@ -229,6 +229,30 @@ def cmd_sts(a):
     print(f"saved {out} ({len(data) // 1024} KB)")
 
 
+def cmd_clone(a):
+    """Instant Voice Clone from clean, dry samples (see tools/clone_samples.py). Background-noise removal
+    stays OFF: the isolator shifts Salah's timbre (measured 2/11)."""
+    boundary = "----nova" + os.urandom(8).hex()
+    fields = {"name": a.name, "description": a.description, "remove_background_noise": "false",
+              "labels": json.dumps({"language": "ar", "accent": "syrian", "gender": "male"})}
+    body = b"".join(
+        f"--{boundary}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n".encode("utf-8")
+        for k, v in fields.items())
+    for f in a.files:
+        body += (f"--{boundary}\r\nContent-Disposition: form-data; name=\"files\"; filename=\"{Path(f).name}\"\r\n"
+                 f"Content-Type: audio/wav\r\n\r\n").encode("utf-8") + Path(f).read_bytes() + b"\r\n"
+    body += f"--{boundary}--\r\n".encode("utf-8")
+    req = urllib.request.Request(API + "/v1/voices/add", data=body, method="POST")
+    req.add_header("xi-api-key", load_key())
+    req.add_header("Content-Type", f"multipart/form-data; boundary={boundary}")
+    try:
+        with urllib.request.urlopen(req, timeout=300) as resp:
+            res = json.loads(resp.read())
+    except urllib.error.HTTPError as e:
+        sys.exit(f"HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:500]}")
+    print(f"cloned: {a.name} -> voice_id={res.get('voice_id')}")
+
+
 def cmd_sfx(a):
     """Sound effect / short music bed from a text prompt."""
     body = {"text": a.prompt, "prompt_influence": a.influence}
@@ -304,6 +328,12 @@ def main():
     sts.add_argument("--stability", type=float, default=0.5)
     sts.add_argument("--similarity", type=float, default=0.8)
     sts.set_defaults(fn=cmd_sts)
+
+    cl = sp.add_parser("clone")
+    cl.add_argument("name")
+    cl.add_argument("files", nargs="+")
+    cl.add_argument("--description", default="")
+    cl.set_defaults(fn=cmd_clone)
 
     sfx = sp.add_parser("sfx")
     sfx.add_argument("prompt")

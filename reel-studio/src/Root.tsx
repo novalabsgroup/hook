@@ -25,7 +25,10 @@ import { BBSvgPng, type SvgPngProps } from "./bushra/SvgPng";
 import { BBHighlight, BBPost, BBProfile, BBStory, type PostKind } from "./bushra/Social";
 import { BBGuide } from "./bushra/Guide";
 import { REELEP01_SECONDS, ReelEp01 } from "./ReelEp01";
+import { REELEP01PRO_SECONDS, ReelEp01Pro } from "./ReelEp01Pro";
 import { REELPROCESS_SECONDS, ReelProcess } from "./ReelProcess";
+import { REELPROCESS2_SECONDS, ReelProcess2 } from "./ReelProcess2";
+import { CLONETEST_SECONDS, ReelCloneTest } from "./ReelCloneTest";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -187,6 +190,14 @@ export const RemotionRoot: React.FC = () => {
         height={1350}
       />
       <Composition
+        id="ReelCloneTest"
+        component={ReelCloneTest}
+        durationInFrames={Math.round(CLONETEST_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
         id="ReelProcess"
         component={ReelProcess}
         defaultProps={{ hook: false }}
@@ -196,10 +207,28 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
       />
       <Composition
+        id="ReelProcess2"
+        component={ReelProcess2}
+        defaultProps={{ hook: true }}
+        durationInFrames={Math.round(REELPROCESS2_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
         id="ReelEp01"
         component={ReelEp01}
         defaultProps={{ hook: false }}
         durationInFrames={Math.round(REELEP01_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ReelEp01Pro"
+        component={ReelEp01Pro}
+        defaultProps={{ hook: true }}
+        durationInFrames={Math.round(REELEP01PRO_SECONDS * 30)}
         fps={30}
         width={1080}
         height={1920}
