@@ -2,7 +2,7 @@
 // Frame by frame: scroll to the exact position for each frame, screenshot, encode at 30 fps.
 // A warm-up pass first triggers lazy images and reveal animations so they are settled on camera.
 //
-// node record.mjs URL OUT.mp4 --from 0 --to 6000 --seconds 16 [--hold 1] [--mode mobile|desktop] [--settle 0]
+// node record.mjs URL OUT.mp4 --from 0 --to 6000 --seconds 16 [--hold 1] [--mode mobile|desktop] [--settle 0] [--click "Reject"]
 import puppeteer from "puppeteer-core";
 import { execFileSync } from "node:child_process";
 import { mkdirSync, rmSync, writeFileSync } from "node:fs";
@@ -28,6 +28,15 @@ const browser = await puppeteer.launch({ executablePath: CHROME, headless: "shel
 const page = await browser.newPage();
 await page.setViewport(VIEWPORTS[mode]);
 await page.goto(url, { waitUntil: "networkidle0", timeout: 90000 });
+// optional: --click "text" presses the first button whose label contains the text (e.g. a cookie banner's «Reject»)
+const clickText = opt("click", "");
+if (clickText) {
+  await page.evaluate((txt) => {
+    const b = [...document.querySelectorAll("button, a[role=button]")].find((e) => e.textContent.trim().toLowerCase().includes(txt.toLowerCase()));
+    if (b) b.click();
+  }, clickText);
+  await new Promise((r) => setTimeout(r, 800));
+}
 
 for (let y = from; y <= to + 800; y += 300) {
   await page.evaluate((y) => window.scrollTo(0, y), y);

@@ -30,6 +30,9 @@ import { REELPROCESS_SECONDS, ReelProcess } from "./ReelProcess";
 import { REELPROCESS2_SECONDS, ReelProcess2 } from "./ReelProcess2";
 import { CLONETEST_SECONDS, ReelCloneTest } from "./ReelCloneTest";
 import { REELJOURNEY_SECONDS, ReelJourney } from "./ReelJourney";
+import { REELADMANAGE_SECONDS, ReelAdManage } from "./ReelAdManage";
+import { REELADFLOOD_SECONDS, ReelAdFlood } from "./ReelAdFlood";
+import { REELADWEB_SECONDS, ReelAdWeb } from "./ReelAdWeb";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -212,6 +215,30 @@ export const RemotionRoot: React.FC = () => {
         component={ReelJourney}
         defaultProps={{ hook: true }}
         durationInFrames={Math.round(REELJOURNEY_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ReelAdManage"
+        component={ReelAdManage}
+        durationInFrames={Math.round(REELADMANAGE_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ReelAdFlood"
+        component={ReelAdFlood}
+        durationInFrames={Math.round(REELADFLOOD_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ReelAdWeb"
+        component={ReelAdWeb}
+        durationInFrames={Math.round(REELADWEB_SECONDS * 30)}
         fps={30}
         width={1080}
         height={1920}
