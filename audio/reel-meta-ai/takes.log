@@ -1,0 +1,26 @@
+line 1 take 1: score 0.6696  match 0.675  conf -0.011  | متى عم تعدل إعلانك بالذكاء؟ وأنت مو منتبه؟
+line 1 take 2: score 0.6454  match 0.675  conf -0.059  | متى عم تعدل إعلانك بالذكاء وأنت مو منتبه؟
+line 1 take 3: score 0.6098  match 0.675  conf -0.13  | متى عم تعدل إعلانك بالذكاء وأنت مو منتبه؟
+line 1 take 4: score 0.6679  match 0.675  conf -0.014  | متى عم تعدل إعلانك بالذكاء؟ وأنت مو منتبه؟
+line 2 take 1: score 0.9954  match 1.0  conf -0.009  | فتحت الإعلاني ولقيت أربع تحسينات شغالة
+line 2 take 2: score 0.9975  match 1.0  conf -0.005  | فتحت إعلاني ولقيت أربع تحسينات شغالة
+line 2 take 3: score 0.9949  match 1.0  conf -0.01  | فتحت إعلاني ولقيت أربع تحسينات شغالة
+line 2 take 4: score 0.6233  match 0.633  conf -0.019  | فتحت إعلاني ولقيت أربع تحصينات شغالة
+line 3 take 1: score 0.9884  match 1.0  conf -0.023  | ومكتوب فوقها باستعمالك إلها أنت موافق على شروط الذكاء
+line 3 take 2: score 0.9942  match 1.0  conf -0.012  | ومكتوب فوقها باستعمالك إلها أنت موافق على شروط الذكاء
+line 3 take 3: score 0.9888  match 1.0  conf -0.022  | ومكتوب فوقها باستعمالك إلها أنت موافق على شروط الذكاء
+line 3 take 4: score 0.991  match 1.0  conf -0.018  | ومكتوب فوقها باستعمالك إلها أنت موافق على شروط الذكاء
+line 4 take 1: score 0.9572  match 1.0  conf -0.086  | وهالشروط كانت راح تحملك المسؤولية، واعترضوا عليها فتوقفت مؤقتًا.
+line 4 take 2: score 0.9467  match 1.0  conf -0.107  | وهالشروط كانت راح تحملك المسؤولية واعترضوا عليها فتوقفت مؤقتًا
+line 4 take 3: score 0.9691  match 1.0  conf -0.062  | وهالشروط كانت راح تحملك المسؤولية. واعترضوا عليها فتوقفت مؤقتًا
+line 4 take 4: score 0.9457  match 1.0  conf -0.109  | وهالشروط كانت راح تحملك المسؤولية واعترضوا عليها فتوقفت مؤقتًا
+line 5 take 1: score 0.3916  match 0.418  conf -0.053  | ادخل على إعلانك. دور على Advantage Plus. وطفي اللي ما بدك.
+line 5 take 2: score 0.3731  match 0.418  conf -0.09  | ادخل على إعلانك. دور على Advantage Plus وطفي اللي ما بدك
+line 5 take 3: score 0.4043  match 0.418  conf -0.027  | ادخل على إعلانك، دور على Advantage Plus، وطفي اللي ما بدك
+line 5 take 4: score 0.4009  match 0.418  conf -0.034  | ادخل على إعلانك، دور على Advantage Plus، وطفي اللي ما بدك
+line 6 take 1: score 0.9712  match 1.0  conf -0.058  | اكتب كلمة إعلان، وببعت لك الخطوات
+line 6 take 2: score 0.9718  match 1.0  conf -0.056  | اكتب كلمة إعلان وببعت لك الخطوات
+line 6 take 3: score 0.9724  match 1.0  conf -0.055  | اكتب كلمة إعلان وببعت لك الخطوات
+line 6 take 4: score 0.9716  match 1.0  conf -0.057  | اكتب كلمة إعلان وببعت لك الخطوات
+
+saved audio\reel-meta-ai\clone\voice.wav  picks: ['line01_t1.tight.wav', 'line02_t2.tight.wav', 'line03_t2.tight.wav', 'line04_t3.tight.wav', 'line05_t3.tight.wav', 'line06_t3.tight.wav']
