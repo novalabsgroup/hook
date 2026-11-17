@@ -1,0 +1,26 @@
+line 1 take 1: score 0.9965  match 1.0  conf -0.007  | صورة منتجك مأخوذة بالموبايل وطالعة هيك؟
+line 1 take 2: score 0.9947  match 1.0  conf -0.011  | صورة منتجك مأخوذة بالموبايل وطالعة هيك؟
+line 1 take 3: score 0.9849  match 1.0  conf -0.03  | صورة منتجك مأخوذة بالموبايل وطالعة هيك؟
+line 1 take 4: score 0.989  match 1.0  conf -0.022  | صورة منتجك مأخوذة بالموبايل وطالعة هيك؟
+line 2 take 1: score 0.6248  match 0.657  conf -0.064  | شوف كيف بتصير صورتك ستوديو بدقيقتين ومجانا.
+line 2 take 2: score 0.2678  match 0.314  conf -0.092  | شوف كيف بتصير صورتك studio بدقيقتين ومجانا.
+line 2 take 3: score 0.6155  match 0.657  conf -0.083  | شوف كيف بتصير صورة ستديو بدقيقتين ومجانا.
+line 2 take 4: score 0.9649  match 1.0  conf -0.07  | شوف كيف بتصير صورة استوديو بدقيقتين ومجانا.
+line 3 take 1: score 0.3264  match 0.356  conf -0.059  | افتح ChatGPT، ارفع الصورة، والصق هالجملة
+line 3 take 2: score 0.2879  match 0.356  conf -0.136  | افتح ChatGPT، ارفع الصورة والصق هالجملة
+line 3 take 3: score 0.3272  match 0.356  conf -0.058  | افتح ChatGPT، ارفع الصورة، والصق هالجملة
+line 3 take 4: score 0.3157  match 0.356  conf -0.081  | افتح ChatGPT، ارفع الصورة والصق هالجملة
+line 4 take 1: score 0.3252  match 0.378  conf -0.106  | وهذه النتيجة نفس المنتج بس كأنه طالع من إعلان
+line 4 take 2: score 0.6528  match 0.689  conf -0.072  | وهي النتيجة نفس المنتج بس كأنه طالع من إعلان
+line 4 take 3: score 0.676  match 0.689  conf -0.026  | وهي النتيجة نفس المنتج بس كأنه طالع من إعلان
+line 4 take 4: score 0.6533  match 0.689  conf -0.071  | وهي النتيجة نفس المنتج بس كأنه طالع من إعلان
+line 5 take 1: score 0.3153  match 0.35  conf -0.069  | بس انتبه، تأكد إنه المنتج والlogo ما تغيروا
+line 5 take 2: score 0.31  match 0.35  conf -0.08  | بس انتبه تأكد إنه المنتج والlogo ما تغيروا
+line 5 take 3: score 0.3179  match 0.35  conf -0.064  | بس انتبه، تأكد إنه المنتج والlogo ما تغيروا
+line 5 take 4: score 0.296  match 0.35  conf -0.108  | بس انتبه تأكد إنه المنتج والlogo ما تغيروا
+line 6 take 1: score 0.9833  match 1.0  conf -0.033  | اكتب كلمة صورة بالتعليقات وببعت لك الجملة جاهزة.
+line 6 take 2: score 0.9872  match 1.0  conf -0.026  | اكتب كلمة صورة بالتعليقات وببعث لك الجملة جاهزة
+line 6 take 3: score 0.9851  match 1.0  conf -0.03  | اكتب كلمة صورة بالتعليقات وببعت لك الجملة جاهزة
+line 6 take 4: score 0.9887  match 1.0  conf -0.023  | اكتب كلمة صورة بالتعليقات وببعت لك الجملة جاهزة
+
+saved audio\reel-tool-photo\clone\voice.wav  picks: ['line01_t1.tight.wav', 'line02_t4.tight.wav', 'line03_t3.tight.wav', 'line04_t3.tight.wav', 'line05_t3.tight.wav', 'line06_t4.tight.wav']

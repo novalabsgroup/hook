@@ -1,0 +1,26 @@
+line 1 take 1: score 0.9954  match 1.0  conf -0.009  | منافسك عم يعمل إعلانات؟ فيك تشوفها كلها ومجاناً
+line 1 take 2: score 0.9942  match 1.0  conf -0.012  | منافسك عم يعمل إعلانات؟ فيك تشوفها كلها ومجاناً
+line 1 take 3: score 0.9959  match 1.0  conf -0.008  | منافسك عم يعمل إعلانات؟ فيك تشوفها كلها ومجاناً
+line 1 take 4: score 0.9963  match 1.0  conf -0.007  | منافسك عم يعمل إعلانات؟ فيك تشوفها كلها ومجاناً
+line 2 take 1: score 0.6354  match 0.657  conf -0.043  | الأداة من Facebook نفسه اسمها مكتبة الإعلانات
+line 2 take 2: score 0.649  match 0.657  conf -0.016  | الأداة من Facebook نفسه اسمها مكتبة الإعلانات
+line 2 take 3: score 0.649  match 0.657  conf -0.016  | الأداة من Facebook نفسه اسمها مكتبة الإعلانات
+line 2 take 4: score 0.6534  match 0.657  conf -0.007  | الأداة من Facebook نفسه اسمها مكتبة الإعلانات
+line 3 take 1: score 0.9921  match 1.0  conf -0.016  | بتكتب اسم أي صفحة وبتطلع لك كل إعلاناتها الشغالة
+line 3 take 2: score 0.9973  match 1.0  conf -0.005  | بتكتب اسم أي صفحة وبتطلع لك كل إعلاناتها الشغالة
+line 3 take 3: score 0.9771  match 1.0  conf -0.046  | بتكتب اسم أي صفحة وبتطلع لك كل إعلاناتها الشغالة
+line 3 take 4: score 0.4608  match 0.475  conf -0.028  | تكتب اسم أي صفحة وتطلع لك كل إعلاناتها الشغالة
+line 4 take 1: score 0.9917  match 1.0  conf -0.017  | وركز على التاريخ. الإعلان اللي شغال من شهور غالباً عم يبيع
+line 4 take 2: score 0.9876  match 1.0  conf -0.025  | وركز على التاريخ. الإعلان اللي شغال من شهور غالبًا عم يبيع
+line 4 take 3: score 0.9828  match 1.0  conf -0.034  | وركز على التاريخ. الإعلان اللي شغال من شهور غالباً عم يبيع
+line 4 take 4: score 0.9787  match 1.0  conf -0.043  | وركز على التاريخ. الإعلان اللي شغال من شهور غالبًا عم يبيع
+line 5 take 1: score 0.9926  match 1.0  conf -0.015  | اتعلم منه واعمل أحسن منه
+line 5 take 2: score 0.9912  match 1.0  conf -0.018  | اتعلم منه واعمل أحسن منه
+line 5 take 3: score 0.9794  match 1.0  conf -0.041  | تعلم منه واعمل أحسن منه
+line 5 take 4: score 0.996  match 1.0  conf -0.008  | اتعلم منه واعمل أحسن منه
+line 6 take 1: score 0.9896  match 1.0  conf -0.021  | اكتب كلمة مكتبة بالتعليقات وببعت لك الرابط
+line 6 take 2: score 0.9803  match 1.0  conf -0.039  | اكتب كلمة مكتبة بالتعليقات وببعت لك الرابط
+line 6 take 3: score 0.9857  match 1.0  conf -0.029  | اكتب كلمة مكتبة بالتعليقات وببعت لك الرابط
+line 6 take 4: score 0.9888  match 1.0  conf -0.022  | اكتب كلمة مكتبة بالتعليقات وببعت لك الرابط
+
+saved audio\reel-tool-adlib\clone\voice.wav  picks: ['line01_t4.tight.wav', 'line02_t4.tight.wav', 'line03_t2.tight.wav', 'line04_t1.tight.wav', 'line05_t4.tight.wav', 'line06_t1.tight.wav']

@@ -1,0 +1,14 @@
+line 1_voice-fix1_v1 take 1: score 0.6598  match 0.675  conf -0.03  | متى عم تعدل إعلانك بالذكاء وأنت مو منتبه؟
+line 1_voice-fix1_v1 take 2: score 0.6705  match 0.675  conf -0.009  | متى عم تعدل إعلانك بالذكاء وأنت مو منتبه؟
+line 1_voice-fix1_v1 take 3: score 0.669  match 0.675  conf -0.012  | متى عم تعدل إعلانك بالذكاء؟ وأنت مو منتبه؟
+line 1_voice-fix1_v1 take 4: score 0.4363  match 0.475  conf -0.077  | متى عم تعدل إعلانك بالذكاء الاصطناعي وأنت مو منتبه؟
+line 1_voice-fix1_v2 take 1: score 0.6724  match 0.689  conf -0.033  | شركة Meta عم تعدل إعلانك بالذكاء، وأنت مو منتبه؟
+line 1_voice-fix1_v2 take 2: score 0.6803  match 0.689  conf -0.017  | شركة Meta عم تعدل إعلانك بالذكاء، وأنت مو منتبه؟
+line 1_voice-fix1_v2 take 3: score 0.6738  match 0.689  conf -0.03  | شركة Meta عم تعدل إعلانك بالذكاء، وأنت مو منتبه؟
+line 1_voice-fix1_v2 take 4: score 0.6776  match 0.689  conf -0.023  | شركة Meta عم تعدل إعلانك بالذكاء، وأنت مو منتبه؟
+line 1_voice-fix1_v3 take 1: score 0.9517  match 1.0  conf -0.097  | ميتا، عم تعدل إعلانك بالذكاء وأنت مو منتبه؟
+line 1_voice-fix1_v3 take 2: score 0.9438  match 1.0  conf -0.112  | ميتا عم تعدل إعلانك بالذكاء وأنت مو منتبه؟
+line 1_voice-fix1_v3 take 3: score 0.9658  match 1.0  conf -0.068  | ميتا عم تعدل إعلانك بالذكاء وأنت مو منتبه؟
+line 1_voice-fix1_v3 take 4: score 0.9587  match 1.0  conf -0.083  | ميتا، عم تعدل إعلانك بالذكاء وأنت مو منتبه؟
+
+saved audio\reel-meta-ai\clone\voice-fix1.wav  picks: ['line01_voice-fix1_v3_t3.tight.wav', 'line02_t2.tight.wav', 'line03_t2.tight.wav', 'line04_t3.tight.wav', 'line05_t3.tight.wav', 'line06_t3.tight.wav']

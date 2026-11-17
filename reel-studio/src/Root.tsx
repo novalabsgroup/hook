@@ -30,6 +30,10 @@ import { REELPROCESS_SECONDS, ReelProcess } from "./ReelProcess";
 import { REELPROCESS2_SECONDS, ReelProcess2 } from "./ReelProcess2";
 import { CLONETEST_SECONDS, ReelCloneTest } from "./ReelCloneTest";
 import { REELJOURNEY_SECONDS, ReelJourney } from "./ReelJourney";
+import { REELTOOLADLIB_SECONDS, ReelToolAdLib } from "./ReelToolAdLib";
+import { REELTOOLPHOTO_SECONDS, ReelToolPhoto } from "./ReelToolPhoto";
+import { REELMETAAI_SECONDS, ReelMetaAi } from "./ReelMetaAi";
+import { MetaAiSteps } from "./MetaAiSteps";
 import { REELADMANAGE_SECONDS, ReelAdManage } from "./ReelAdManage";
 import { REELADFLOOD_SECONDS, ReelAdFlood } from "./ReelAdFlood";
 import { REELADWEB_SECONDS, ReelAdWeb } from "./ReelAdWeb";
@@ -219,6 +223,31 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1920}
       />
+      <Composition
+        id="ReelToolAdLib"
+        component={ReelToolAdLib}
+        durationInFrames={Math.round(REELTOOLADLIB_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ReelToolPhoto"
+        component={ReelToolPhoto}
+        durationInFrames={Math.round(REELTOOLPHOTO_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ReelMetaAi"
+        component={ReelMetaAi}
+        durationInFrames={Math.round(REELMETAAI_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition id="MetaAiSteps" component={MetaAiSteps} durationInFrames={1} fps={30} width={1080} height={1350} />
       <Composition
         id="ReelAdManage"
         component={ReelAdManage}
