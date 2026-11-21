@@ -30,6 +30,11 @@ import { REELPROCESS_SECONDS, ReelProcess } from "./ReelProcess";
 import { REELPROCESS2_SECONDS, ReelProcess2 } from "./ReelProcess2";
 import { CLONETEST_SECONDS, ReelCloneTest } from "./ReelCloneTest";
 import { REELJOURNEY_SECONDS, ReelJourney } from "./ReelJourney";
+import { REELCLAUDE_SECONDS, ReelClaudeStack } from "./ReelClaudeStack";
+import { REELWATCH_SECONDS, ReelClaudeWatch } from "./ReelClaudeWatch";
+import { REELPIXEL_SECONDS, ReelPixel } from "./ReelPixel";
+import { REELBOT_SECONDS, ReelBot } from "./ReelBot";
+import { REELASK_SECONDS, ReelAiAsk } from "./ReelAiAsk";
 import { REELTOOLADLIB_SECONDS, ReelToolAdLib } from "./ReelToolAdLib";
 import { REELTOOLPHOTO_SECONDS, ReelToolPhoto } from "./ReelToolPhoto";
 import { REELMETAAI_SECONDS, ReelMetaAi } from "./ReelMetaAi";
@@ -210,6 +215,46 @@ export const RemotionRoot: React.FC = () => {
         component={ReelProcess}
         defaultProps={{ hook: false }}
         durationInFrames={Math.round(REELPROCESS_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ReelAiAsk"
+        component={ReelAiAsk}
+        durationInFrames={Math.round(REELASK_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ReelBot"
+        component={ReelBot}
+        durationInFrames={Math.round(REELBOT_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ReelPixel"
+        component={ReelPixel}
+        durationInFrames={Math.round(REELPIXEL_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ReelClaudeWatch"
+        component={ReelClaudeWatch}
+        durationInFrames={Math.round(REELWATCH_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ReelClaudeStack"
+        component={ReelClaudeStack}
+        durationInFrames={Math.round(REELCLAUDE_SECONDS * 30)}
         fps={30}
         width={1080}
         height={1920}

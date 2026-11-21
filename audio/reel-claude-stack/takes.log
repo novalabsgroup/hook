@@ -1,0 +1,27 @@
+line 1 take 1: score 0.9653  match 1.0  conf -0.069  | الصوت يلي عم تسمعه هلأ مو أنا
+line 1 take 2: score 0.9769  match 1.0  conf -0.046  | الصوت يلي عم تسمعه هلأ مو أنا
+line 1 take 3: score 0.977  match 1.0  conf -0.046  | الصوت يلي عم تسمعه هلأ مو أنا
+line 1 take 4: score 0.9849  match 1.0  conf -0.03  | الصوت يلي عم تسمعه هلأ مو أنا
+line 2 take 1: score 0.1548  match 0.171  conf -0.032  | هذه نسخة من صوتي عملتها بـ ElevenLabs.
+line 2 take 2: score 0.1392  match 0.171  conf -0.064  | هذه نسخة من صوتي عملتها بـ ElevenLabs.
+line 2 take 3: score 0.1524  match 0.171  conf -0.037  | هذه نسخة من صوتي عملتها بـ ElevenLabs.
+line 2 take 4: score 0.1593  match 0.171  conf -0.023  | هذه نسخة من صوتي عملتها بـ ElevenLabs
+line 3 take 1: score 0.5941  match 0.633  conf -0.078  | وكل reel بحسابي بتعمله أربع أدوات
+line 3 take 2: score 0.2182  match 0.267  conf -0.098  | وكل reel بحسابي بتعمله أربع عدوات
+line 3 take 3: score 0.5256  match 0.633  conf -0.215  | وكل reel بحسابي بتعمله أربع أدوات
+line 3 take 4: score 0.5713  match 0.633  conf -0.123  | وكل reel بحسابي بتعمل له أربع أدوات
+line 4 take 1: score -0.0403  match -0.0  conf -0.081  | Claude بيكتب الـ script وبيعمل المونتاج
+line 4 take 2: score -0.044  match -0.0  conf -0.088  | Claude بيكتب الـ script وبيعمل المونتاج
+line 4 take 3: score -0.0359  match -0.0  conf -0.072  | Claude بيكتب الـ script وبيعمل المونتاج
+line 4 take 4: score -0.0473  match -0.0  conf -0.095  | Claude بيكتب الـ script وبيعمل المونتاج
+line 5 take 1: score -0.3001  match -0.229  conf -0.142  | Hygers Field بيولد الصور، وMetrical بينزل الreel بوقته.
+line 5 take 2: score -0.3088  match -0.229  conf -0.16  | Hygers Field بيولد الصور، وMetrical بينزل الreel بوقته
+line 5 take 3: score -0.3123  match -0.229  conf -0.167  | Higgs Field بيولد الصور، وMetrical بينزل الreel بوقته.
+line 5 take 4: score -0.2833  match -0.229  conf -0.109  | Hygers Field بيولد الصور، وMetrical بينزل الـ reel بوقته
+line 6 take 1: score 0.6701  match 0.675  conf -0.01  | بدك تعرف كيف ربطهم ببعض؟ اكتب أدوات بالتعليقات
+line 6 take 2: score 0.6691  match 0.675  conf -0.012  | بدك تعرف كيف ربطهم ببعض؟ اكتب أدوات بالتعليقات
+line 6 take 3: score 0.6621  match 0.675  conf -0.026  | بدك تعرف كيف ربطهم ببعض؟ اكتب أدوات بالتعليقات
+line 6 take 4: score 0.6695  match 0.675  conf -0.011  | بدك تعرف كيف ربطهم ببعض؟ اكتب أدوات بالتعليقات
+
+saved audio\reel-claude-stack\clone\voice.wav  picks: ['line01_t4.tight.wav', 'line02_t4.tight.wav', 'line03_t1.tight.wav', 'line04_t3.tight.wav', 'line05_t4.tight.wav', 'line06_t1.tight.wav']
+EXIT 0

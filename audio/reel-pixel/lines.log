@@ -1,0 +1,34 @@
+line 1 take 1: score 0.2955  match 0.35  conf -0.109  | تفرجت على Kendra بموقع وبعد ساعة طلعت لك بـ Instagram؟
+line 1 take 2: score 0.2834  match 0.35  conf -0.133  | تفرجت على Kendra بموقع وبعد ساعة طلعت لك بـ Instagram؟
+line 1 take 3: score 0.3097  match 0.35  conf -0.081  | اتفرجت على Kendra بموقع وبعد ساعة طلعت لك بـ Instagram؟
+line 1 take 4: score 0.6263  match 0.675  conf -0.097  | تفرجت على كندرا بموقع وبعد ساعة طلعت لك بإنستغرام؟
+line 2 take 1: score 0.5617  match 0.633  conf -0.143  | مين خبرهن؟ في شي اسمه pixel
+line 2 take 2: score 0.5351  match 0.633  conf -0.196  | مين خبرهن؟ في شي اسمه pixel
+line 2 take 3: score 0.5647  match 0.633  conf -0.137  | مين خبرهن؟ في شي اسمه pixel
+line 2 take 4: score 0.5213  match 0.633  conf -0.223  | مين خبرهن؟ في شي اسمه pixel
+line 3 take 1: score 0.4405  match 0.457  conf -0.033  | تخيل موظف واقف على باب محلك ومعه دفتر
+line 3 take 2: score 0.4487  match 0.457  conf -0.017  | تخيل موظف واقف على باب محلك ومعه دفتر
+line 3 take 3: score 0.4465  match 0.457  conf -0.021  | تخيل موظف واقف على باب محلك ومعه دفتر
+line 3 take 4: score 0.4255  match 0.457  conf -0.063  | تخيل موظف واقف على باب محلك ومعه دفتر
+line 4 take 1: score 0.9891  match 1.0  conf -0.022  | بيسجل مين فات، شو مسك، ومين طلع بلا ما يشتري
+line 4 take 2: score 0.9891  match 1.0  conf -0.022  | بيسجل مين فات، شو مسك، ومين طلع بلا ما يشتري
+line 4 take 3: score 0.9914  match 1.0  conf -0.017  | بيسجل مين فات، شو مسك، ومين طلع بلا ما يشتري.
+line 4 take 4: score 0.9858  match 1.0  conf -0.028  | بيسجل مين فات، شو مسك، ومين طلع بلا ما يشتري
+line 5 take 1: score 0.974  match 1.0  conf -0.052  | وثاني يوم تبعت عرض بس للي مسك الكندرة ورجعها
+line 5 take 2: score 0.9961  match 1.0  conf -0.008  | وثاني يوم بتبعت عرض بس للي مسك الكندرة ورجعها
+line 5 take 3: score 0.9879  match 1.0  conf -0.024  | وثاني يوم تبعت عرض بس للي مسك الكندرة ورجعها
+line 5 take 4: score 0.9919  match 1.0  conf -0.016  | وثاني يوم تبعت عرض بس للي مسك الكندرة ورجعها
+line 6 take 1: score 0.6492  match 0.689  conf -0.08  | بنا بيكسل كل زبون بيطلع من موقعك بيروح عليك
+line 6 take 2: score 0.6654  match 0.689  conf -0.047  | بلا Pixel، كل زبون بيطلع من موقعك بروح عليك
+line 6 take 3: score 0.673  match 0.689  conf -0.032  | بلا Pixel، كل زبون بيطلع من موقعك بيروح عليك
+line 6 take 4: score 0.662  match 0.689  conf -0.054  | بلا Pixel، كل زبون بيطلع من موقعك بيروح عليك
+line 7 take 1: score 0.9761  match 1.0  conf -0.048  | وإعلانك بيضل يدور على ناس غريبة
+line 7 take 2: score 0.9777  match 1.0  conf -0.045  | وإعلانك بضل يدور على ناس غريبة
+line 7 take 3: score 0.9735  match 1.0  conf -0.053  | وإعلانك بيضل يدور على ناس غريبة
+line 7 take 4: score 0.9763  match 1.0  conf -0.047  | وإعلانك بيضل يدور على ناس غريبة
+line 8 take 1: score 0.3453  match 0.378  conf -0.065  | بدك تعرف إذا موقعك فيه pixel؟ اكتب pixel بالتعليقات.
+line 8 take 2: score 0.3511  match 0.378  conf -0.054  | بدك تعرف إذا موقعك فيه pixel؟ اكتب pixel بالتعليقات
+line 8 take 3: score 0.3557  match 0.378  conf -0.045  | بدك تعرف إذا موقعك فيه pixel؟ اكتب pixel بالتعليقات.
+line 8 take 4: score 0.3373  match 0.378  conf -0.081  | بدك تعرف إذا موقعك فيه pixel؟ اكتب pixel بالتعليقات
+
+saved audio\reel-pixel\lines\voice.wav  picks: ['line01_t4.tight.wav', 'line02_t3.tight.wav', 'line03_t2.tight.wav', 'line04_t3.tight.wav', 'line05_t2.tight.wav', 'line06_t3.tight.wav', 'line07_t2.tight.wav', 'line08_t3.tight.wav']

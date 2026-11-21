@@ -1,0 +1,22 @@
+line 1 take 1: score 0.6138  match 0.633  conf -0.038  | وأخيراً Claude صار يتفرج على الفيديوهات
+line 1 take 2: score 0.611  match 0.633  conf -0.044  | وأخيراً Claude صار يتفرج على الفيديوهات
+line 1 take 3: score 0.6054  match 0.633  conf -0.055  | وأخيراً Claude صار يتفرج على الفيديوهات
+line 1 take 4: score 0.5896  match 0.633  conf -0.087  | وأخيراً Claude صار يتفرج على الفيديوهات
+line 2 take 1: score 0.2089  match 0.225  conf -0.032  | تعطيه رابط أي فيديو YouTube, TikTok, Instagram
+line 2 take 2: score 0.209  match 0.225  conf -0.032  | بتعطيه رابط أي فيديو YouTube, TikTok, Instagram
+line 2 take 3: score 0.2142  match 0.225  conf -0.022  | بتعطيه رابط أي فيديو YouTube, TikTok, Instagram
+line 2 take 4: score 0.2132  match 0.225  conf -0.024  | تعطيه رابط أي فيديو YouTube, TikTok, Instagram
+line 3 take 1: score 0.9808  match 1.0  conf -0.038  | بيقطعه لصور وبيكتب كل كلمة انحكت فيه
+line 3 take 2: score 0.9796  match 1.0  conf -0.041  | بيقطعه لصور وبيكتب كل كلمة انحكت فيه
+line 3 take 3: score 0.6247  match 0.657  conf -0.065  | بيقطعوا لصور وبيكتب كل كلمة انحكت فيه
+line 3 take 4: score 0.9607  match 1.0  conf -0.079  | بيقطعه لصور وبيكتب كل كلمة انحكت فيه
+line 4 take 1: score 0.9068  match 1.0  conf -0.186  | ابعتله ريل منافسك يلي ضرب، وبيقولك ليش نجح
+line 4 take 2: score 0.7579  match 0.875  conf -0.234  | ابعت له ريل منافسك يلي ضرب، وبيقول لك ليش نجح
+line 4 take 3: score 0.0574  match 0.15  conf -0.185  | تبعت له reel منافسك يلي ضرب، وبيقول لك ليش نجح؟
+line 4 take 4: score 0.5431  match 0.675  conf -0.264  | ابعتله reel منافسك يلي ضرب، وبيقول لك ليش نجح
+line 5 take 1: score 0.9343  match 1.0  conf -0.131  | بدك الرابط؟ اكتب فيديو بالتعليقات
+line 5 take 2: score 0.9319  match 1.0  conf -0.136  | بدك الرابط؟ اكتب فيديو بالتعليقات
+line 5 take 3: score 0.9828  match 1.0  conf -0.034  | بدك الرابط؟ اكتب فيديو بالتعليقات
+line 5 take 4: score 0.9452  match 1.0  conf -0.11  | بدك الرابط؟ اكتب فيديو بالتعليقات
+
+saved audio\reel-claude-watch\clone\voice.wav  picks: ['line01_t1.tight.wav', 'line02_t3.tight.wav', 'line03_t1.tight.wav', 'line04_t1.tight.wav', 'line05_t3.tight.wav']
