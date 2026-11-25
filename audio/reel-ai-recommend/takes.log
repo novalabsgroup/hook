@@ -1,0 +1,26 @@
+line 1 take 1: score 0.2084  match 0.292  conf -0.167  | اسأل chat GPT هلأ، مين أحسن محل بشغلي بمدينتي؟ طلع اسمك؟
+line 1 take 2: score 0.4529  match 0.492  conf -0.078  | اسأل ChatGPT هلأ: مين أحسن محل بشغلي بمدينتي؟ طلع اسمك؟
+line 1 take 3: score 0.4404  match 0.492  conf -0.103  | اسأل ChatGPT هلأ، مين أحسن محل بشغلي بمدينتي؟ طلع اسمك؟
+line 1 take 4: score 0.443  match 0.492  conf -0.098  | تسأل ChatGPT هلأ، مين أحسن محل بشغلي بمدينتي؟ طلع اسمك؟
+line 2 take 1: score 0.6814  match 0.709  conf -0.055  | كتير ناس صارت تسأله بدل Google وهو بيعطي كم اسم بس
+line 2 take 2: score 0.6826  match 0.709  conf -0.053  | كتير ناس صارت تسأله بدل Google وهو بيعطي كم اسم بس
+line 2 take 3: score 0.671  match 0.709  conf -0.076  | كتير ناس صارت تسأله بدل Google وهو بيعطي كم اسم بس
+line 2 take 4: score 0.3908  match 0.418  conf -0.054  | كتير ناس صارت تسألوا بدل Google، وهو بيعطي كم اسم بس
+line 3 take 1: score 0.6728  match 0.7  conf -0.054  | وإذا اسمك مو منن، زبونك راح لغيرك وأنت ما عرفت
+line 3 take 2: score 0.6748  match 0.7  conf -0.05  | وإذا اسمك مو منن، زبونك راح لغيرك وأنت ما عرفت
+line 3 take 3: score 0.6432  match 0.7  conf -0.114  | وإذا اسمك مو من هون، زبونك راح لغيرك وأنت ما عرفت
+line 3 take 4: score 0.6738  match 0.7  conf -0.052  | وإذا اسمك مو منن، زبونك راح لغيرك وأنت ما عرفت
+line 4 take 1: score 0.9683  match 1.0  conf -0.063  | هو بيختار من يلي بيلاقيه عنك، تقييماتك، موقعك، ومعلوماتك عالخريطة.
+line 4 take 2: score 0.9402  match 1.0  conf -0.12  | هو بيختار من يلي بلاقيه عنك تقييماتك، موقعك، ومعلوماتك على الخريطة
+line 4 take 3: score 0.6515  match 0.7  conf -0.097  | هو بيختار من يلي بناقيه عنك، تقييماتك، موقعك، ومعلوماتك عالخريطة
+line 4 take 4: score 0.9548  match 1.0  conf -0.09  | هو بيختار من يلي بيلاقيه عنك، تقييماتك، موقعك، ومعلوماتك على الخريطة
+line 5 take 1: score 0.9709  match 1.0  conf -0.058  | اكتب ترشيح بالتعليقات وببعت لك خمس خطوات ليرشحك
+line 5 take 2: score 0.9794  match 1.0  conf -0.041  | اكتب ترشيح بالتعليقات، وببعت لك خمس خطوات ليرشحك
+line 5 take 3: score 0.9758  match 1.0  conf -0.048  | اكتب ترشيح بالتعليقات وببعت لك خمس خطوات ليرشحك
+line 5 take 4: score 0.9875  match 1.0  conf -0.025  | اكتب ترشيح بالتعليقات، وببعت لك خمس خطوات ليرشحك
+line 6 take 1: score -0.377  match -0.3  conf -0.154  | وإذا بدك نجهز لك كل هالشّي باحتراف، نحنا من Nova بنعمل لك إياه
+line 6 take 2: score -0.3349  match -0.3  conf -0.07  | وإذا بدك نجهز لك كل هالشي باحتراف، نحنا من Nova بنعمل لك إياه
+line 6 take 3: score -0.1889  match -0.1  conf -0.178  | وإذا بدك نجهز لك كل هالشي باحتراف، نحنا بالنوڤا بنعمل لك إياه
+line 6 take 4: score -0.3515  match -0.3  conf -0.103  | وإذا بدك نجهز لك كل هالشي باحتراف، نحنا من Nova بنعمل لك إياه
+
+saved audio\reel-ai-recommend\lines\voice.wav  picks: ['line01_t2.tight.wav', 'line02_t2.tight.wav', 'line03_t2.tight.wav', 'line04_t1.tight.wav', 'line05_t4.tight.wav', 'line06_t3.tight.wav']

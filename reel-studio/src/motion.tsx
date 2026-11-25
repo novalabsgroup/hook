@@ -156,6 +156,9 @@ const ICONS: Record<string, string[]> = {
   palette: ["c:12,12,9", "c:7.8,10,1.3", "c:11,6.8,1.3", "c:15.6,8.4,1.3", "M12 21a2.2 2.2 0 0 1 0-4.4h1.6a3 3 0 0 0 3-3"],
   pen: ["M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4 1 1-4z"],
   heart: ["M12 20.5s-8-4.8-8-10.4A4.4 4.4 0 0 1 12 7.6a4.4 4.4 0 0 1 8 2.5c0 5.6-8 10.4-8 10.4z"],
+  arrowUp: ["M12 20V4", "m5 11 7-7 7 7"],
+  arrowDown: ["M12 4v16", "m5 13 7 7 7-7"],
+  star: ["m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"],
 };
 export const Icon: React.FC<{ name: string; size: number; color?: string; stroke?: number; draw?: number }> = ({ name, size, color = B.gold, stroke = 1.9, draw = 1 }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth={stroke} strokeLinecap="round" strokeLinejoin="round" style={{ overflow: "visible" }}>

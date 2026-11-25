@@ -35,6 +35,10 @@ import { REELWATCH_SECONDS, ReelClaudeWatch } from "./ReelClaudeWatch";
 import { REELPIXEL_SECONDS, ReelPixel } from "./ReelPixel";
 import { REELBOT_SECONDS, ReelBot } from "./ReelBot";
 import { REELASK_SECONDS, ReelAiAsk } from "./ReelAiAsk";
+import { REELDECOY_SECONDS, ReelDecoy } from "./ReelDecoy";
+import { REELDEBATE_SECONDS, ReelDebate } from "./ReelDebate";
+import { REELEMP_SECONDS, ReelEmployees } from "./ReelEmployees";
+import { REELREC_SECONDS, ReelAiRecommend } from "./ReelAiRecommend";
 import { REELTOOLADLIB_SECONDS, ReelToolAdLib } from "./ReelToolAdLib";
 import { REELTOOLPHOTO_SECONDS, ReelToolPhoto } from "./ReelToolPhoto";
 import { REELMETAAI_SECONDS, ReelMetaAi } from "./ReelMetaAi";
@@ -215,6 +219,38 @@ export const RemotionRoot: React.FC = () => {
         component={ReelProcess}
         defaultProps={{ hook: false }}
         durationInFrames={Math.round(REELPROCESS_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ReelAiRecommend"
+        component={ReelAiRecommend}
+        durationInFrames={Math.round(REELREC_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ReelEmployees"
+        component={ReelEmployees}
+        durationInFrames={Math.round(REELEMP_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ReelDebate"
+        component={ReelDebate}
+        durationInFrames={Math.round(REELDEBATE_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ReelDecoy"
+        component={ReelDecoy}
+        durationInFrames={Math.round(REELDECOY_SECONDS * 30)}
         fps={30}
         width={1080}
         height={1920}
