@@ -1,0 +1,6 @@
+line 1 take 1: score 0.9578  match 1.0  conf -0.084  | سهلة، باخذ المليون وخلي النت ينقطع عني.
+line 1 take 2: score 0.9464  match 1.0  conf -0.107  | سهلة، باخذ المليون وخلي النت ينقطع عني.
+line 1 take 3: score 0.9509  match 1.0  conf -0.098  | سهلة، باخذ المليون وأخلي النت ينقطع عني.
+line 1 take 4: score 0.9531  match 1.0  conf -0.094  | سهلة، باخذ المليون وخلي النت ينقطع عني.
+
+saved audio\reel-net\owner\voice.wav  picks: ['line01_t1.tight.wav']

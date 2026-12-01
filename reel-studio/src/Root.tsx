@@ -39,6 +39,11 @@ import { REELDECOY_SECONDS, ReelDecoy } from "./ReelDecoy";
 import { REELDEBATE_SECONDS, ReelDebate } from "./ReelDebate";
 import { REELEMP_SECONDS, ReelEmployees } from "./ReelEmployees";
 import { REELREC_SECONDS, ReelAiRecommend } from "./ReelAiRecommend";
+import { REELACC_SECONDS, ReelAccount } from "./ReelAccount";
+import { REELNET_SECONDS, ReelNet } from "./ReelNet";
+import { REELNETPOD_SECONDS, ReelNetPod } from "./ReelNetPod";
+import { REELNET3_SECONDS, ReelNet3 } from "./ReelNet3";
+import { REELDOOR_SECONDS, ReelDoor } from "./ReelDoor";
 import { REELTOOLADLIB_SECONDS, ReelToolAdLib } from "./ReelToolAdLib";
 import { REELTOOLPHOTO_SECONDS, ReelToolPhoto } from "./ReelToolPhoto";
 import { REELMETAAI_SECONDS, ReelMetaAi } from "./ReelMetaAi";
@@ -227,6 +232,46 @@ export const RemotionRoot: React.FC = () => {
         id="ReelAiRecommend"
         component={ReelAiRecommend}
         durationInFrames={Math.round(REELREC_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ReelDoor"
+        component={ReelDoor}
+        durationInFrames={Math.round(REELDOOR_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ReelNetPod"
+        component={ReelNetPod}
+        durationInFrames={Math.round(REELNETPOD_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ReelNet3"
+        component={ReelNet3}
+        durationInFrames={Math.round(REELNET3_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ReelNet"
+        component={ReelNet}
+        durationInFrames={Math.round(REELNET_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ReelAccount"
+        component={ReelAccount}
+        durationInFrames={Math.round(REELACC_SECONDS * 30)}
         fps={30}
         width={1080}
         height={1920}

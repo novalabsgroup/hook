@@ -6,7 +6,7 @@ import { clamp } from "./brand";
 import { Word, useAbs } from "./kit";
 import { easeOut, useSpr } from "./motion";
 
-export type Pose = "m1-hello" | "m1b-hello" | "m2-point-up" | "m3-shocked" | "m4-present" | "m5-think" | "m6-secret" | "m7-point-down" | "m8-facepalm" | "m9-calm" | "m10-phone";
+export type Pose = "m1-hello" | "m1b-hello" | "m2-point-up" | "m3-shocked" | "m4-present" | "m5-think" | "m6-secret" | "m7-point-down" | "m8-facepalm" | "m9-calm" | "m10-phone" | "m11-stop" | "m12-three";
 const lin = (t: number, a: number, b: number) => interpolate(t, [a, b], [0, 1], clamp);
 
 /** Mascot: springs in from below (or above) at `inAt`, swaps poses with a squash, breathes, bobs while a word of

@@ -32,3 +32,8 @@ audio/studio-sources/
 board-app/.phone-token
 # Virality Predictor reports (6 MB HTML each, re-downloadable)
 analytics/virality/
+tools/blender/.userres/
+# Blender render output: PNG frame sequences, .blend1 backups, render logs (re-render with tools/blender/*.py)
+video/*/render/**/*.png
+video/*/render/*.log
+*.blend1

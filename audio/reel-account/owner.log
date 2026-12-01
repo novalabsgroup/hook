@@ -1,0 +1,26 @@
+line 1 take 1: score 0.5427  match 0.633  conf -0.181  | ‫خلصت reel المحل، يلا راح نزله.‬
+line 1 take 2: score 0.4783  match 0.633  conf -0.309  | ‫خلصت reel المحل. يلا راح نزله.‬
+line 1 take 3: score 0.5188  match 0.633  conf -0.228  | ‫خلصت reel المحل، يلا راح نزله.‬
+line 1 take 4: score 0.4511  match 0.633  conf -0.364  | خلصت reel المحل. يلا راح نزله.
+line 2 take 1: score 0.9899  match 1.0  conf -0.02  | شو؟ ليش؟
+line 2 take 2: score 0.9954  match 1.0  conf -0.009  | شو؟ ليش؟
+line 2 take 3: score 0.9965  match 1.0  conf -0.007  | شو؟ ليش؟
+line 2 take 4: score 0.9962  match 1.0  conf -0.008  | شو؟ ليش؟
+line 3 take 1: score 0.5486  match 0.6  conf -0.103  | [يتنهد] إيه، مشان هيك reelsati واقفة.
+line 3 take 2: score 0.1562  match 0.2  conf -0.088  | [يتنهد] إي، مشان هيك reelsاتي واقفة.
+line 3 take 3: score 0.5111  match 0.6  conf -0.178  | [يتنهد] إيه، مشان هيك reelsati واقفة.
+line 3 take 4: score 0.5409  match 0.6  conf -0.118  | [يتنهد] إيه، مشان هيك reelsاتي واقفة.
+line 4 take 1: score 0.9979  match 1.0  conf -0.004  | مو هيك بيصير عليه تفاعل؟
+line 4 take 2: score 0.994  match 1.0  conf -0.012  | مو هيك بيصير عليه تفاعل؟
+line 4 take 3: score 0.997  match 1.0  conf -0.006  | مو هيك بيصير عليه تفاعل؟
+line 4 take 4: score 0.9968  match 1.0  conf -0.006  | مو هيك بيصير عليه تفاعل؟
+line 5 take 1: score 0.9623  match 1.0  conf -0.075  | يعني لازم أمسحه وأبدأ من جديد؟
+line 5 take 2: score 0.9269  match 1.0  conf -0.146  | يعني لازم أمسحه وأبدأ من جديد؟
+line 5 take 3: score 0.9376  match 1.0  conf -0.125  | يعني لازم أمسحه وأبدأ من جديد؟
+line 5 take 4: score 0.9551  match 1.0  conf -0.09  | يعني لازم امسحه وابدأ من جديد؟
+line 6 take 1: score 0.9782  match 1.0  conf -0.044  | طب فيني أعمل هيك بمحلي؟
+line 6 take 2: score 0.9805  match 1.0  conf -0.039  | طب فيني أعمل هيك بمحلي؟
+line 6 take 3: score 0.9826  match 1.0  conf -0.035  | طب فيني أعمل هيك بمحلي؟
+line 6 take 4: score 0.9848  match 1.0  conf -0.03  | طب فيني أعمل هيك بمحلي؟
+
+saved audio\reel-account\owner\voice.wav  picks: ['line01_t1.tight.wav', 'line02_t3.tight.wav', 'line03_t1.tight.wav', 'line04_t1.tight.wav', 'line05_t1.tight.wav', 'line06_t4.tight.wav']
