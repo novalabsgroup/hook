@@ -1,0 +1,8 @@
+line 1_voice-fix1_v1 take 1: score 0.5861  match 0.75  conf -0.328  | وأنا ريال واحد بس.
+line 1_voice-fix1_v1 take 2: score 0.4695  match 0.55  conf -0.161  | وأنا reel واحد بس.
+line 1_voice-fix1_v1 take 3: score 0.5093  match 0.55  conf -0.081  | وأنا reel واحد بس.
+line 1_voice-fix1_v2 take 1: score 0.5404  match 0.55  conf -0.019  | أنا؟ rail واحد بس.
+line 1_voice-fix1_v2 take 2: score 0.5215  match 0.55  conf -0.057  | أنا؟ rail واحد بس.
+line 1_voice-fix1_v2 take 3: score 0.4744  match 0.55  conf -0.151  | أنا؟ reel واحد بس.
+
+saved audio\reel-posting\v2\nova\voice-fix1.wav  picks: ['line01_voice-fix1_v1_t1.tight.wav', 'line02_t3.tight.wav', 'line03_t3.tight.wav', 'line04_t3.tight.wav', 'line05_t2.tight.wav', 'line06_t1.tight.wav', 'line07_t3.tight.wav', 'line08_t4.tight.wav']

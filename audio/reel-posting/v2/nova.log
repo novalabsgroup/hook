@@ -1,0 +1,34 @@
+line 1 take 1: score 0.3599  match 0.467  conf -0.214  | وأنا [يتنهد] reel واحد.
+line 1 take 2: score 0.2296  match 0.467  conf -0.475  | وأنا reel واحد.
+line 1 take 3: score 0.1975  match 0.467  conf -0.539  | وأنا [يتنهد] Real واحد.
+line 1 take 4: score 0.1592  match 0.467  conf -0.616  | وأنا [يتنهد] real واحد.
+line 2 take 1: score 0.3166  match 0.378  conf -0.123  | ريحان، بس بكرة إنت يلي رح تسألني شو السر.
+line 2 take 2: score 0.6106  match 0.689  conf -0.157  | رهان، بس بكرة إنت يلي راح تسألني شو السر.
+line 2 take 3: score 0.6366  match 0.689  conf -0.105  | رهان، بس بكرة إنت يلي راح تسألني شو السر.
+line 2 take 4: score 0.636  match 0.689  conf -0.106  | رهان، بس بكرة إنت يلي رح تسألني شو السر.
+line 3 take 1: score 0.4849  match 0.509  conf -0.048  | عم أكتب لمين هالـ reel؟ وشو بدي منه يعمل بعد ما يشوفه؟
+line 3 take 2: score 0.4825  match 0.509  conf -0.053  | عم أكتب لمين هالـ reel؟ وشو بدي منه يعمل بعد ما يشوفه؟
+line 3 take 3: score 0.4922  match 0.509  conf -0.034  | عم أكتب لمين هالـ reel؟ وشو بدي منه يعمل بعد ما يشوفه؟
+line 3 take 4: score 0.4793  match 0.509  conf -0.059  | عم أكتب لمين هالـ reel؟ وشو بدي منه يعمل بعد ما يشوفه؟
+line 4 take 1: score 0.1763  match 0.3  conf -0.247  | استنى لبكرة.
+line 4 take 2: score 0.2001  match 0.3  conf -0.2  | استنى لبكرة.
+line 4 take 3: score 0.2506  match 0.3  conf -0.099  | استنى لبكرة.
+line 4 take 4: score 0.2396  match 0.3  conf -0.121  | استنى لبكرة.
+line 5 take 1: score 0.3761  match 0.457  conf -0.162  | ‫الـ reel يلي ما إله هدف بيجيب مشاهدات.‬
+line 5 take 2: score 0.3863  match 0.457  conf -0.141  | ‫الـ reel يلي ما إله هدف بيجيب مشاهدات.‬
+line 5 take 3: score 0.3737  match 0.457  conf -0.167  | ‫الـ reel يلي ما إله هدف بيجيب مشاهدات.‬
+line 5 take 4: score -1.0502  match -0.914  conf -0.272  | ‫الـ reel الذي ليس له هدف يحقق مشاهدات.‬
+line 6 take 1: score 0.3623  match 0.433  conf -0.141  | والـ reel يلي إله هدف بجيب زباين.
+line 6 take 2: score 0.3416  match 0.433  conf -0.183  | والـ reel يلي إله هدف بيجيب زباين.
+line 6 take 3: score 0.3385  match 0.433  conf -0.189  | والـ reel يلي إله هدف بجيب زباين.
+line 6 take 4: score 0.3491  match 0.433  conf -0.168  | والـ reel يلي إله هدف بيجيب زباين.
+line 7 take 1: score 0.9808  match 1.0  conf -0.038  | مو كم مرة نزلت؟ ليش نزلت؟
+line 7 take 2: score 0.9687  match 1.0  conf -0.063  | مو كم مرة نزلت، ليش نزلت؟
+line 7 take 3: score 0.9919  match 1.0  conf -0.016  | مو كم مرة نزلت، ليش نزلت؟
+line 7 take 4: score 0.9388  match 1.0  conf -0.122  | مو كم مرة نزلت؟ ليش نزلت؟
+line 8 take 1: score 0.6607  match 0.7  conf -0.079  | اكتب كلمة فكرة وببعت لك الورقة يلي بخطط فيها كل reel.
+line 8 take 2: score 0.6572  match 0.7  conf -0.086  | اكتب كلمة فكرة وببعت لك الورقة يلي بيخطط فيها كل reel.
+line 8 take 3: score 0.6566  match 0.7  conf -0.087  | اكتب كلمة فكرة، وببعت لك الورقة يلي بخطط فيها كل reel.
+line 8 take 4: score 0.6635  match 0.7  conf -0.073  | اكتب كلمة فكرة وببعت لك الورقة يلي بخطط فيها كل reel.
+
+saved audio\reel-posting\v2\nova\voice.wav  picks: ['line01_t1.tight.wav', 'line02_t3.tight.wav', 'line03_t3.tight.wav', 'line04_t3.tight.wav', 'line05_t2.tight.wav', 'line06_t1.tight.wav', 'line07_t3.tight.wav', 'line08_t4.tight.wav']

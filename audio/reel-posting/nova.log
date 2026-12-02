@@ -1,0 +1,14 @@
+line 1 take 1: score 0.9745  match 1.0  conf -0.051  | هاد صاحبي بيصور أي شي بلاقيه قدامه.
+line 1 take 2: score 0.9819  match 1.0  conf -0.036  | هاد صاحبي بيصور أي شي بلاقيه قدامه.
+line 1 take 3: score 0.9734  match 1.0  conf -0.053  | هاد صاحبي بيصور أي شي بلاقيه قدامه.
+line 1 take 4: score 0.9533  match 1.0  conf -0.093  | هاد صاحبي بيصور أي شي بلاقيه قدامه.
+line 2 take 1: score 0.4068  match 0.467  conf -0.12  | مو كمرة نزلت، ليش نزلت؟
+line 2 take 2: score 0.9931  match 1.0  conf -0.014  | مو كم مرة نزلت، ليش نزلت؟
+line 2 take 3: score 0.9874  match 1.0  conf -0.025  | مو كم مرة نزلت، ليش نزلت؟
+line 2 take 4: score 0.9922  match 1.0  conf -0.016  | مو كم مرة نزلت، ليش نزلت؟
+line 3 take 1: score 0.6535  match 0.689  conf -0.071  | اكتب كلمة فكرة، وببعت لك كيف تطلع reel إله هدف.
+line 3 take 2: score 0.639  match 0.689  conf -0.1  | اكتب كلمة فكرة وببعت لك كيف تطلع reel إله هدف.
+line 3 take 3: score 0.6455  match 0.689  conf -0.087  | اكتب كلمة فكرة وببعت لك كيف تطلع reel إله هدف.
+line 3 take 4: score 0.6502  match 0.689  conf -0.078  | اكتب كلمة فكرة، وببعت لك كيف تطلع reel إله هدف.
+
+saved audio\reel-posting\nova\voice.wav  picks: ['line01_t2.tight.wav', 'line02_t2.tight.wav', 'line03_t1.tight.wav']

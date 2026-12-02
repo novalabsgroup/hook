@@ -1,0 +1,17 @@
+line 1 take 1: score 0.4898  match 0.6  conf -0.22  | [يضحك] عشر railat باليوم يا شباب.
+line 1 take 2: score 0.1008  match 0.2  conf -0.198  | ‫[يضحك] عشرريالات في اليوم يا شباب.‬
+line 1 take 3: score 0.5136  match 0.6  conf -0.173  | [يضحك] عشر railat باليوم يا شباب.
+line 2 take 1: score 0.9602  match 1.0  conf -0.08  | ألفين مشاهدة.
+line 2 take 2: score 0.9405  match 1.0  conf -0.119  | ألفين مشاهدة!
+line 2 take 3: score 0.9579  match 1.0  conf -0.084  | ألفين مشاهدة.
+line 3 take 1: score 0.9493  match 1.0  conf -0.101  | [يتنهد] بس ولا رسالة.
+line 3 take 2: score 0.987  match 1.0  conf -0.026  | [يتنهد] بس ولا رسالة.
+line 3 take 3: score 0.9734  match 1.0  conf -0.053  | [يتنهد] بس ولا رسالة.
+line 4 take 1: score 0.6237  match 0.657  conf -0.067  | [يضحك] وهاد نوفا، يوم كامل على reel واحد.
+line 4 take 2: score 0.236  match 0.314  conf -0.156  | ‫[يضحك] وهاد Nova يوم كامل على reel واحد.‬
+line 4 take 3: score 0.6357  match 0.657  conf -0.043  | [يضحك] وهاد نوفا، يوم كامل على reel واحد.
+line 5 take 1: score 0.6383  match 0.657  conf -0.037  | كل هالرسايل من reel واحد؟ شو السر؟
+line 5 take 2: score 0.6284  match 0.657  conf -0.057  | كل هالرسايل من reel واحد؟ شو السر؟
+line 5 take 3: score 0.6156  match 0.657  conf -0.083  | كل هالرسائل من reel واحد؟ شو السر؟
+
+saved audio\reel-posting\guy-anas\voice.wav  picks: ['line01_t3.tight.wav', 'line02_t1.tight.wav', 'line03_t2.tight.wav', 'line04_t3.tight.wav', 'line05_t1.tight.wav']

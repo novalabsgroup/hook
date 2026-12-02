@@ -1,0 +1,149 @@
+{
+ "total": 62.5,
+ "lines": [
+  {
+   "who": "G",
+   "file": "audio/reel-posting/v2/guy/_raw/line01_t2.tight.wav",
+   "at": 0.1,
+   "text": "عشر ريلات باليوم يا شباب! عشرة!",
+   "scene": "1 الرهان",
+   "end": 3.928
+  },
+  {
+   "who": "N",
+   "file": "audio/reel-posting/v2/nova-lines/line01_voice-fix1_v2_t1.wav",
+   "at": 4.15,
+   "text": "أنا؟ ريل واحد بس.",
+   "scene": "1 الرهان",
+   "end": 5.748
+  },
+  {
+   "who": "G",
+   "file": "audio/reel-posting/v2/guy/_raw/line02_t2.tight.wav",
+   "at": 5.95,
+   "text": "واحد؟!",
+   "scene": "1 الرهان",
+   "end": 7.55
+  },
+  {
+   "who": "G",
+   "file": "audio/reel-posting/v2/guy/_raw/line03_t1.tight.wav",
+   "at": 7.7,
+   "text": "خلص… رهان: مين بيجيب زباين أكتر؟",
+   "scene": "1 الرهان",
+   "end": 10.496
+  },
+  {
+   "who": "N",
+   "file": "audio/reel-posting/v2/nova-lines/line02_t3.wav",
+   "at": 10.75,
+   "text": "رهان. بس بكرا… إنت يلي رح تسألني شو السر.",
+   "scene": "1 الرهان",
+   "end": 14.126
+  },
+  {
+   "who": "G",
+   "file": "audio/reel-posting/v2/guy/_raw/line04_t2.tight.wav",
+   "at": 15.0,
+   "text": "ريل للقهوة… ريل للقطة… ريل وأنا عم صوّر ريل!",
+   "scene": "2 يوم الشب",
+   "end": 18.436
+  },
+  {
+   "who": "G",
+   "file": "audio/reel-posting/v2/guy/_raw/line05_t1.tight.wav",
+   "at": 18.75,
+   "text": "عشرة! وإنت لسا عم تكتب؟",
+   "scene": "2 يوم الشب",
+   "end": 21.588
+  },
+  {
+   "who": "N",
+   "file": "audio/reel-posting/v2/nova-lines/line03_t3.wav",
+   "at": 21.85,
+   "text": "عم إكتب لمين هالريل… وشو بدي منه يعمل بعد ما يشوفه.",
+   "scene": "3 يوم نوفا",
+   "end": 25.698
+  },
+  {
+   "who": "G",
+   "file": "audio/reel-posting/v2/guy/_raw/line06_t1.tight.wav",
+   "at": 25.95,
+   "text": "يعمل؟! أنا بدي ياهن يشوفوا وبس!",
+   "scene": "3 يوم نوفا",
+   "end": 29.338
+  },
+  {
+   "who": "G",
+   "file": "audio/reel-posting/v2/guy/_raw/line07_t1.tight.wav",
+   "at": 31.4,
+   "text": "ألفين مشاهدة! ربحت الرهان!",
+   "scene": "4 المسا",
+   "end": 33.528
+  },
+  {
+   "who": "N",
+   "file": "audio/reel-posting/v2/nova-lines/line04_t3.wav",
+   "at": 33.8,
+   "text": "استنى… لبكرا.",
+   "scene": "4 المسا",
+   "end": 35.268
+  },
+  {
+   "who": "G",
+   "file": "audio/reel-posting/v2/guy/_raw/line08_t1.tight.wav",
+   "at": 36.4,
+   "text": "ولا رسالة… ولا حدا سأل عن السعر.",
+   "scene": "5 تاني يوم",
+   "end": 39.958
+  },
+  {
+   "who": "G",
+   "file": "audio/reel-posting/v2/guy/_raw/line09_t1.tight.wav",
+   "at": 40.6,
+   "text": "لحظة… كل هالرسايل من ريل واحد؟! شو السر؟",
+   "scene": "5 تاني يوم",
+   "end": 43.816
+  },
+  {
+   "who": "N",
+   "file": "audio/reel-posting/v2/nova-lines/line05_t2.wav",
+   "at": 44.2,
+   "text": "الريل يلي ما إله هدف… بيجيب مشاهدات.",
+   "scene": "6 الزبدة",
+   "end": 47.318
+  },
+  {
+   "who": "N",
+   "file": "audio/reel-posting/v2/nova-lines/line06_t1.wav",
+   "at": 47.55,
+   "text": "والريل يلي إله هدف… بيجيب زباين.",
+   "scene": "6 الزبدة",
+   "end": 50.408
+  },
+  {
+   "who": "N",
+   "file": "audio/reel-posting/v2/nova-lines/line07_t3.wav",
+   "at": 50.8,
+   "text": "مو كم مرة نزّلت… ليش نزّلت.",
+   "scene": "6 الزبدة",
+   "end": 53.298
+  },
+  {
+   "who": "G",
+   "file": "audio/reel-posting/v2/guy/_raw/line10_t2.tight.wav",
+   "at": 53.6,
+   "text": "طيب… علّمني!",
+   "scene": "6 الزبدة",
+   "end": 55.848
+  },
+  {
+   "who": "N",
+   "file": "audio/reel-posting/v2/nova-lines/line08_t4.wav",
+   "at": 56.1,
+   "text": "اكتب كلمة فكرة… وببعتلك الورقة يلي بخطط فيها كل ريل.",
+   "scene": "7 الدعوة",
+   "end": 60.418
+  }
+ ]
+}

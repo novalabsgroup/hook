@@ -1,0 +1,104 @@
+{
+ "L02": {
+  "src": "k2-nova-talk",
+  "ss": 6.85,
+  "dur": 1.808,
+  "video_media": "1359ba33-f7e2-4db1-af21-779e72f70177",
+  "audio_media": "a231a64b-b18b-4b4c-9917-645f9455e315",
+  "sync_job": "97f62baf-1030-4a4b-b180-d40b27eaf72c"
+ },
+ "L05": {
+  "src": "k2-nova-talk",
+  "ss": 3.3,
+  "dur": 3.586,
+  "video_media": "8d82716f-05bf-49bb-85a3-7773b43d142f",
+  "audio_media": "45607b61-5ee6-40e4-98b8-c0353bec7410",
+  "sync_job": "d12662c1-f078-408a-8c4a-5e4af558b5e6"
+ },
+ "L08": {
+  "src": "k3-nova-write",
+  "ss": 3.0,
+  "dur": 4.058,
+  "video_media": "74b74d58-0c08-4d50-a8d9-da3a88b5a528",
+  "audio_media": "7cf9a030-ded1-4f21-ad41-cc92f3c72cd2",
+  "sync_job": "d308bbd4-d7d9-4446-9956-f3a65f68d7d4"
+ },
+ "L10": {
+  "src": "k5-guy-cheer",
+  "ss": 1.2,
+  "dur": 2.338,
+  "video_media": "d1f1e60d-2ebc-4fc2-b595-79c0f5c6f713",
+  "audio_media": "f32eb4a9-9fbc-43ff-93f5-c79e2106dd85"
+ },
+ "L12": {
+  "src": "k6-guy-sad",
+  "ss": 0.6,
+  "dur": 3.768,
+  "video_media": "e7228445-b375-44f3-8ba8-12465926c0e2",
+  "audio_media": "1646cbcd-e94d-4f74-94b0-4eb070205038",
+  "sync_job": "0221e13a-59b8-43b1-b9d5-2e1aa1590586"
+ },
+ "L13": {
+  "src": "k7-twoshot",
+  "ss": 1.0,
+  "dur": 3.426,
+  "video_media": "3f2f5cb3-ba5f-468b-bef7-08eadf2965ee",
+  "audio_media": "3d8d5360-9422-493e-b474-7fcfdf6e5f2f",
+  "sync_job": "5f2d6ba9-294c-412b-827b-78018b8d65c0"
+ },
+ "L14": {
+  "src": "k2-nova-talk",
+  "ss": 0.0,
+  "dur": 3.328,
+  "video_media": "eff7cd24-b963-45a5-abef-ac49e08f7a36",
+  "audio_media": "2f02591c-01db-4f7c-ac07-72d4f8b0ef84",
+  "sync_job": "feb704e9-2cdb-400c-b08d-7c0fae0038fc"
+ },
+ "L15": {
+  "src": "k2-nova-talk",
+  "ss": 8.6,
+  "dur": 3.068,
+  "video_media": "e47298a5-13ba-4972-ac58-98e8985918ff",
+  "audio_media": "c4455d1b-2c3a-459a-8250-61c12c9d0f4a",
+  "sync_job": "bd061396-6d76-42dd-abe3-524c84d6caba"
+ },
+ "L16": {
+  "src": "k2-nova-talk",
+  "ss": 11.8,
+  "dur": 2.708,
+  "video_media": "b9dd3acc-3585-4cb2-818f-6c732571f0a4",
+  "audio_media": "41a82fe0-730c-4d6b-9ad7-c21a0c2a1ce9",
+  "sync_job": "ebb27d57-6f68-40ef-b50e-94b52d1daff5"
+ },
+ "L17": {
+  "src": "k7-twoshot",
+  "ss": 5.6,
+  "dur": 2.458,
+  "video_media": "a204db99-9a89-471e-8fab-7635cc424c9c",
+  "audio_media": "76d2e9cb-c98c-462a-97bc-0c76a93b5d17"
+ },
+ "L01": {
+  "src": "k1-guy",
+  "ss": 0.0,
+  "dur": 4.05,
+  "video_media": "aa785b48-aef5-473f-9bc6-84b1536b1435",
+  "audio_media": "be81f2da-ef3e-4fad-8396-ca2bb9226118",
+  "sync_job": "5feeaf17-2b6f-43ff-a942-40ad32aff50f"
+ },
+ "L03": {
+  "src": "k1-guy",
+  "ss": 5.0,
+  "dur": 1.85,
+  "video_media": "eb283087-1e03-4759-bcaf-208fd8a1ebf7",
+  "audio_media": "de36c804-865b-40b1-8ca9-601a3ba1732e",
+  "sync_job": "3ee44f5b-a016-450f-9814-9c7bb91a6d71"
+ },
+ "L04": {
+  "src": "k1-guy",
+  "ss": 7.0,
+  "dur": 3.0,
+  "video_media": "d98ec7d4-6ce1-4998-8c02-afd9eae9539c",
+  "audio_media": "5d4373f1-76a2-4ee4-96f4-1353700d8360",
+  "sync_job": "876236c3-b442-4f99-8dca-b4d2c77a4449"
+ }
+}

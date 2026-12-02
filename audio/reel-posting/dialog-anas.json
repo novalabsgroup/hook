@@ -1,0 +1,61 @@
+{
+ "total": 33.0,
+ "lines": [
+  {
+   "who": "G",
+   "file": "audio/reel-posting/guy-anas/_raw/line01_t3.tight.wav",
+   "at": 0.15,
+   "text": "عشر ريلات باليوم يا شباب!",
+   "end": 2.87
+  },
+  {
+   "who": "N",
+   "file": "audio/reel-posting/nova-lines/line01_t2.wav",
+   "at": 3.55,
+   "text": "هاد صاحبي… بيصوّر أي شي بيلاقيه قدّامه.",
+   "end": 6.728
+  },
+  {
+   "who": "G",
+   "file": "audio/reel-posting/guy-anas/_raw/line02_t1.tight.wav",
+   "at": 7.9,
+   "text": "ألفين مشاهدة!",
+   "end": 9.02
+  },
+  {
+   "who": "G",
+   "file": "audio/reel-posting/guy-anas/_raw/line03_t2.tight.wav",
+   "at": 10.3,
+   "text": "بس… ولا رسالة.",
+   "end": 12.838
+  },
+  {
+   "who": "G",
+   "file": "audio/reel-posting/guy-anas/_raw/line04_t3.tight.wav",
+   "at": 13.4,
+   "text": "وهاد نوفا… يوم كامل على ريل واحد!",
+   "end": 16.958
+  },
+  {
+   "who": "G",
+   "file": "audio/reel-posting/guy-anas/_raw/line05_t1.tight.wav",
+   "at": 19.5,
+   "text": "كل هالرسايل… من ريل واحد؟! شو السر؟",
+   "end": 22.556
+  },
+  {
+   "who": "N",
+   "file": "audio/reel-posting/nova-lines/line02_t2.wav",
+   "at": 23.7,
+   "text": "مو كم مرة نزّلت… ليش نزّلت.",
+   "end": 26.168
+  },
+  {
+   "who": "N",
+   "file": "audio/reel-posting/nova-lines/line03_t1.wav",
+   "at": 26.9,
+   "text": "اكتب كلمة فكرة… وببعتلك كيف تطلّع ريل إله هدف.",
+   "end": 30.588
+  }
+ ]
+}

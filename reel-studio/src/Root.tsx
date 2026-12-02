@@ -47,6 +47,10 @@ import { REELDOOR_SECONDS, ReelDoor } from "./ReelDoor";
 import { REELTOOLADLIB_SECONDS, ReelToolAdLib } from "./ReelToolAdLib";
 import { REELTOOLPHOTO_SECONDS, ReelToolPhoto } from "./ReelToolPhoto";
 import { REELMETAAI_SECONDS, ReelMetaAi } from "./ReelMetaAi";
+import { REELPOSTING_SECONDS, ReelPosting } from "./ReelPosting";
+import { CHIKIWIKI_SECONDS, ReelChikiWiki } from "./ReelChikiWiki";
+import { ONKELSAMI_SECONDS, ReelOnkelSami } from "./ReelOnkelSami";
+import { StoryNoGoal } from "./StoryNoGoal";
 import { MetaAiSteps } from "./MetaAiSteps";
 import { REELADMANAGE_SECONDS, ReelAdManage } from "./ReelAdManage";
 import { REELADFLOOD_SECONDS, ReelAdFlood } from "./ReelAdFlood";
@@ -374,6 +378,16 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
       />
       <Composition id="MetaAiSteps" component={MetaAiSteps} durationInFrames={1} fps={30} width={1080} height={1350} />
+      <Composition id="ReelOnkelSami" component={ReelOnkelSami} durationInFrames={Math.round(ONKELSAMI_SECONDS * 30)} fps={30} width={1080} height={1920} />
+      <Composition id="ReelChikiWiki" component={ReelChikiWiki} durationInFrames={Math.round(CHIKIWIKI_SECONDS * 30)} fps={30} width={1080} height={1920} />
+      <Composition
+        id="ReelPosting"
+        component={ReelPosting}
+        durationInFrames={Math.round(REELPOSTING_SECONDS * 30)}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
       <Composition
         id="ReelAdManage"
         component={ReelAdManage}
@@ -433,6 +447,7 @@ export const RemotionRoot: React.FC = () => {
         width={1080}
         height={1350}
       />
+      <Still id="StoryNoGoal" component={StoryNoGoal} width={1080} height={1920} />
       <Still id="BBConcept" component={BBConcept} width={1920} height={1240} defaultProps={{ concept: "mirror" as const, title: "", idea: "" }} />
       <Still id="BBSvgPng" component={BBSvgPng} width={1000} height={1000} defaultProps={{ src: "bb-monogram-mulberry.svg", w: 1000, h: 1000 } as SvgPngProps}
         calculateMetadata={({ props }) => ({ width: props.w, height: props.h })} />
